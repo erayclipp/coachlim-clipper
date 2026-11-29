@@ -1938,13 +1938,13 @@
   },
   "health": {
     "analytics": {
-      "fails": 11,
+      "fails": 12,
       "last_error": "HTTPError: 410 Client Error: Gone for url: https://api.github.com/repos/erayclipp/coachlim-clipper/issues",
-      "last_fail": "2026-11-29T11:57:55.843194+00:00"
+      "last_fail": "2026-11-29T15:03:23.095895+00:00"
     }
   },
   "last_run": {
-    "analytics": "2026-11-29T11:57:40.995163+00:00"
+    "analytics": "2026-11-29T15:03:12.796783+00:00"
   },
   "posts": [],
   "preflight": {
