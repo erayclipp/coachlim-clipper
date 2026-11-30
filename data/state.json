@@ -1446,6 +1446,7 @@
     "legit-check__real-vs-fake-up-to": "2026-11-24",
     "lelosa__schlag-den-raab": "2026-11-24",
     "leon-bridges__transition": "2026-11-24",
+    "les-pegases__clipping": "2026-11-30",
     "let-him-mansplain-podcast__clipping": "2026-11-25",
     "leverage__mytch": "2026-11-24",
     "leveraged__trade": "2026-11-25",
@@ -1463,6 +1464,7 @@
     "loaded-tea-shop__clipping": "2026-11-25",
     "loaded-tea-shop__clipping-2": "2026-11-25",
     "loaded-tea-shop__clipping-3": "2026-11-25",
+    "logan__milano": "2026-11-30",
     "loganwithaf__growth": "2026-11-26",
     "lonesome-heroes__clipping": "2026-11-24",
     "lonesome-heroes__clipping-2": "2026-11-24",
@@ -1473,6 +1475,7 @@
     "love-and-devotion__music": "2026-11-24",
     "lowenherz-tekk__phonknight-and-wnd": "2026-11-24",
     "ltk__earnings": "2026-11-24",
+    "luca-valori__clipping": "2026-11-30",
     "lucas__clipping": "2026-11-25",
     "luminess__clipping": "2026-11-24",
     "lunch-break-freestyle__rap-a-room-full-of-mirrors": "2026-11-24",
@@ -1583,6 +1586,7 @@
     "one-of-them__young-franco": "2026-11-25",
     "one-state__clipping": "2026-11-24",
     "one-state__graphics-update": "2026-11-25",
+    "one-state__korea": "2026-11-30",
     "onsight__ugc": "2026-11-24",
     "open-road__clipping": "2026-11-25",
     "openclips__black-friday": "2026-11-24",
@@ -1647,12 +1651,14 @@
     "promy__split-screen": "2026-11-24",
     "props__guess-the-movie-game": "2026-11-24",
     "psp1g__clipping": "2026-11-26",
+    "psychom__clipping": "2026-11-30",
     "psyopanime__clipping": "2026-11-24",
     "puckbrain__ugc": "2026-11-24",
     "pumpgtm__gtm-breakdown": "2026-11-25",
     "pupa-nas-t__golpe-master-at-work": "2026-11-26",
     "push-matcha__functional-matcha-latte-story": "2026-11-24",
     "quinta-conga__music": "2026-11-24",
+    "quit-it__quit-smoking-tracker": "2026-11-30",
     "ramirez__music": "2026-11-30",
     "ranz-kyle__loom": "2026-11-26",
     "rare-americans-lola-lee__music": "2026-11-24",
@@ -1912,6 +1918,7 @@
     "vulcan-pest__clipping": "2026-11-25",
     "wa-chaa__rza-grandmaster-collection-clippin": "2026-11-24",
     "wait__connie-diiamond-dreamdoll": "2026-11-25",
+    "wait__night": "2026-11-30",
     "walk-away__music": "2026-11-24",
     "wallhack__clipping": "2026-11-24",
     "wangan-spec__chyl": "2026-11-24",
@@ -1975,13 +1982,13 @@
   },
   "health": {
     "analytics": {
-      "fails": 13,
+      "fails": 14,
       "last_error": "HTTPError: 410 Client Error: Gone for url: https://api.github.com/repos/erayclipp/coachlim-clipper/issues",
-      "last_fail": "2026-11-30T11:10:10.519813+00:00"
+      "last_fail": "2026-11-30T15:27:27.283320+00:00"
     }
   },
   "last_run": {
-    "analytics": "2026-11-30T11:09:52.529191+00:00",
+    "analytics": "2026-11-30T15:27:15.151055+00:00",
     "learn": "2026-11-30T07:09:25.701651+00:00"
   },
   "posts": [],
