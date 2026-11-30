@@ -1,6 +1,6 @@
 {
   "alerts": {
-    "fail:analytics": "2026-11-29"
+    "fail:analytics": "2026-11-30"
   },
   "campaigns": {
     "500-gta-6__logo": {
@@ -63,6 +63,7 @@
       "brief": "Puffco GTA 6 by BenDaDonnn, clipping, $1.00 per 1K | ClippingAlpha Skip to content Clipping 604 UGC 150 Logo 43 Music 182 Clip with AI Updated Updated 24 Nov 11:02 UTC For brands News Clipping platforms Clip with AI AlphaClub Data Join AlphaClub Sign in Sign up Sign in Platform: Content Rewards Promo art SOLID 61 BenDaDonnn Puffco GTA 6 clipping campaign Post on TikTok, Instagram, YouTube, X, Facebook CPM $1.00 $1.00 per 1K views AFTER 10% FEE $0.90 $0.90 per 1K views after the 10% platform fee LASTS About 19 d $8,590 of $10,000 left Join on Content Rewards Join Clip with AI Share Alert me 61 BenDaDonnn Join on Content Rewards About BenDaDonnn plays GTA 6 while using PuffCo products. Cut short clips of those moments for TikTok, Instagram, YouTube, X and Facebook. Pay per clip On TikTok PER",
       "budget": "10K",
       "email_message_id": "<179553378765.2888.4048364217896220851@gmail.com>",
+      "ended": "2026-11-30T11:09:54.796529+00:00",
       "found": "2026-11-24T11:12:51.229095+00:00",
       "gta6": false,
       "id": "bendadonnn__puffco-gta-6",
@@ -72,7 +73,7 @@
       "name": "BenDaDonnn x Puffco GTA 6 Post on TikTok, Instagram, YouTube, X, Facebook CLIPPING CPM $1.00 $1.00 per 1K views LASTS AB",
       "platforms": "",
       "rate": 1.0,
-      "status": "notified",
+      "status": "ended",
       "twitch_login": "bendadonnn",
       "url": "https://clippingalpha.com/campaigns/bendadonnn/puffco-gta-6",
       "why": "GTA in 10 of their last 10 streams"
@@ -682,6 +683,25 @@
       "url": "https://clippingalpha.com/campaigns/play-savvy-live/clipping",
       "why": "GTA in 10 of their last 10 streams"
     },
+    "preme__drake-livestream": {
+      "auto_clip": true,
+      "brief": "Drake Livestream by Preme, clipping, $0.50 per 1K | ClippingAlpha Skip to content Clipping 580 UGC 157 Logo 39 Music 158 Clip with AI Updated Updated 30 Nov 10:22 UTC For brands News Clipping platforms Clip with AI AlphaClub Data Join AlphaClub Sign in Sign up Sign in Platform: Content Rewards Promo art LOW 37 Preme Drake Livestream clipping campaign Post on TikTok, Instagram, YouTube, X, Facebook 18+ Regulated category CPM $0.50 $0.50 per 1K views AFTER 10% FEE $0.45 $0.45 per 1K views after the 10% platform fee LASTS About 75 d $900 of $1,000 left Join on Content Rewards Join Clip with AI Share Alert me Preme clipping campaigns 37 Preme DRAKE, LIVESTREAM Join on Content Rewards About Preme and Drake appear together in a livestream. Cut the funniest moments, biggest reactions and their in",
+      "budget": "1K",
+      "email_message_id": "<179603700905.2204.13791421960863412648@gmail.com>",
+      "found": "2026-11-30T11:10:06.798397+00:00",
+      "gta6": false,
+      "id": "preme__drake-livestream",
+      "join_url": "https://clippingalpha.com/go/10201791?via=detail",
+      "kind": "CLIPPING",
+      "left": "900",
+      "name": "PREME X DRAKE, VIRAL LIVESTREAM MOMENTS Post on TikTok, Instagram, YouTube, X, Facebook CLIPPING CPM $0.50 $0.50 per 1K ",
+      "platforms": "",
+      "rate": 0.5,
+      "status": "notified",
+      "twitch_login": "preme",
+      "url": "https://clippingalpha.com/campaigns/preme/drake-livestream",
+      "why": "GTA in 2 of their last 2 streams"
+    },
     "rexxliferaj__clipping": {
       "auto_clip": false,
       "brief": "RexxLifeRaj clipping campaign, $1.50 per 1K views | ClippingAlpha Skip to content Clipping 603 UGC 150 Logo 43 Music 182 Clip with AI Updated Updated 24 Nov 11:07 UTC For brands News Clipping platforms Clip with AI AlphaClub Data Join AlphaClub Sign in Sign up Sign in Platform: Content Rewards Promo art SOLID 71 RexxLifeRaj clipping campaign Post on TikTok, Instagram CPM $1.50 $1.50 per 1K views AFTER 10% FEE $1.35 $1.35 per 1K views after the 10% platform fee $1,000 of $1,000 left Join on Content Rewards Join Clip with AI Share Alert me 71 RexxLifeRaj Join on Content Rewards About GTA 6 footage paired with &quot;Handful of Diamond Rings&quot; by RexxLife Raj. Cut heists, shootouts, car chases and five star police standoffs, or odd scenes that land a punchline. Post to TikTok and Instagram",
@@ -1034,6 +1054,7 @@
     "cliphaus__yair-brachiyahu": "2026-11-26",
     "clippedin__skiimasktimmy": "2026-11-24",
     "clipping-hall-of-fame__jasontheween": "2026-11-24",
+    "clipping-mart__charles-noonan": "2026-11-30",
     "clipping-outlaws__meta-klage": "2026-11-24",
     "clipscales__podcast-patricia-ai-app": "2026-11-24",
     "clipster__clipping": "2026-11-24",
@@ -1103,6 +1124,7 @@
     "defaria-clipping-rewards__york-nights-smokedope2016": "2026-11-24",
     "defuser-gg__mid-roll": "2026-11-27",
     "denial__hostile": "2026-11-24",
+    "deniz-inan__high-energy": "2026-11-30",
     "dhan-aziz__music": "2026-11-24",
     "did-you-miss-me__music": "2026-11-24",
     "diegoloveless__clipping": "2026-11-24",
@@ -1132,6 +1154,7 @@
     "dopeboyoli__clipping": "2026-11-24",
     "double-coverage__brez-podcast": "2026-11-24",
     "double-coverage__pool": "2026-11-27",
+    "double-coverage__shannon-briggs": "2026-11-30",
     "double-coverage__trick-williams": "2026-11-24",
     "douxds__mane": "2026-11-24",
     "dovy-fx__hypepartnerships": "2026-11-25",
@@ -1241,6 +1264,7 @@
     "future-crime__your-nature-album": "2026-11-24",
     "futurecast__manifestation-app": "2026-11-24",
     "futurist-health__ugc": "2026-11-24",
+    "fx-city__trading-platform": "2026-11-30",
     "g2g__channel": "2026-11-24",
     "gabby-golf-girl__clipping": "2026-11-24",
     "gala__glp-1": "2026-11-24",
@@ -1325,6 +1349,7 @@
     "i-hate-models__clipping": "2026-11-24",
     "i-like-to-move-it__animal-movie-gym": "2026-11-24",
     "i-m-so-glad__melly-mike": "2026-11-24",
+    "i-wanna__music": "2026-11-30",
     "iceberg-black__wtf-clipping": "2026-11-25",
     "ikee-motola__clipping": "2026-11-24",
     "im-hurting__music": "2026-11-27",
@@ -1352,6 +1377,7 @@
     "jake-paul__mvp-pfl-interview": "2026-11-26",
     "jamie-jones__emmanuel-jal-shawang-live-footag": "2026-11-25",
     "jamieson__nasty-time": "2026-11-24",
+    "jamieson__podcast": "2026-11-30",
     "jason-pool__clipping": "2026-11-27",
     "jason-wojo__coach-and-mentor": "2026-11-24",
     "jay-dyer__clipping": "2026-11-24",
@@ -1464,6 +1490,7 @@
     "marc-simoncini-ultimate__virality": "2026-11-25",
     "mario-lopez-mindset__clipping": "2026-11-25",
     "market-calls__ugc": "2026-11-24",
+    "marlon__clipping": "2026-11-30",
     "mary-kutter__damn-i-love-you-multi-edit-camp": "2026-11-24",
     "matchday__fc-france": "2026-11-24",
     "matchday__fc-uk": "2026-11-24",
@@ -1507,6 +1534,7 @@
     "moose-toys__mrbeast-lab-b": "2026-11-25",
     "motion-clipping__house-la": "2026-11-24",
     "motivational-captions__clipping": "2026-11-25",
+    "motor6d-studios__jupiter-incident-guide": "2026-11-30",
     "moves__clipping": "2026-11-24",
     "movietone-news__pilot": "2026-11-25",
     "mpt__sam-wolfe": "2026-11-24",
@@ -1517,6 +1545,7 @@
     "music-promo-clippers__sentury-ft-jagged-edge-enough": "2026-11-24",
     "myles-morgan__clipping": "2026-11-24",
     "mystake__clipping": "2026-11-24",
+    "mystery-man__guess-the-4": "2026-11-30",
     "n3on-r3born__clipping-2": "2026-11-25",
     "naarlys-music-promo__where-have-you-been": "2026-11-24",
     "nacho__clipping": "2026-11-25",
@@ -1610,6 +1639,7 @@
     "ppcleaner__create-google-ads-saas": "2026-11-24",
     "pranos-inc-hologlass__clipping": "2026-11-25",
     "predator__clipping": "2026-11-24",
+    "preme__drake-livestream": "2026-11-30",
     "pretty-girl__music": "2026-11-24",
     "prime-pro-management__influencer": "2026-11-26",
     "prof__good-time-boy-album": "2026-11-24",
@@ -1623,8 +1653,10 @@
     "pupa-nas-t__golpe-master-at-work": "2026-11-26",
     "push-matcha__functional-matcha-latte-story": "2026-11-24",
     "quinta-conga__music": "2026-11-24",
+    "ramirez__music": "2026-11-30",
     "ranz-kyle__loom": "2026-11-26",
     "rare-americans-lola-lee__music": "2026-11-24",
+    "rarity-labs__ugc": "2026-11-30",
     "rascal-flatts__clipping": "2026-11-26",
     "rascals__clipping": "2026-11-24",
     "rayan-lekai__clipping": "2026-11-24",
@@ -1716,6 +1748,7 @@
     "skin-club__logo": "2026-11-24",
     "skin-club__logo-2": "2026-11-24",
     "sko-compounds__peptide-company": "2026-11-25",
+    "slash__press-circuit": "2026-11-30",
     "sleepwalk__music": "2026-11-24",
     "slime-mart__clipping": "2026-11-27",
     "slotbox__logo": "2026-11-24",
@@ -1832,7 +1865,9 @@
     "unbranded__music": "2026-11-26",
     "unbranded__podcast": "2026-11-28",
     "unbranded__popular-meme": "2026-11-25",
+    "unbranded__trends": "2026-11-30",
     "unbranded__tv-show": "2026-11-25",
+    "unbranded__tv-show-2": "2026-11-30",
     "unbranded__ugc": "2026-11-24",
     "under-the-covers__solo-b": "2026-11-27",
     "underdog-regime__back-n-dat-mode": "2026-11-24",
@@ -1868,6 +1903,7 @@
     "vintage-vuitton__music-2": "2026-11-24",
     "vio-arabic__clipping": "2026-11-24",
     "violento__cxmxlot": "2026-11-24",
+    "viralsocials__dean-frost-biohacking-and-cold-exposure": "2026-11-30",
     "visionplay-entertainment__looze-cannon-everybody-have-fun": "2026-11-25",
     "vita__ugc": "2026-11-24",
     "voetbalinc__yousri-el-anbri-netherlands-or-morocco": "2026-11-25",
@@ -1921,6 +1957,7 @@
     "zalbecino__ciel-sallume-france": "2026-11-24",
     "zane-walker__clipping": "2026-11-25",
     "zayh-mitchell__clipping": "2026-11-26",
+    "zen-n__clipping": "2026-11-30",
     "zencut__ugc": "2026-11-24",
     "zero__clipping": "2026-11-25",
     "zeta__clipping": "2026-11-26",
@@ -1938,13 +1975,13 @@
   },
   "health": {
     "analytics": {
-      "fails": 12,
+      "fails": 13,
       "last_error": "HTTPError: 410 Client Error: Gone for url: https://api.github.com/repos/erayclipp/coachlim-clipper/issues",
-      "last_fail": "2026-11-29T15:03:23.095895+00:00"
+      "last_fail": "2026-11-30T11:10:10.519813+00:00"
     }
   },
   "last_run": {
-    "analytics": "2026-11-29T15:03:12.796783+00:00",
+    "analytics": "2026-11-30T11:09:52.529191+00:00",
     "learn": "2026-11-30T07:09:25.701651+00:00"
   },
   "posts": [],
