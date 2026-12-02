@@ -376,7 +376,7 @@ def joined_streamers(state):
     out = []
     recs = sorted((state.get("campaigns") or {}).values(), key=lambda r: r.get("status") != "joined")
     for rec in recs:
-        if rec.get("status") in ACTIVE and rec.get("auto_clip") and rec.get("twitch_login"):
+        if rec.get("status") == "joined" and rec.get("auto_clip") and rec.get("twitch_login"):
             out.append({"name": rec["twitch_login"], "platform": "twitch", "channel": rec["twitch_login"],
                         "enabled": True, "campaign": rec["name"], "campaign_id": rec["id"],
                         "campaign_joined": rec.get("status") == "joined"})
