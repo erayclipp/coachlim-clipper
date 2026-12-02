@@ -44,7 +44,7 @@ clip:
   candidates_per_hour: 6          # loud moments sent to Claude for judging, scaled the same way
   max_candidates: 70
   transcribe_minutes: 50          # audio sent for transcription per stream; keeps long streams fast and inside Groq's hourly limit
-  min_score: 7                    # Claude score (1-10) needed to post automatically
+  min_score: 6                    # Claude score (1-10) needed to post automatically
   commentary: false               # true adds rotating context lines under the hook (off: the hook stays alone)
 
 signals:
