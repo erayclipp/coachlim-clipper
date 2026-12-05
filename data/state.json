@@ -2443,6 +2443,57 @@
       "vod": "twitch:v2950155284",
       "vod_url": "https://www.twitch.tv/videos/2950155284",
       "why": "Der Streamer steigert sich in einen \u00fcbertriebenen Rant \u00fcber Berliner/Krapfen/Kreppel, w\u00e4hrend Chat explodiert; endet mit dem klaren Schlusssatz."
+    },
+    "f49da687b9": {
+      "asset_id": 837801515,
+      "caption": "digga die Rente wird so hart \ud83d\ude2d\ud83d\udc80",
+      "context": "",
+      "created": "2026-12-05T18:42:04.752492+00:00",
+      "duration": 29.2,
+      "email_message_id": "<179649692468.2196.7239170095426543246@gmail.com>",
+      "emailed_at": "2026-12-05T18:55:32.275697+00:00",
+      "end": 1512.5,
+      "facecam": true,
+      "file": "f49da687b9.mp4",
+      "framing": "The streamer is reacting to a TikTok video with important caption text that spans about half the frame width, and the facecam is in the bottom right corner.",
+      "handle": null,
+      "hook": "Bro spoilert dir dein ganzes Leben bis zur Rente \ud83d\udc80",
+      "hook_options": [
+        "Coach erkl\u00e4rt das Leben in 30 Sekunden \ud83d\udc80",
+        "Bro hat die Rente komplett durchgerechnet \ud83d\ude2d",
+        "Wenn dein Streamer dir das Leben erkl\u00e4rt \ud83d\udc80",
+        "POV: Coach ruiniert dir mit einer Rede die Zukunft \ud83d\ude2d",
+        "Chat, wir sind alle am Ende \ud83d\udc80",
+        "Bro hat die Rente komplett durchgerechnet \ud83d\ude2d"
+      ],
+      "hook_score": 8,
+      "id": "f49da687b9",
+      "issue": 3,
+      "layout": "cam+wide",
+      "live": true,
+      "live_signal": "4 viewers clipped this live",
+      "local_file": "/home/runner/work/coachlim-clipper/coachlim-clipper/work/live_v2950155284_1463/f49da687b9.mp4",
+      "media_url": "https://github.com/erayclipp/coachlim-clipper/releases/download/queue/f49da687b9.mp4",
+      "posts": {},
+      "preapproval": false,
+      "punch_at": 0,
+      "punch_text": "",
+      "said": "wenn du keine Zeit hast, hast du viel Geld. Wenn du viel Geld hast, viel Zeit hast, bist du wahrscheinlich schon so alt, dass du in Rente bist, amaneike, und dann kannst du diese nicht mehr ausleben. Ja, ne, du bist gefickt. Egal, wie wir es drehen in diesem Leben, wir werden nie wirklich die perfekte Zeit haben. Wir werden wahrscheinlich wirklich nie die perfekte Zeit haben. Bis wir zu dem Zeitpunkt kommen, wo wir wirklich einfach nur chillen k\u00f6nnen und Geld haben, Rentemente, Schwanzmanns, werden wir wahrscheinlich schon alle mit G-St\u00f6cken gehen und Kr\u00fccken und Schmerzen an Eiern, H\u00e4morrhoid",
+      "score": 6,
+      "sent_caption": "digga die Rente wird so hart \ud83d\ude2d\ud83d\udc80\n\nStreamer: Coachlim\n#twitch #deutsch #funny #fyp #viral #coachlim",
+      "sent_title": "Coach rechnet die Rente durch und alles ist vorbei \ud83d\udc80 #shorts",
+      "speed": 1.3,
+      "start": 1474.5,
+      "status": "approved",
+      "streamer": "Coachlim",
+      "tags": [
+        "funny_line",
+        "reaction"
+      ],
+      "title": "Coach rechnet die Rente durch und alles ist vorbei \ud83d\udc80",
+      "vod": "twitch:v2950155284",
+      "vod_url": "https://www.twitch.tv/videos/2950155284",
+      "why": "Der Streamer redet sich in eine Rant \u00fcber Zeit, Geld und Rente und endet bei Gehstock und H\u00e4morrhoiden; trocken und \u00fcbertrieben, 4 Viewer haben es geclippt."
     }
   },
   "email": {
@@ -2453,9 +2504,16 @@
         "date": "2026-12-05",
         "subject": "Post now: POV: du sagst Kreppel statt Berliner in seinem Chat \ud83d\udc80 (6/10)",
         "test": false
+      },
+      {
+        "at": "2026-12-05T18:55:32.275697+00:00",
+        "clip": "f49da687b9",
+        "date": "2026-12-05",
+        "subject": "Post now: Bro spoilert dir dein ganzes Leben bis zur Rente \ud83d\udc80 (6/10)",
+        "test": false
       }
     ],
-    "replies_at": "2026-12-05T17:53:26.689594+00:00"
+    "replies_at": "2026-12-05T18:55:07.715274+00:00"
   },
   "health": {
     "analytics": {
