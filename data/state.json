@@ -2638,6 +2638,8 @@
       "context": "",
       "created": "2026-12-06T01:38:00.265249+00:00",
       "duration": 27.7,
+      "email_message_id": "<179655557560.3036.14670785821618421283@gmail.com>",
+      "emailed_at": "2026-12-06T11:13:01.007087+00:00",
       "end": 9158.0,
       "facecam": false,
       "file": "ed8d4807bd.mp4",
@@ -2664,6 +2666,8 @@
       "punch_text": "Ich glaube, ich bin Albaner",
       "said": "Omi, was w\u00fcrdest du f\u00fcr mich kochen, Omi? Was w\u00fcrde dir so in den Sinn kommen? Alles, wenn du vor mir nackt bist. Aber ich darf kein... Aber ich darf kein Schwein essen, Omi. Ich hoffe, das ist nicht schlimm. Schwein darf ich nicht essen, leider. Bist du T\u00fcrke oder Kurde oder so? Ich glaube, f\u00fcr dich auch kein Schwein. Ja, sch\u00f6n. Ich bin Albaner. Albaner, sagt das euch was? T\u00f6rke, T\u00f6rke sind wir nicht.",
       "score": 7,
+      "sent_caption": "Omi hat null Filter und Coach kommt nicht mehr klar \ud83d\ude2d\ud83d\udc80\n\nStreamer: Coachlim\n#twitch #deutsch #funny #fyp #viral #coachlim",
+      "sent_title": "Ich frag Omi, was sie f\u00fcr mich kocht \ud83d\ude2d #shorts",
       "speed": 1.3,
       "start": 9122.0,
       "status": "approved",
@@ -2750,6 +2754,13 @@
         "clip": "722fb9475a",
         "date": "2026-12-05",
         "subject": "Post now: Wenn dir jemand sein Auge spendet und du nicht nachfragst \ud83d\udc80 (6/10)",
+        "test": false
+      },
+      {
+        "at": "2026-12-06T11:13:01.007087+00:00",
+        "clip": "ed8d4807bd",
+        "date": "2026-12-06",
+        "subject": "Post now: Bro erz\u00e4hlt Omas, dass er kein Schwein essen darf \ud83d\ude2d (7/10)",
         "test": false
       }
     ],
