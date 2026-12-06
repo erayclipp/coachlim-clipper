@@ -2514,6 +2514,8 @@
       "context": "",
       "created": "2026-12-05T19:13:18.304612+00:00",
       "duration": 20.8,
+      "email_message_id": "<179657703724.3106.7719456779391002130@gmail.com>",
+      "emailed_at": "2026-12-06T17:10:44.389170+00:00",
       "end": 3557.0,
       "facecam": true,
       "file": "568e169fe1.mp4",
@@ -2542,6 +2544,8 @@
       "punch_text": "Als w\u00e4re das Beleidigung",
       "said": "gewinnen k\u00f6nnen. Wenn er so reinkommt in den Mikrofon und von Seite herein redet, damit er jeden Ton richtig trifft, dann wei\u00df er es mit Ernst, Bruder. Ja, wenn jeder so denkt, wenn jeder so denkt, ey, lass mal nicht arbeiten, lass mal nicht arbeiten, dann passiert genau diese Krise, die wir gerade haben. Blond, blond. Ich mach immer meine Aufgabe, sage es nur einem nicht. Er schreit blond. Er tut wie wenn blond sein Bruder ein Strafverbrechen ist, ha. Blond Haare werben, er tut so wie wenn es Klingenverbrechen w\u00e4re. Er schreit einfach nur blond, als w\u00e4re das Beleidigung, ha.",
       "score": 6,
+      "sent_caption": "bro schreit blond als w\u00e4r das ne Straftat \ud83d\ude2d\ud83d\udc80\n\nStreamer: Coachlim\n#twitch #deutsch #funny #fyp #viral #coachlim",
+      "sent_title": "Er schreit nur \"blond\" im Among Us \ud83d\udc80 #shorts",
       "speed": 1.3,
       "start": 3530.0,
       "status": "approved",
@@ -2781,9 +2785,16 @@
         "date": "2026-12-06",
         "subject": "Post now: Bro erz\u00e4hlt Omas, dass er kein Schwein essen darf \ud83d\ude2d (7/10)",
         "test": false
+      },
+      {
+        "at": "2026-12-06T17:10:44.389170+00:00",
+        "clip": "568e169fe1",
+        "date": "2026-12-06",
+        "subject": "Post now: Bro schreit im Among Us die ganze Zeit nur \u201eblond\u201c \ud83d\udc80 (6/10)",
+        "test": false
       }
     ],
-    "replies_at": "2026-12-06T16:05:44.819773+00:00"
+    "replies_at": "2026-12-06T17:10:34.859681+00:00"
   },
   "health": {
     "analytics": {
