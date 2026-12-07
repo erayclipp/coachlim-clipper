@@ -2645,6 +2645,55 @@
       "vod_url": "https://www.twitch.tv/videos/2950155284",
       "why": "Ein vorgelesener Witz \u00fcber eine Augenspende baut sich auf, Coach fragt entsetzt 'was hast du getan' und die Pointe 'Zyklop geworden, Bruder' l\u00e4sst den Chat explodieren."
     },
+    "79c02b9ed8": {
+      "asset_id": 847421916,
+      "caption": "der Chat hat null Gnade gehabt digga \ud83d\ude2d\ud83d\udc80",
+      "context": "",
+      "created": "2026-12-07T21:19:53.621817+00:00",
+      "duration": 29.2,
+      "email_message_id": "<179667848835.3250.13517422035627730337@gmail.com>",
+      "emailed_at": "2026-12-07T21:21:38.472709+00:00",
+      "end": 723.0,
+      "facecam": false,
+      "file": "79c02b9ed8.mp4",
+      "framing": "The frame is a full-screen real-camera view of the streamer, not a webcam overlay on a game. He sits near the center, so a narrow slice around x=0.5 captures him.",
+      "handle": null,
+      "hook": "Ich hab live kommentiert und mich nicht mehr in den Chat getraut \ud83d\ude2d",
+      "hook_options": [
+        "Bro kommentiert ein Halbfinale und der Chat zerlegt ihn \ud83d\udc80",
+        "Als ich live im TV so abgeliefert hab \ud83d\ude2d",
+        "Ich hab dreimal in den Chat geschaut und bereut \ud83d\udc80",
+        "POV: du kommentierst ein Halbfinale und der Chat hasst es \ud83d\ude2d",
+        "Der erste Chat-Kommentar hat mich direkt zerst\u00f6rt \ud83e\udd23",
+        "Ich hab dreimal in den Chat geschaut und bereut \ud83d\udc80"
+      ],
+      "hook_score": 8,
+      "id": "79c02b9ed8",
+      "issue": 9,
+      "layout": "fill",
+      "local_file": "/home/runner/work/coachlim-clipper/coachlim-clipper/work/0073e5e3a3/79c02b9ed8.mp4",
+      "media_url": "https://github.com/erayclipp/coachlim-clipper/releases/download/queue/79c02b9ed8.mp4",
+      "posts": {},
+      "preapproval": false,
+      "punch_at": 34.66,
+      "punch_text": "Der hat keine Ahnung",
+      "said": "finale von focus gegen die nl kommentiert wie ich geschossen habe war wie ich geschossen habe ich schw\u00f6re auf alles bruder ich hab nicht mal mehr ich habe ich nicht mal mehr getraut in den chat zu schauen wurde ich habe drei mal im chat geschaut erst einmal habe ich im chat geschaut, wie viele Subs, damit der Schwanz daneben gestummt wird. Zweite Mal habe ich im Chat geschaut, ich schw\u00f6re, die erste Nachricht, was ich lese, kann der Peach daneben mal die Fresse halten, der hat keine Ahnung. Ja.",
+      "score": 7,
+      "sent_caption": "der Chat hat null Gnade gehabt digga \ud83d\ude2d\ud83d\udc80\n\nStreamer: Coachlim\n#twitch #deutsch #funny #fyp #viral #coachlim",
+      "sent_title": "Halbfinale kommentiert und der Chat hat ihn zerlegt \ud83d\udc80 #shorts",
+      "speed": 1.3,
+      "start": 685.0,
+      "status": "approved",
+      "streamer": "Coachlim",
+      "tags": [
+        "reaction",
+        "funny_line"
+      ],
+      "title": "Halbfinale kommentiert und der Chat hat ihn zerlegt \ud83d\udc80",
+      "vod": "twitch:v2952192497",
+      "vod_url": "https://www.twitch.tv/videos/2952192497",
+      "why": "Streamer erz\u00e4hlt selbstironisch, wie er das Halbfinale kommentiert hat und was der Chat dazu schrieb; Chat lacht 15x \u00fcber Normal."
+    },
     "82010157ec": {
       "asset_id": 839029099,
       "caption": "Gassi mit Auto, ehrlich safe der beste Move \ud83d\ude2d",
@@ -2693,6 +2742,51 @@
       "vod": "twitch:v2950155284",
       "vod_url": "https://www.twitch.tv/videos/2950155284",
       "why": "Coach quatscht zwei Fremde an, die nachts mit dem Auto spazieren fahren, und bringt es mit der Gassi-Line auf den Punkt; Chat lachte."
+    },
+    "c1fdeb2a66": {
+      "asset_id": 847426727,
+      "caption": "Lichtreflexionen digga, ehrenlos \ud83d\ude2d",
+      "context": "",
+      "created": "2026-12-07T21:21:26.934604+00:00",
+      "duration": 25.4,
+      "end": 541.0,
+      "facecam": false,
+      "file": "c1fdeb2a66.mp4",
+      "framing": "The whole frame is the streamer's real camera feed with no separate webcam overlay, and he sits near the center, so a narrow slice around x\u22480.5 keeps him in view.",
+      "handle": null,
+      "hook": "Chat sagt ich hab Haarausfall, ich sag das ist nur Licht \ud83d\udc80",
+      "hook_options": [
+        "Ein Friseurmeister hat meine Haare angeschaut und jetzt eskaliert's \ud83d\ude2d",
+        "Bro leugnet seinen Haarausfall komplett \ud83d\udc80",
+        "Ich hab keinen Haarausfall, das sind nur Lichtreflexionen \ud83e\udd23",
+        "POV: dein Chat roastet deine Frisur \ud83d\ude2d",
+        "Er hat einen Plan gegen seine Halbglatze \ud83d\udc80",
+        "Bro leugnet seinen Haarausfall komplett \ud83d\udc80"
+      ],
+      "hook_score": 8,
+      "id": "c1fdeb2a66",
+      "issue": 10,
+      "layout": "fill",
+      "local_file": "/home/runner/work/coachlim-clipper/coachlim-clipper/work/0073e5e3a3/c1fdeb2a66.mp4",
+      "media_url": "https://github.com/erayclipp/coachlim-clipper/releases/download/queue/c1fdeb2a66.mp4",
+      "posts": {},
+      "preapproval": false,
+      "punch_at": 0,
+      "punch_text": "",
+      "said": "die n\u00e4mlich alle meinen Schwanz lutschen, okay? Weil gestern hat eine Friseurmeisterin meine Haare angeschaut und ich habe keinen Haarausfall. K\u00f6nnt ihr mir aneinblasen. Was? Ich habe keinen Haarausfall. Das sind nur Lichtreflektionen. Meinen Haaren geht es gut. Tamam? K\u00f6nnt ihr mir alle einen Kauen aneinblasen. Wartet ab. Wir haben ausgemacht gestern. Ich lasse jetzt meine Haare wachsen ein bisschen und dann guck, was f\u00fcr eine Dauerwelle ich reinmache. David Hesselhoff-Style, amanecki. David Hesselhoff-Style, amanecki.",
+      "score": 6,
+      "speed": 1.3,
+      "start": 508.0,
+      "status": "approved",
+      "streamer": "Coachlim",
+      "tags": [
+        "funny_line",
+        "reaction"
+      ],
+      "title": "Haarausfall? Nein, nur Lichtreflexionen \ud83d\udc80",
+      "vod": "twitch:v2952192497",
+      "vod_url": "https://www.twitch.tv/videos/2952192497",
+      "why": "Streamer verteidigt sich absurd gegen Haarausfall-Vorw\u00fcrfe und k\u00fcndigt Dauerwelle an; Chat roastet ihn."
     },
     "ed8d4807bd": {
       "asset_id": 839020487,
@@ -2846,6 +2940,13 @@
         "clip": "065ab4c135",
         "date": "2026-12-07",
         "subject": "Post now: Ich hab auf dem Weihnachtsmarkt nur nach was ohne Schwein gefragt \ud83d\udc80 (6/10)",
+        "test": false
+      },
+      {
+        "at": "2026-12-07T21:21:38.472709+00:00",
+        "clip": "79c02b9ed8",
+        "date": "2026-12-07",
+        "subject": "Post now: Ich hab live kommentiert und mich nicht mehr in den Chat getraut \ud83d\ude2d (7/10)",
         "test": false
       }
     ],
@@ -3003,7 +3104,7 @@
     "2026-12-02": 0.0951,
     "2026-12-05": 0.0151,
     "2026-12-06": 0.0794,
-    "2026-12-07": 0.0153
+    "2026-12-07": 0.0651
   },
   "status_updated": "2026-12-07T21:15:37.370552+00:00",
   "streamers": {
