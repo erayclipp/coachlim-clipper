@@ -2591,6 +2591,7 @@
       "why": "Der Streamer macht sich \u00fcber einen Mitspieler lustig, der im Among Us st\u00e4ndig 'blond' schreit, als w\u00e4re es eine Beleidigung; der Chat lacht und Zuschauer haben es geclippt."
     },
     "722fb9475a": {
+      "asset_deleted": true,
       "asset_id": 837860773,
       "caption": "digga der Chat ist komplett ausgerastet \ud83d\ude2d\ud83d\udc80",
       "context": "",
@@ -2615,6 +2616,7 @@
       "hook_score": 8,
       "id": "722fb9475a",
       "issue": 4,
+      "issue_closed": true,
       "layout": "cam+fill",
       "live": true,
       "live_signal": "chat exploded live (3.9x normal)",
@@ -2630,7 +2632,7 @@
       "sent_title": "Wenn dir jemand freiwillig ein Auge spendet \ud83d\udc80 #shorts",
       "speed": 1.3,
       "start": 3014.0,
-      "status": "approved",
+      "status": "expired",
       "streamer": "Coachlim",
       "tags": [
         "funny_line",
@@ -2845,7 +2847,7 @@
         "test": false
       }
     ],
-    "replies_at": "2026-12-07T18:02:59.287645+00:00"
+    "replies_at": "2026-12-07T19:02:58.621515+00:00"
   },
   "health": {
     "analytics": {
@@ -2999,7 +3001,7 @@
     "2026-12-05": 0.0151,
     "2026-12-06": 0.0794
   },
-  "status_updated": "2026-12-07T18:03:02.364911+00:00",
+  "status_updated": "2026-12-07T19:03:04.792784+00:00",
   "streamers": {
     "Coachlim": {
       "facecam": true
