@@ -2,6 +2,7 @@
   "alerts": {},
   "clips": {
     "2ec45584d7": {
+      "asset_deleted": true,
       "asset_id": 837776393,
       "caption": "bro hat was gegen Kreppel und Krapfen \ud83d\ude2d\ud83d\udc80",
       "context": "",
@@ -26,6 +27,7 @@
       "hook_score": 8,
       "id": "2ec45584d7",
       "issue": 2,
+      "issue_closed": true,
       "layout": "cam+fill",
       "live": true,
       "live_signal": "chat exploded live (4.2x normal)",
@@ -41,7 +43,7 @@
       "sent_title": "Digga rastet aus wegen Krapfen und Kreppel \ud83d\udc80 #shorts",
       "speed": 1.3,
       "start": 1401.0,
-      "status": "approved",
+      "status": "expired",
       "streamer": "Coachlim",
       "tags": [
         "reaction",
@@ -53,11 +55,14 @@
       "why": "Der Streamer steigert sich in einen \u00fcbertriebenen Rant \u00fcber Berliner/Krapfen/Kreppel, w\u00e4hrend Chat explodiert; endet mit dem klaren Schlusssatz."
     },
     "568e169fe1": {
+      "asset_deleted": true,
       "asset_id": 837897564,
       "caption": "bro schreit blond als w\u00e4r das ne Straftat \ud83d\ude2d\ud83d\udc80",
       "context": "",
       "created": "2026-12-05T19:13:18.304612+00:00",
       "duration": 20.8,
+      "email_message_id": "<179657703724.3106.7719456779391002130@gmail.com>",
+      "emailed_at": "2026-12-06T17:10:44.389170+00:00",
       "end": 3557.0,
       "facecam": true,
       "file": "568e169fe1.mp4",
@@ -75,6 +80,7 @@
       "hook_score": 8,
       "id": "568e169fe1",
       "issue": 5,
+      "issue_closed": true,
       "layout": "cam+fill",
       "live": true,
       "live_signal": "2 viewers clipped this live",
@@ -86,9 +92,11 @@
       "punch_text": "Als w\u00e4re das Beleidigung",
       "said": "gewinnen k\u00f6nnen. Wenn er so reinkommt in den Mikrofon und von Seite herein redet, damit er jeden Ton richtig trifft, dann wei\u00df er es mit Ernst, Bruder. Ja, wenn jeder so denkt, wenn jeder so denkt, ey, lass mal nicht arbeiten, lass mal nicht arbeiten, dann passiert genau diese Krise, die wir gerade haben. Blond, blond. Ich mach immer meine Aufgabe, sage es nur einem nicht. Er schreit blond. Er tut wie wenn blond sein Bruder ein Strafverbrechen ist, ha. Blond Haare werben, er tut so wie wenn es Klingenverbrechen w\u00e4re. Er schreit einfach nur blond, als w\u00e4re das Beleidigung, ha.",
       "score": 6,
+      "sent_caption": "bro schreit blond als w\u00e4r das ne Straftat \ud83d\ude2d\ud83d\udc80\n\nStreamer: Coachlim\n#twitch #deutsch #funny #fyp #viral #coachlim",
+      "sent_title": "Er schreit nur \"blond\" im Among Us \ud83d\udc80 #shorts",
       "speed": 1.3,
       "start": 3530.0,
-      "status": "approved",
+      "status": "expired",
       "streamer": "Coachlim",
       "tags": [
         "reaction",
@@ -100,11 +108,14 @@
       "why": "Der Streamer macht sich \u00fcber einen Mitspieler lustig, der im Among Us st\u00e4ndig 'blond' schreit, als w\u00e4re es eine Beleidigung; der Chat lacht und Zuschauer haben es geclippt."
     },
     "722fb9475a": {
+      "asset_deleted": true,
       "asset_id": 837860773,
       "caption": "digga der Chat ist komplett ausgerastet \ud83d\ude2d\ud83d\udc80",
       "context": "",
       "created": "2026-12-05T19:00:36.120715+00:00",
       "duration": 26.5,
+      "email_message_id": "<179649780517.2394.907905766073982094@gmail.com>",
+      "emailed_at": "2026-12-05T19:10:14.658164+00:00",
       "end": 3048.5,
       "facecam": true,
       "file": "722fb9475a.mp4",
@@ -122,6 +133,7 @@
       "hook_score": 8,
       "id": "722fb9475a",
       "issue": 4,
+      "issue_closed": true,
       "layout": "cam+fill",
       "live": true,
       "live_signal": "chat exploded live (3.9x normal)",
@@ -133,9 +145,11 @@
       "punch_text": "",
       "said": "Hey Coach, ich habe letztens auf einem Auge mein Auge nicht verloren. Ich w\u00fcnschte, ich k\u00f6nnte wieder richtig sehen. Oh Mann, Manager, ich hoffe, ich kann dich bald wieder gl\u00fccklich sehen. Hey Coach, jemand hat mir freiwillig sein Auge gespendet. Ich kann wieder richtig sehen. Coach? Coach, was hast du getan? einfach, einfach, kann er es einfach spielen, einfach zum Ticlo",
       "score": 6,
+      "sent_caption": "digga der Chat ist komplett ausgerastet \ud83d\ude2d\ud83d\udc80\n\nStreamer: Coachlim\n#twitch #deutsch #funny #fyp #viral #coachlim",
+      "sent_title": "Wenn dir jemand freiwillig ein Auge spendet \ud83d\udc80 #shorts",
       "speed": 1.3,
       "start": 3014.0,
-      "status": "approved",
+      "status": "expired",
       "streamer": "Coachlim",
       "tags": [
         "funny_line",
@@ -146,7 +160,55 @@
       "vod_url": "https://www.twitch.tv/videos/2950155284",
       "why": "Ein vorgelesener Witz \u00fcber eine Augenspende baut sich auf, Coach fragt entsetzt 'was hast du getan' und die Pointe 'Zyklop geworden, Bruder' l\u00e4sst den Chat explodieren."
     },
+    "e9f4693d38": {
+      "asset_id": 847664704,
+      "caption": "bro erkl\u00e4rt dem Chat seinen Blitzer wie vor Gericht \ud83d\ude2d",
+      "context": "",
+      "created": "2026-12-07T22:33:49.457757+00:00",
+      "duration": 28.5,
+      "end": 10334.0,
+      "facecam": false,
+      "file": "e9f4693d38.mp4",
+      "framing": "The whole frame is the streamer's real-life camera feed with no separate webcam overlay, and he sits near the center, so a narrow slice around him works.",
+      "handle": null,
+      "hook": "Chat fragt mich ernsthaft, warum ich mich blitzen lasse \ud83d\udc80",
+      "hook_options": [
+        "Wenn du nach dem Blitzer Fragen beantworten musst \ud83d\ude2d",
+        "Chat fragt, warum ich mich blitzen lasse \ud83d\udc80",
+        "Er l\u00e4sst sich blitzen und chattet kriegt Fragen \ud83d\ude2d",
+        "POV: Chat verh\u00f6rt dich nach dem Blitzer \ud83d\udc80",
+        "Ich wurde geblitzt und Chat dreht durch \ud83e\udd23",
+        "Chat verh\u00f6rt ihn, warum er sich blitzen l\u00e4sst \ud83d\udc80"
+      ],
+      "hook_score": 7,
+      "id": "e9f4693d38",
+      "issue": 11,
+      "layout": "fill",
+      "live": true,
+      "live_signal": "3 viewers clipped this live",
+      "local_file": "/home/runner/work/coachlim-clipper/coachlim-clipper/work/live_v2952222036_10297/e9f4693d38.mp4",
+      "media_url": "https://github.com/erayclipp/coachlim-clipper/releases/download/queue/e9f4693d38.mp4",
+      "posts": {},
+      "preapproval": false,
+      "punch_at": 36.32,
+      "punch_text": "Ich hab gesagt, ja, blitz",
+      "said": "die denken in mein auto rein hat mit mir geredet mir einen kuss gegeben und ist rausgekommen was soll ich erz\u00e4hlen ich bin so gefahren was soll ich machen heiner schreibt mit alkohol bruder was ist das jetzt f\u00fcr eine frage mit alkohol blitzer hat den alkoholtest gemacht du schwanz was ist hier eine frage was kommen hier f\u00fcr fragen warum l\u00e4sst du dich blitzen die n\u00e4chste frage Guck mal, warum l\u00e4sst du dich blitzen? Ja, ne, ich hab dich blitzen lassen. Der hat gefragt, darf ich dich blitzen? Ich hab gesagt, ja, blitz.",
+      "score": 6,
+      "speed": 1.3,
+      "start": 10297.0,
+      "status": "approved",
+      "streamer": "Coachlim",
+      "tags": [
+        "funny_line",
+        "reaction"
+      ],
+      "title": "Chat fragt, warum er sich blitzen l\u00e4sst \ud83d\udc80",
+      "vod": "twitch:v2952222036",
+      "vod_url": "https://www.twitch.tv/videos/2952222036",
+      "why": "Der Streamer reagiert sarkastisch auf die Chat-Fragen zum Blitzer und kontert mit absurden Erkl\u00e4rungen, der Chat feiert es."
+    },
     "f49da687b9": {
+      "asset_deleted": true,
       "asset_id": 837801515,
       "caption": "digga die Rente wird so hart \ud83d\ude2d\ud83d\udc80",
       "context": "",
@@ -171,6 +233,7 @@
       "hook_score": 8,
       "id": "f49da687b9",
       "issue": 3,
+      "issue_closed": true,
       "layout": "cam+wide",
       "live": true,
       "live_signal": "4 viewers clipped this live",
@@ -186,7 +249,7 @@
       "sent_title": "Coach rechnet die Rente durch und alles ist vorbei \ud83d\udc80 #shorts",
       "speed": 1.3,
       "start": 1474.5,
-      "status": "approved",
+      "status": "expired",
       "streamer": "Coachlim",
       "tags": [
         "funny_line",
@@ -200,6 +263,7 @@
   },
   "health": {},
   "spend": {
-    "2026-12-05": 0.1813
+    "2026-12-05": 0.1813,
+    "2026-12-07": 0.033
   }
 }
