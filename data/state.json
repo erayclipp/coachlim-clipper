@@ -2487,6 +2487,7 @@
       "why": "Coach erz\u00e4hlt emp\u00f6rt, wie ein Verk\u00e4ufer wegen einer harmlosen Frage ausgerastet ist; viel geclippt."
     },
     "2ec45584d7": {
+      "asset_deleted": true,
       "asset_id": 837776393,
       "caption": "bro hat was gegen Kreppel und Krapfen \ud83d\ude2d\ud83d\udc80",
       "context": "",
@@ -2511,6 +2512,7 @@
       "hook_score": 8,
       "id": "2ec45584d7",
       "issue": 2,
+      "issue_closed": true,
       "layout": "cam+fill",
       "live": true,
       "live_signal": "chat exploded live (4.2x normal)",
@@ -2526,7 +2528,7 @@
       "sent_title": "Digga rastet aus wegen Krapfen und Kreppel \ud83d\udc80 #shorts",
       "speed": 1.3,
       "start": 1401.0,
-      "status": "approved",
+      "status": "expired",
       "streamer": "Coachlim",
       "tags": [
         "reaction",
@@ -2738,6 +2740,7 @@
       "why": "Coach setzt sich zu \u00e4lteren Damen, Omi liefert eine trockene Antwort, dazu die Schwein/Albaner-Nummer; Chat lachte 43x \u00fcber Normal."
     },
     "f49da687b9": {
+      "asset_deleted": true,
       "asset_id": 837801515,
       "caption": "digga die Rente wird so hart \ud83d\ude2d\ud83d\udc80",
       "context": "",
@@ -2762,6 +2765,7 @@
       "hook_score": 8,
       "id": "f49da687b9",
       "issue": 3,
+      "issue_closed": true,
       "layout": "cam+wide",
       "live": true,
       "live_signal": "4 viewers clipped this live",
@@ -2777,7 +2781,7 @@
       "sent_title": "Coach rechnet die Rente durch und alles ist vorbei \ud83d\udc80 #shorts",
       "speed": 1.3,
       "start": 1474.5,
-      "status": "approved",
+      "status": "expired",
       "streamer": "Coachlim",
       "tags": [
         "funny_line",
