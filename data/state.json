@@ -3206,6 +3206,53 @@
       "vod": "twitch:v2950155284",
       "vod_url": "https://www.twitch.tv/videos/2950155284",
       "why": "Der Streamer redet sich in eine Rant \u00fcber Zeit, Geld und Rente und endet bei Gehstock und H\u00e4morrhoiden; trocken und \u00fcbertrieben, 4 Viewer haben es geclippt."
+    },
+    "fc933113aa": {
+      "asset_id": 852583902,
+      "caption": "der Bart hat uns komplett zerst\u00f6rt \ud83d\ude2d\ud83d\udc80",
+      "context": "",
+      "created": "2026-12-08T22:27:22.677684+00:00",
+      "duration": 24.6,
+      "end": 14241.0,
+      "facecam": true,
+      "file": "fc933113aa.mp4",
+      "framing": "The two men talk about 0.15 of the frame width apart, and the frames also cut to a wide shot of the whole line of women, so a narrow crop would lose context.",
+      "handle": null,
+      "hook": "POV: Der Typ kommt mit DEM Bart an und wir roasten ihn \ud83d\udc80",
+      "hook_options": [
+        "Digga, was ist das f\u00fcr ein Bart \ud83d\ude2d",
+        "Als wir seinen Bart gesehen haben \ud83d\udc80",
+        "POV: Der Typ kommt mit DEM Bart an \ud83d\ude2d",
+        "Bro hat mehr Bart als Haare \ud83d\udc80",
+        "Chat, guckt euch diesen Bart an \ud83e\udd23",
+        "Digga, was ist das f\u00fcr ein Bart \ud83d\ude2d"
+      ],
+      "hook_score": 7,
+      "id": "fc933113aa",
+      "issue": 16,
+      "layout": "cam+wide",
+      "live": true,
+      "live_signal": "chat exploded live (3.4x normal)",
+      "local_file": "/home/runner/work/coachlim-clipper/coachlim-clipper/work/live_v2953073093_14160/fc933113aa.mp4",
+      "media_url": "https://github.com/erayclipp/coachlim-clipper/releases/download/queue/fc933113aa.mp4",
+      "posts": {},
+      "preapproval": false,
+      "punch_at": 0,
+      "punch_text": "",
+      "said": "Das ist MMA. Wir sind gefickt. Was ist das denn f\u00fcr ein Bart, Bruder? Was hat denn f\u00fcr ein Bart, Bruder? Ich bin tot, ey. Was kommt hier rein? Guck mal, guck mal. Das sieht einfach geklebt aus. Warum? Er hat mehr Bart, als Haare auf Kopf war. Das ist kein Ziegenbart, aber ein Schweinebartler. Ein Schweinebartler.",
+      "score": 6,
+      "speed": 1.3,
+      "start": 14209.0,
+      "status": "approved",
+      "streamer": "Coachlim",
+      "tags": [
+        "reaction",
+        "funny_line"
+      ],
+      "title": "Digga, dieser Bart geht bis zum Bauch \ud83d\udc80",
+      "vod": "twitch:v2953073093",
+      "vod_url": "https://www.twitch.tv/videos/2953073093",
+      "why": "Der Streamer und sein Mitstreamer reagieren live auf den absurden Bart eines Typen und roasten ihn eskalierend, der Chat flippt aus."
     }
   },
   "email": {
@@ -3302,7 +3349,7 @@
         "test": false
       }
     ],
-    "replies_at": "2026-12-08T21:53:30.820640+00:00"
+    "replies_at": "2026-12-08T22:57:27.326132+00:00"
   },
   "health": {
     "analytics": {
@@ -3464,7 +3511,7 @@
     "2026-12-07": 0.0651,
     "2026-12-08": 0.1052
   },
-  "status_updated": "2026-12-08T21:53:34.040623+00:00",
+  "status_updated": "2026-12-08T22:57:29.793063+00:00",
   "streamers": {
     "Coachlim": {
       "facecam": true
