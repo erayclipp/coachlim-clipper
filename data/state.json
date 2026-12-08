@@ -2438,6 +2438,7 @@
   },
   "clips": {
     "065ab4c135": {
+      "asset_deleted": true,
       "asset_id": 839024225,
       "caption": "bro dachte echt er h\u00e4tte die ganze Familie beleidigt \ud83d\udc80",
       "context": "",
@@ -2462,6 +2463,7 @@
       "hook_score": 8,
       "id": "065ab4c135",
       "issue": 7,
+      "issue_closed": true,
       "layout": "fill",
       "local_file": "/home/runner/work/coachlim-clipper/coachlim-clipper/work/202b2dcc48/065ab4c135.mp4",
       "media_url": "https://github.com/erayclipp/coachlim-clipper/releases/download/queue/065ab4c135.mp4",
@@ -2475,7 +2477,7 @@
       "sent_title": "Nur eine Frage auf dem Weihnachtsmarkt gestellt \ud83d\ude2d #shorts",
       "speed": 1.3,
       "start": 1165.0,
-      "status": "approved",
+      "status": "expired",
       "streamer": "Coachlim",
       "tags": [
         "funny_line",
@@ -2695,6 +2697,7 @@
       "why": "Streamer erz\u00e4hlt selbstironisch, wie er das Halbfinale kommentiert hat und was der Chat dazu schrieb; Chat lacht 15x \u00fcber Normal."
     },
     "82010157ec": {
+      "asset_deleted": true,
       "asset_id": 839029099,
       "caption": "Gassi mit Auto, ehrlich safe der beste Move \ud83d\ude2d",
       "context": "",
@@ -2719,6 +2722,7 @@
       "hook_score": 8,
       "id": "82010157ec",
       "issue": 8,
+      "issue_closed": true,
       "layout": "wide",
       "local_file": "/home/runner/work/coachlim-clipper/coachlim-clipper/work/202b2dcc48/82010157ec.mp4",
       "media_url": "https://github.com/erayclipp/coachlim-clipper/releases/download/queue/82010157ec.mp4",
@@ -2732,7 +2736,7 @@
       "sent_title": "Bro geht mit seinem Auto Gassi \ud83d\udc80 #shorts",
       "speed": 1.3,
       "start": 7566.0,
-      "status": "approved",
+      "status": "expired",
       "streamer": "Coachlim",
       "tags": [
         "funny_line",
@@ -2887,6 +2891,7 @@
       "why": "Der Streamer reagiert sarkastisch auf die Chat-Fragen zum Blitzer und kontert mit absurden Erkl\u00e4rungen, der Chat feiert es."
     },
     "ed8d4807bd": {
+      "asset_deleted": true,
       "asset_id": 839020487,
       "caption": "Omi hat null Filter und Coach kommt nicht mehr klar \ud83d\ude2d\ud83d\udc80",
       "context": "",
@@ -2911,6 +2916,7 @@
       "hook_score": 8,
       "id": "ed8d4807bd",
       "issue": 6,
+      "issue_closed": true,
       "layout": "wide",
       "local_file": "/home/runner/work/coachlim-clipper/coachlim-clipper/work/202b2dcc48/ed8d4807bd.mp4",
       "media_url": "https://github.com/erayclipp/coachlim-clipper/releases/download/queue/ed8d4807bd.mp4",
@@ -2924,7 +2930,7 @@
       "sent_title": "Ich frag Omi, was sie f\u00fcr mich kocht \ud83d\ude2d #shorts",
       "speed": 1.3,
       "start": 9122.0,
-      "status": "approved",
+      "status": "expired",
       "streamer": "Coachlim",
       "tags": [
         "funny_line",
@@ -3055,7 +3061,7 @@
         "test": false
       }
     ],
-    "replies_at": "2026-12-08T00:22:35.195769+00:00"
+    "replies_at": "2026-12-08T01:41:31.799891+00:00"
   },
   "health": {
     "analytics": {
@@ -3214,7 +3220,7 @@
     "2026-12-06": 0.0794,
     "2026-12-07": 0.0651
   },
-  "status_updated": "2026-12-08T00:22:38.279295+00:00",
+  "status_updated": "2026-12-08T01:41:43.044664+00:00",
   "streamers": {
     "Coachlim": {
       "facecam": true
