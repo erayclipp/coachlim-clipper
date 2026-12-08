@@ -2662,6 +2662,8 @@
       "context": "",
       "created": "2026-12-08T05:29:21.224901+00:00",
       "duration": 20.8,
+      "email_message_id": "<179675790368.3288.16942091930669124189@gmail.com>",
+      "emailed_at": "2026-12-08T19:25:09.041622+00:00",
       "end": 6203.0,
       "facecam": false,
       "file": "5c38af5990.mp4",
@@ -2688,6 +2690,8 @@
       "punch_text": "Ich sterbe!",
       "said": "So ging doch die Werbung. Nein. Ich muss kurz schei\u00dfen. Ich komme nicht dran vorbei. Ich bin gleich da. Ich muss. Ich sterbe. Ich kann den Hosen an, Mann. Ich muss. Jetzt auf die Idee. Ich fick ihn. Ey, Rod, die Fik\u00fcle hast du zugenommen, du fettes Warzenschwein, Alter. Oh, ich sag locker 10, ja. Aber du nimmst schnell wieder ab. Er wird schnell wieder abnehmen. Sag mal ehrlich, hast du H\u00e4morrhoiden bekommen von dieser ganzen Sitzung? Das hat keinen Sinn, Bruder.",
       "score": 6,
+      "sent_caption": "der Notfall bei Mert hat mich zerst\u00f6rt \ud83d\ude2d\n\nStreamer: Coachlim\n#twitch #deutsch #funny #fyp #viral #coachlim",
+      "sent_title": "Mitten im Stream muss er SOFORT aufs Klo \ud83d\udc80 #shorts",
       "speed": 1.3,
       "start": 6176.0,
       "status": "approved",
@@ -3289,6 +3293,13 @@
         "date": "2026-12-08",
         "subject": "Post now: POV: 4 Leute rechnen Punkte aus und keiner checkt es \ud83d\udc80 (6/10)",
         "test": false
+      },
+      {
+        "at": "2026-12-08T19:25:09.041622+00:00",
+        "clip": "5c38af5990",
+        "date": "2026-12-08",
+        "subject": "Post now: Bro hat es mitten im Stream pl\u00f6tzlich richtig eilig \ud83d\ude2d\ud83d\udc80 (6/10)",
+        "test": false
       }
     ],
     "replies_at": "2026-12-08T18:38:03.864678+00:00"
@@ -3307,7 +3318,7 @@
   },
   "posts": [],
   "preflight": {
-    "ok": "2026-12-07T19:48:08.342318+00:00"
+    "ok": "2026-12-08T19:25:30.094402+00:00"
   },
   "processed_vods": [
     "twitch:v2937325230",
@@ -3368,7 +3379,8 @@
     "twitch:v2946625232",
     "twitch:v2950155284",
     "twitch:v2952192497",
-    "twitch:v2952222036"
+    "twitch:v2952222036",
+    "twitch:v2953064701"
   ],
   "pruned": [],
   "slot_plan": {
@@ -3450,7 +3462,7 @@
     "2026-12-05": 0.0151,
     "2026-12-06": 0.0794,
     "2026-12-07": 0.0651,
-    "2026-12-08": 0.0819
+    "2026-12-08": 0.097
   },
   "status_updated": "2026-12-08T18:38:07.735059+00:00",
   "streamers": {
