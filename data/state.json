@@ -2860,6 +2860,8 @@
       "context": "",
       "created": "2026-12-07T23:55:40.561741+00:00",
       "duration": 29.2,
+      "email_message_id": "<179674346149.3041.14772410097190669435@gmail.com>",
+      "emailed_at": "2026-12-08T15:24:28.909670+00:00",
       "end": 15259.0,
       "facecam": true,
       "file": "970a6adfeb.mp4",
@@ -2888,6 +2890,8 @@
       "punch_text": "",
       "said": "Warum? Du killst doch jetzt einfach Rohat, Digga. Nein, ich fick dich. Dich fick ich. Dich. Rohat hat keine Punkte, du Bastard. All time in der Olympiade. Du Schwanz, der ist ein Penner. Er hat drei Punkte. Aber vor mir schaffst du es, oder was? Mit deinen 13 Punkten kommst du auch nicht vor mir. Bist du ein Stamm? Was willst du erreichen? Willst du hier Erster werden, oder willst du Dings? Das hat doch gar keinen Sinn, diese Rechnung. Du kannst nicht rausreden. Mach, mach, mach, Bruder. Fick ich das im Ball und werde ich euch was bringt euch das hier okay ich werde hier lassen und dann was ma",
       "score": 6,
+      "sent_caption": "digga die Punkterechnung ist komplett kaputt \ud83d\ude2d\ud83d\udc80\n\nStreamer: Coachlim\n#twitch #deutsch #funny #fyp #viral #coachlim",
+      "sent_title": "Gaming Olympiade: Streit um Punkte eskaliert komplett \ud83d\udc80 #shorts",
       "speed": 1.3,
       "start": 15221.0,
       "status": "approved",
@@ -3277,6 +3281,13 @@
         "clip": "a14820b4ee",
         "date": "2026-12-08",
         "subject": "Post now: Er flext seinen Game Sense genau eine Sekunde zu fr\u00fch \ud83d\udc80 (6/10)",
+        "test": false
+      },
+      {
+        "at": "2026-12-08T15:24:28.909670+00:00",
+        "clip": "970a6adfeb",
+        "date": "2026-12-08",
+        "subject": "Post now: POV: 4 Leute rechnen Punkte aus und keiner checkt es \ud83d\udc80 (6/10)",
         "test": false
       }
     ],
