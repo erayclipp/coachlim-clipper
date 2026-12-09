@@ -3104,6 +3104,8 @@
       "context": "",
       "created": "2026-12-07T22:33:49.457757+00:00",
       "duration": 28.5,
+      "email_message_id": "<179683198636.3042.14185902732028805687@gmail.com>",
+      "emailed_at": "2026-12-09T15:59:53.525823+00:00",
       "end": 10334.0,
       "facecam": false,
       "file": "e9f4693d38.mp4",
@@ -3132,6 +3134,8 @@
       "punch_text": "Ich hab gesagt, ja, blitz",
       "said": "die denken in mein auto rein hat mit mir geredet mir einen kuss gegeben und ist rausgekommen was soll ich erz\u00e4hlen ich bin so gefahren was soll ich machen heiner schreibt mit alkohol bruder was ist das jetzt f\u00fcr eine frage mit alkohol blitzer hat den alkoholtest gemacht du schwanz was ist hier eine frage was kommen hier f\u00fcr fragen warum l\u00e4sst du dich blitzen die n\u00e4chste frage Guck mal, warum l\u00e4sst du dich blitzen? Ja, ne, ich hab dich blitzen lassen. Der hat gefragt, darf ich dich blitzen? Ich hab gesagt, ja, blitz.",
       "score": 6,
+      "sent_caption": "bro erkl\u00e4rt dem Chat seinen Blitzer wie vor Gericht \ud83d\ude2d\n\nStreamer: Coachlim\n#twitch #deutsch #funny #fyp #viral #coachlim",
+      "sent_title": "Chat fragt, warum er sich blitzen l\u00e4sst \ud83d\udc80 #shorts",
       "speed": 1.3,
       "start": 10297.0,
       "status": "approved",
@@ -3449,9 +3453,16 @@
         "date": "2026-12-09",
         "subject": "Post now: POV: Der Typ kommt mit DEM Bart an und wir roasten ihn \ud83d\udc80 (6/10)",
         "test": false
+      },
+      {
+        "at": "2026-12-09T15:59:53.525823+00:00",
+        "clip": "e9f4693d38",
+        "date": "2026-12-09",
+        "subject": "Post now: Chat fragt mich ernsthaft, warum ich mich blitzen lasse \ud83d\udc80 (6/10)",
+        "test": false
       }
     ],
-    "replies_at": "2026-12-09T14:05:49.875622+00:00"
+    "replies_at": "2026-12-09T15:59:43.443759+00:00"
   },
   "health": {
     "analytics": {
@@ -3616,7 +3627,7 @@
     "2026-12-07": 0.0651,
     "2026-12-08": 0.1052
   },
-  "status_updated": "2026-12-09T14:05:52.573862+00:00",
+  "status_updated": "2026-12-09T15:59:54.781794+00:00",
   "streamers": {
     "Coachlim": {
       "facecam": true
