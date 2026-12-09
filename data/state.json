@@ -3213,6 +3213,8 @@
       "context": "",
       "created": "2026-12-08T22:27:22.677684+00:00",
       "duration": 24.6,
+      "email_message_id": "<179681440005.2392.11433018448395389512@gmail.com>",
+      "emailed_at": "2026-12-09T11:06:47.231646+00:00",
       "end": 14241.0,
       "facecam": true,
       "file": "fc933113aa.mp4",
@@ -3241,6 +3243,8 @@
       "punch_text": "",
       "said": "Das ist MMA. Wir sind gefickt. Was ist das denn f\u00fcr ein Bart, Bruder? Was hat denn f\u00fcr ein Bart, Bruder? Ich bin tot, ey. Was kommt hier rein? Guck mal, guck mal. Das sieht einfach geklebt aus. Warum? Er hat mehr Bart, als Haare auf Kopf war. Das ist kein Ziegenbart, aber ein Schweinebartler. Ein Schweinebartler.",
       "score": 6,
+      "sent_caption": "der Bart hat uns komplett zerst\u00f6rt \ud83d\ude2d\ud83d\udc80\n\nStreamer: Coachlim\n#twitch #deutsch #funny #fyp #viral #coachlim",
+      "sent_title": "Digga, dieser Bart geht bis zum Bauch \ud83d\udc80 #shorts",
       "speed": 1.3,
       "start": 14209.0,
       "status": "approved",
@@ -3346,6 +3350,13 @@
         "clip": "5c38af5990",
         "date": "2026-12-08",
         "subject": "Post now: Bro hat es mitten im Stream pl\u00f6tzlich richtig eilig \ud83d\ude2d\ud83d\udc80 (6/10)",
+        "test": false
+      },
+      {
+        "at": "2026-12-09T11:06:47.231646+00:00",
+        "clip": "fc933113aa",
+        "date": "2026-12-09",
+        "subject": "Post now: POV: Der Typ kommt mit DEM Bart an und wir roasten ihn \ud83d\udc80 (6/10)",
         "test": false
       }
     ],
