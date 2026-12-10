@@ -54,6 +54,53 @@
       "vod_url": "https://www.twitch.tv/videos/2950155284",
       "why": "Der Streamer steigert sich in einen \u00fcbertriebenen Rant \u00fcber Berliner/Krapfen/Kreppel, w\u00e4hrend Chat explodiert; endet mit dem klaren Schlusssatz."
     },
+    "3466f04eff": {
+      "asset_id": 862684372,
+      "caption": "digga die Stimme ist viel zu gut, Chat stirbt \ud83d\ude2d\ud83d\udc80",
+      "context": "",
+      "created": "2026-12-10T22:47:14.479849+00:00",
+      "duration": 23.1,
+      "end": 12940.5,
+      "facecam": false,
+      "file": "3466f04eff.mp4",
+      "framing": "The frame is a 2x2 grid of four people's webcams with no single facecam overlay, so the whole width needs to stay visible.",
+      "handle": null,
+      "hook": "Er macht nur Spa\u00df, aber alle bekommen echt Angst \ud83d\udc80",
+      "hook_options": [
+        "Bro macht die Stimme so gut nach, dass alle Angst kriegen \ud83d\ude2d",
+        "Wenn du jemanden so gut imitierst, dass es keiner mehr checkt \ud83d\udc80",
+        "Chat dreht durch, weil Coach den perfekt nachmacht \ud83e\udd23",
+        "Er macht Spa\u00df, aber alle denken es ist ernst \ud83d\ude2d",
+        "POV: Du imitierst nen Typen und alle glauben dir \ud83d\udc80",
+        "Er macht Spa\u00df, aber alle denken es ist ernst \ud83d\ude2d"
+      ],
+      "hook_score": 8,
+      "id": "3466f04eff",
+      "issue": 24,
+      "layout": "wide",
+      "live": true,
+      "live_signal": "chat exploded live (3.6x normal)",
+      "local_file": "/home/runner/work/coachlim-clipper/coachlim-clipper/work/live_v2954933769_12902/3466f04eff.mp4",
+      "media_url": "https://github.com/erayclipp/coachlim-clipper/releases/download/queue/3466f04eff.mp4",
+      "posts": {},
+      "preapproval": false,
+      "punch_at": 28.0,
+      "punch_text": "Ich hab richtig Angst",
+      "said": "du hast was damit zu tun aber ich darf abends und ich tr\u00e4ume von dir ich habe sich in meinem kopf er hat gerade das so redet wirklich ernst ich dachte wirklich er macht ernst Ich mach den Ernst. Ich hab richtig Angst. Ich kann das nicht glauben.",
+      "score": 6,
+      "speed": 1.3,
+      "start": 12910.5,
+      "status": "approved",
+      "streamer": "Coachlim",
+      "tags": [
+        "funny_line",
+        "reaction"
+      ],
+      "title": "Er imitiert ihn so gut, dass alle denken es ist ernst \ud83d\ude2d",
+      "vod": "twitch:v2954933769",
+      "vod_url": "https://www.twitch.tv/videos/2954933769",
+      "why": "Coach imitiert eine Stimme so \u00fcberzeugend, dass die anderen es ernst nehmen und Angst bekommen; der Chat explodiert vor Lachen."
+    },
     "46275d1339": {
       "asset_id": 862239549,
       "caption": "bro wollte nur Kopfschmerzen loswerden und dann das \ud83d\ude2d\ud83d\udc80",
@@ -313,6 +360,8 @@
       "context": "",
       "created": "2026-12-10T19:54:59.839329+00:00",
       "duration": 24.6,
+      "email_message_id": "<179693704221.2186.18317654280324486615@gmail.com>",
+      "emailed_at": "2026-12-10T21:10:47.388248+00:00",
       "end": 2643.0,
       "facecam": true,
       "file": "bd7f28102a.mp4",
@@ -341,6 +390,8 @@
       "punch_text": "Hier hat sogar Erde Stress",
       "said": "In Deutschland, die h\u00e4tten so ein Auge gemacht in Deutschland. Im gleichen Moment, du w\u00e4rst irgendwo links reingefahren, Bruder, aus Versehen. Felge w\u00e4r rausgesprungen, Land. Felge w\u00e4r rausgesprungen. Im gleichen Moment, du w\u00e4rst brandgegangen. Auto w\u00e4r explodiert. Auto w\u00e4r auf Beifahrersitz gekommen. Hier, Bruder, sogar Erde hat Stress, Land. Hier hat sogar Erde Stress. Ich schw\u00f6re auf alles. Hier hat sogar Erde Stress, Bruder. Du gie\u00dft Blume, Blume. Kommt nicht, Land. Du gie\u00dft Blume, Blume, kommt nicht, Bruder. Die will nicht kommen, die stirbt, die stirbt.",
       "score": 6,
+      "sent_caption": "bro die Blume stirbt einfach \ud83d\ude2d\ud83d\udc80\n\nStreamer: Coachlim\n#twitch #deutsch #funny #fyp #viral #coachlim",
+      "sent_title": "Digga, in Deutschland w\u00e4re das Auto explodiert \ud83d\udc80 #shorts",
       "speed": 1.3,
       "start": 2611.0,
       "status": "approved",
@@ -512,6 +563,7 @@
       "why": "Der Streamer redet sich in eine Rant \u00fcber Zeit, Geld und Rente und endet bei Gehstock und H\u00e4morrhoiden; trocken und \u00fcbertrieben, 4 Viewer haben es geclippt."
     },
     "fc933113aa": {
+      "asset_deleted": true,
       "asset_id": 852583902,
       "caption": "der Bart hat uns komplett zerst\u00f6rt \ud83d\ude2d\ud83d\udc80",
       "context": "",
@@ -536,6 +588,7 @@
       "hook_score": 7,
       "id": "fc933113aa",
       "issue": 16,
+      "issue_closed": true,
       "layout": "cam+wide",
       "live": true,
       "live_signal": "chat exploded live (3.4x normal)",
@@ -551,7 +604,7 @@
       "sent_title": "Digga, dieser Bart geht bis zum Bauch \ud83d\udc80 #shorts",
       "speed": 1.3,
       "start": 14209.0,
-      "status": "approved",
+      "status": "expired",
       "streamer": "Coachlim",
       "tags": [
         "reaction",
@@ -568,6 +621,6 @@
     "2026-12-05": 0.1813,
     "2026-12-07": 0.0963,
     "2026-12-08": 0.0767,
-    "2026-12-10": 0.2319
+    "2026-12-10": 0.2654
   }
 }
