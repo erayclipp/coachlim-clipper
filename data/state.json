@@ -3342,6 +3342,8 @@
       "context": "",
       "created": "2026-12-10T19:54:59.839329+00:00",
       "duration": 24.6,
+      "email_message_id": "<179693704221.2186.18317654280324486615@gmail.com>",
+      "emailed_at": "2026-12-10T21:10:47.388248+00:00",
       "end": 2643.0,
       "facecam": true,
       "file": "bd7f28102a.mp4",
@@ -3370,6 +3372,8 @@
       "punch_text": "Hier hat sogar Erde Stress",
       "said": "In Deutschland, die h\u00e4tten so ein Auge gemacht in Deutschland. Im gleichen Moment, du w\u00e4rst irgendwo links reingefahren, Bruder, aus Versehen. Felge w\u00e4r rausgesprungen, Land. Felge w\u00e4r rausgesprungen. Im gleichen Moment, du w\u00e4rst brandgegangen. Auto w\u00e4r explodiert. Auto w\u00e4r auf Beifahrersitz gekommen. Hier, Bruder, sogar Erde hat Stress, Land. Hier hat sogar Erde Stress. Ich schw\u00f6re auf alles. Hier hat sogar Erde Stress, Bruder. Du gie\u00dft Blume, Blume. Kommt nicht, Land. Du gie\u00dft Blume, Blume, kommt nicht, Bruder. Die will nicht kommen, die stirbt, die stirbt.",
       "score": 6,
+      "sent_caption": "bro die Blume stirbt einfach \ud83d\ude2d\ud83d\udc80\n\nStreamer: Coachlim\n#twitch #deutsch #funny #fyp #viral #coachlim",
+      "sent_title": "Digga, in Deutschland w\u00e4re das Auto explodiert \ud83d\udc80 #shorts",
       "speed": 1.3,
       "start": 2611.0,
       "status": "approved",
@@ -3872,9 +3876,16 @@
         "date": "2026-12-10",
         "subject": "Post now: Er hat rausgefunden, warum der immer kurz weggeht \ud83d\udc80 (6/10)",
         "test": false
+      },
+      {
+        "at": "2026-12-10T21:10:47.388248+00:00",
+        "clip": "bd7f28102a",
+        "date": "2026-12-10",
+        "subject": "Post now: Wenn du in Deutschland einmal falsch abbiegst \ud83d\udc80 (6/10)",
+        "test": false
       }
     ],
-    "replies_at": "2026-12-10T20:00:04.742518+00:00"
+    "replies_at": "2026-12-10T21:10:40.124355+00:00"
   },
   "health": {
     "analytics": {
@@ -4045,7 +4056,7 @@
     "2026-12-09": 0.0522,
     "2026-12-10": 0.0523
   },
-  "status_updated": "2026-12-10T20:00:21.922389+00:00",
+  "status_updated": "2026-12-10T21:10:48.684808+00:00",
   "streamers": {
     "Coachlim": {
       "facecam": true
