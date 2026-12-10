@@ -3051,6 +3051,51 @@
       "vod_url": "https://www.twitch.tv/videos/2952222036",
       "why": "Die Streamer schreien sich gegenseitig an und rechnen wild Punkte aus, der Chat flippt dabei aus. Das chaotische Durcheinander endet in einer trockenen Frage."
     },
+    "9d8b8a2a99": {
+      "asset_id": 858948125,
+      "caption": "er hatte null Chance nach \u00d6sterreich \ud83d\ude2d\ud83d\udc80",
+      "context": "",
+      "created": "2026-12-10T06:05:54.836582+00:00",
+      "duration": 26.2,
+      "end": 9084.0,
+      "facecam": false,
+      "file": "9d8b8a2a99.mp4",
+      "framing": "This is a three-person video call grid, not a GTA game with a facecam, and the participants are spread across the whole frame, so a wide layout is needed.",
+      "handle": null,
+      "hook": "Wenn dein Heimatort reicht, um sofort rauszufliegen \ud83d\ude2d",
+      "hook_options": [
+        "Er stellt sich vor und wird direkt rausgeworfen \ud83d\ude2d",
+        "Bro kommt aus \u00d6sterreich und das war's \ud83d\udc80",
+        "Wenn dein Date schon beim Namen ausgeknockt wird \ud83d\ude02",
+        "POV: Du sagst Tirol und der Chat dreht durch \ud83e\udd23",
+        "Warum wird er wegen \u00d6sterreich gekickt \ud83d\udc80",
+        "Bro sagt wo er herkommt und ist raus \ud83d\udc80"
+      ],
+      "hook_score": 7,
+      "id": "9d8b8a2a99",
+      "issue": 20,
+      "layout": "wide",
+      "local_file": "/home/runner/work/coachlim-clipper/coachlim-clipper/work/4250b12280/9d8b8a2a99.mp4",
+      "media_url": "https://github.com/erayclipp/coachlim-clipper/releases/download/queue/9d8b8a2a99.mp4",
+      "posts": {},
+      "preapproval": false,
+      "punch_at": 11.38,
+      "punch_text": "Aus \u00d6sterreich. Raus.",
+      "said": "bruder das 1 2 1 ok auf jeden fall hallo ich bin marco ich komme aus tirol und ja aus tirol ja aus \u00f6sterreich was los war aber schon vorbereitet f\u00fcr die hallo ich habe f\u00fcr dich extra mona lisa gezeichnet du bist so sch\u00f6n ohne spa\u00df Aber was das aus \u00d6sterreich kommt? Mona Lisa. Warum willst du den direkt aus \u00d6sterreich kommen? Was kann ich daf\u00fcr? H\u00e4lt sie aus?",
+      "score": 6,
+      "speed": 1.3,
+      "start": 9050.0,
+      "status": "approved",
+      "streamer": "Coachlim",
+      "tags": [
+        "funny_line",
+        "reaction"
+      ],
+      "title": "Aus \u00d6sterreich? Raus. \ud83d\udc80",
+      "vod": "twitch:v2954027249",
+      "vod_url": "https://www.twitch.tv/videos/2954027249",
+      "why": "Kandidat aus Tirol wird sofort mit 'Raus' abgeschossen, Chat explodiert, Coach und die Kandidatin kommentieren trocken."
+    },
     "a14820b4ee": {
       "asset_deleted": true,
       "asset_id": 848903632,
@@ -3101,6 +3146,51 @@
       "vod": "twitch:v2952222036",
       "vod_url": "https://www.twitch.tv/videos/2952222036",
       "why": "Streamer flext seinen Game Sense, w\u00fcrfelt dann null und rastet aus; der Flex geht sofort nach hinten los."
+    },
+    "ba1c45c928": {
+      "asset_id": 858943866,
+      "caption": "gut, danke dir, gut \ud83d\ude2d\ud83d\udc80",
+      "context": "",
+      "created": "2026-12-10T06:04:35.480156+00:00",
+      "duration": 24.6,
+      "end": 7362.0,
+      "facecam": false,
+      "file": "ba1c45c928.mp4",
+      "framing": "A three-person video call grid with speakers spread across the full width, so a narrow crop would cut people out; there is no separate facecam overlay.",
+      "handle": null,
+      "hook": "Wenn du zwei Fragen mit einem \u201egut\u201c beantwortest \ud83d\ude2d",
+      "hook_options": [
+        "Er fragt sie wie ihr Tag war \ud83d\udc80",
+        "Wenn du zwei Fragen mit einer Antwort killst \ud83d\ude2d",
+        "Digga, was war dieses letzte \u201egut\u201c? \ud83d\udc80",
+        "POV: Date l\u00e4uft, sie antwortet in Kommasprache \ud83d\ude2d",
+        "Bro checkt nicht mal die simpelste Frage \ud83d\ude02",
+        "Er fragt nur, wie ihr Tag war \ud83d\udc80"
+      ],
+      "hook_score": 8,
+      "id": "ba1c45c928",
+      "issue": 19,
+      "layout": "wide",
+      "local_file": "/home/runner/work/coachlim-clipper/coachlim-clipper/work/4250b12280/ba1c45c928.mp4",
+      "media_url": "https://github.com/erayclipp/coachlim-clipper/releases/download/queue/ba1c45c928.mp4",
+      "posts": {},
+      "preapproval": false,
+      "punch_at": 25.22,
+      "punch_text": "Was war dieses letzte Gut?",
+      "said": "Okay Olne, erstmal, wie geht's dir? Wie war dein Tag so? Gut, danke dir, gut Deiner? Auch gut so Warte, hast du nicht gesagt, gut, danke dir, gut? Hast du f\u00fcr ihn geantwortet, dass es ihm gut geht, oder was? Nein, er hat gefragt, wie geht's dir? Und wie war dein Tag? Ich hab gesagt, gut, danke dir, gut Also gut war mein Tag, bist du dumm? Aber warum gut, danke dir, gut? Was war dieses letzte gut? Gut war mein Tag, h\u00f6r doch mal zu Ach, du hast zwei Fragen mit einer",
+      "score": 7,
+      "speed": 1.3,
+      "start": 7330.0,
+      "status": "approved",
+      "streamer": "Coachlim",
+      "tags": [
+        "funny_line",
+        "reaction"
+      ],
+      "title": "Ganz normale Frage, ganz normale Antwort \ud83d\udc80",
+      "vod": "twitch:v2954027249",
+      "vod_url": "https://www.twitch.tv/videos/2954027249",
+      "why": "Der Kandidat beantwortet zwei Fragen mit einem 'gut, danke dir, gut', Coach rastet \u00fcber die Logik aus und der Chat lacht."
     },
     "c1fdeb2a66": {
       "asset_deleted": true,
@@ -3724,7 +3814,6 @@
   },
   "slot_plan_mode": {},
   "spend": {
-    "2026-11-24": 0.2454,
     "2026-11-25": 0.2538,
     "2026-11-26": 0.2846,
     "2026-11-27": 0.1853,
@@ -3737,7 +3826,8 @@
     "2026-12-06": 0.0794,
     "2026-12-07": 0.0651,
     "2026-12-08": 0.1052,
-    "2026-12-09": 0.0522
+    "2026-12-09": 0.0522,
+    "2026-12-10": 0.0523
   },
   "status_updated": "2026-12-10T05:58:58.950538+00:00",
   "streamers": {
