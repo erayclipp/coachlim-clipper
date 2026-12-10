@@ -2889,6 +2889,53 @@
       "vod_url": "https://www.twitch.tv/videos/2952222036",
       "why": "Ein Mitspieler muss pl\u00f6tzlich dringend aufs Klo und ger\u00e4t in Panik, der Chat und Coach brechen weg."
     },
+    "6ef3f47b3a": {
+      "asset_id": 862027954,
+      "caption": "bro was geht in dieser S-Bahn ab \ud83d\ude2d\ud83d\udc80",
+      "context": "",
+      "created": "2026-12-10T19:44:57.970436+00:00",
+      "duration": 24.6,
+      "end": 2059.0,
+      "facecam": true,
+      "file": "6ef3f47b3a.mp4",
+      "framing": "The streamer is watching a vertical video in the center of the screen, which fits in a narrow slice, and the facecam is at the top right.",
+      "handle": null,
+      "hook": "Der beste D\u00f6ner Deutschlands wird in der S-Bahn getestet \ud83d\udc80",
+      "hook_options": [
+        "Digga, die essen D\u00f6ner in der S-Bahn mit Tisch \ud83d\ude2d",
+        "Wer macht bitte so ein D\u00f6ner-Video in der Bahn \ud83d\udc80",
+        "POV: Du checkst den besten D\u00f6ner und siehst DAS \ud83d\ude2d",
+        "Bro sieht den Fu\u00df auf dem Tisch und dreht durch \ud83d\udc80",
+        "Chat, was zur H\u00f6lle ist in dieser S-Bahn los \ud83d\ude2d",
+        "Digga, die essen D\u00f6ner in der S-Bahn mit Tisch \ud83d\ude2d"
+      ],
+      "hook_score": 8,
+      "id": "6ef3f47b3a",
+      "issue": 21,
+      "layout": "cam+fill",
+      "live": true,
+      "live_signal": "chat exploded live (3.1x normal)",
+      "local_file": "/home/runner/work/coachlim-clipper/coachlim-clipper/work/live_v2954933769_1988/6ef3f47b3a.mp4",
+      "media_url": "https://github.com/erayclipp/coachlim-clipper/releases/download/queue/6ef3f47b3a.mp4",
+      "posts": {},
+      "preapproval": false,
+      "punch_at": 28.14,
+      "punch_text": "Das sieht aus wie eine Python",
+      "said": "schon krass. Wie so ein Milchbr\u00f6tchen. Bruder, was passiert hier? Warum sitzen die in einer S-Bahn mit einem Tisch? Hier liegt ein totes Pferd. Keine Ahnung, was das ist. Zehn D\u00f6ner und F\u00fc\u00dfe auf Tisch, Bruder. Warum haben die ein Tisch aufgebaut? Essen da drin und machen F\u00fc\u00dfe auf Tisch, Bruder. Was ist das f\u00fcr eine Idee, Olle? Bruder, was ist das f\u00fcr eine Schemmedee? Was hat der f\u00fcr einen Fu\u00df? Das sieht aus wie eine Python. Der sieht aus wie eine Python-Modellkarte.",
+      "score": 6,
+      "speed": 1.3,
+      "start": 2027.0,
+      "status": "approved",
+      "streamer": "Coachlim",
+      "tags": [
+        "reaction",
+        "funny_line"
+      ],
+      "title": "D\u00f6ner-Test in der S-Bahn und dann dieser Fu\u00df \ud83d\udc80",
+      "vod": "twitch:v2954933769",
+      "vod_url": "https://www.twitch.tv/videos/2954933769",
+      "why": "Coachlim reagiert auf ein TikTok mit einem absurden D\u00f6ner-Test an einem Tisch in der S-Bahn, wird immer fassungsloser und endet bei dem Fu\u00df auf dem Tisch; Chat feiert es."
+    },
     "722fb9475a": {
       "asset_deleted": true,
       "asset_id": 837860773,
@@ -3241,6 +3288,53 @@
       "vod": "twitch:v2954027249",
       "vod_url": "https://www.twitch.tv/videos/2954027249",
       "why": "Der Kandidat beantwortet zwei Fragen mit einem 'gut, danke dir, gut', Coach rastet \u00fcber die Logik aus und der Chat lacht."
+    },
+    "bd7f28102a": {
+      "asset_id": 862068730,
+      "caption": "bro die Blume stirbt einfach \ud83d\ude2d\ud83d\udc80",
+      "context": "",
+      "created": "2026-12-10T19:54:59.839329+00:00",
+      "duration": 24.6,
+      "end": 2643.0,
+      "facecam": true,
+      "file": "bd7f28102a.mp4",
+      "framing": "A vertical clip plays in the center, which fits a narrow crop, and the webcam sits in the top-right corner.",
+      "handle": null,
+      "hook": "Wenn du in Deutschland einmal falsch abbiegst \ud83d\udc80",
+      "hook_options": [
+        "Digga, in Deutschland w\u00e4re das Auto direkt explodiert \ud83d\udc80",
+        "Bro erkl\u00e4rt, was bei uns in Deutschland passiert w\u00e4re \ud83d\ude2d",
+        "Wenn du Blumen gie\u00dft und nichts kommt \ud83d\udc80",
+        "Er checkt nicht, wie ehrenlos Deutschland dagegen ist \ud83d\ude02",
+        "POV: Du reagierst auf TikToks und rastest komplett aus \ud83e\udd23",
+        "Digga, in Deutschland w\u00e4re das Auto direkt explodiert \ud83d\udc80"
+      ],
+      "hook_score": 8,
+      "id": "bd7f28102a",
+      "issue": 22,
+      "layout": "cam+fill",
+      "live": true,
+      "live_signal": "chat exploded live (3.4x normal)",
+      "local_file": "/home/runner/work/coachlim-clipper/coachlim-clipper/work/live_v2954933769_2594/bd7f28102a.mp4",
+      "media_url": "https://github.com/erayclipp/coachlim-clipper/releases/download/queue/bd7f28102a.mp4",
+      "posts": {},
+      "preapproval": false,
+      "punch_at": 21.76,
+      "punch_text": "Hier hat sogar Erde Stress",
+      "said": "In Deutschland, die h\u00e4tten so ein Auge gemacht in Deutschland. Im gleichen Moment, du w\u00e4rst irgendwo links reingefahren, Bruder, aus Versehen. Felge w\u00e4r rausgesprungen, Land. Felge w\u00e4r rausgesprungen. Im gleichen Moment, du w\u00e4rst brandgegangen. Auto w\u00e4r explodiert. Auto w\u00e4r auf Beifahrersitz gekommen. Hier, Bruder, sogar Erde hat Stress, Land. Hier hat sogar Erde Stress. Ich schw\u00f6re auf alles. Hier hat sogar Erde Stress, Bruder. Du gie\u00dft Blume, Blume. Kommt nicht, Land. Du gie\u00dft Blume, Blume, kommt nicht, Bruder. Die will nicht kommen, die stirbt, die stirbt.",
+      "score": 6,
+      "speed": 1.3,
+      "start": 2611.0,
+      "status": "approved",
+      "streamer": "Coachlim",
+      "tags": [
+        "reaction",
+        "funny_line"
+      ],
+      "title": "Digga, in Deutschland w\u00e4re das Auto explodiert \ud83d\udc80",
+      "vod": "twitch:v2954933769",
+      "vod_url": "https://www.twitch.tv/videos/2954933769",
+      "why": "Coachlim rants \u00fcber \u00fcbertriebene Folgen in Deutschland (Felge raus, Auto explodiert) und 'sogar Erde hat Stress'; der Chat feiert es."
     },
     "c1fdeb2a66": {
       "asset_deleted": true,
@@ -3733,7 +3827,7 @@
         "test": false
       }
     ],
-    "replies_at": "2026-12-10T18:24:33.691980+00:00"
+    "replies_at": "2026-12-10T20:00:04.742518+00:00"
   },
   "health": {
     "analytics": {
@@ -3904,7 +3998,7 @@
     "2026-12-09": 0.0522,
     "2026-12-10": 0.0523
   },
-  "status_updated": "2026-12-10T18:24:41.627162+00:00",
+  "status_updated": "2026-12-10T20:00:21.922389+00:00",
   "streamers": {
     "Coachlim": {
       "facecam": true
