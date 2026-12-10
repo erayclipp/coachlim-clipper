@@ -2997,6 +2997,7 @@
       "why": "Coach quatscht zwei Fremde an, die nachts mit dem Auto spazieren fahren, und bringt es mit der Gassi-Line auf den Punkt; Chat lachte."
     },
     "970a6adfeb": {
+      "asset_deleted": true,
       "asset_id": 847915025,
       "caption": "digga die Punkterechnung ist komplett kaputt \ud83d\ude2d\ud83d\udc80",
       "context": "",
@@ -3021,6 +3022,7 @@
       "hook_score": 8,
       "id": "970a6adfeb",
       "issue": 12,
+      "issue_closed": true,
       "layout": "cam+wide",
       "live": true,
       "live_signal": "chat exploded live (4.0x normal)",
@@ -3036,7 +3038,7 @@
       "sent_title": "Gaming Olympiade: Streit um Punkte eskaliert komplett \ud83d\udc80 #shorts",
       "speed": 1.3,
       "start": 15221.0,
-      "status": "approved",
+      "status": "expired",
       "streamer": "Coachlim",
       "tags": [
         "chaos",
@@ -3146,6 +3148,53 @@
       "vod": "twitch:v2952192497",
       "vod_url": "https://www.twitch.tv/videos/2952192497",
       "why": "Streamer verteidigt sich absurd gegen Haarausfall-Vorw\u00fcrfe und k\u00fcndigt Dauerwelle an; Chat roastet ihn."
+    },
+    "caa602f49b": {
+      "asset_id": 857892101,
+      "caption": "digga von 200 Mio. auf Pizza f\u00fcr 8 Euro \ud83d\ude2d\ud83d\udc80",
+      "context": "",
+      "created": "2026-12-10T00:16:58.273247+00:00",
+      "duration": 24.6,
+      "end": 18040.0,
+      "facecam": true,
+      "file": "caa602f49b.mp4",
+      "framing": "Split-screen reaction video with the man on the left and a person at a pole on the right, so both halves matter; the webcam is in the bottom-right corner.",
+      "handle": null,
+      "hook": "Bro hat 200 Millionen f\u00fcr 'ne 8\u20ac Pizza weggeworfen \ud83d\ude2d",
+      "hook_options": [
+        "Er schmei\u00dft 200 Mio. weg und kauft Pizza \ud83d\udc80",
+        "Wenn du 200 Millionen f\u00fcr 'ne Pizza ausgibst \ud83d\ude2d",
+        "POV: Chat dreht komplett durch wegen Schweinefleisch \ud83d\udc80",
+        "Bro rastet wegen einer Pizza komplett aus \ud83d\ude2d",
+        "Chat, wer hat hier 200 Millionen verbrannt? \ud83d\udc80",
+        "Er schmei\u00dft 200 Millionen weg f\u00fcr 'ne Pizza \ud83d\udc80"
+      ],
+      "hook_score": 8,
+      "id": "caa602f49b",
+      "issue": 18,
+      "layout": "cam+wide",
+      "live": true,
+      "live_signal": "chat exploded live (3.2x normal)",
+      "local_file": "/home/runner/work/coachlim-clipper/coachlim-clipper/work/live_v2954027249_18000/caa602f49b.mp4",
+      "media_url": "https://github.com/erayclipp/coachlim-clipper/releases/download/queue/caa602f49b.mp4",
+      "posts": {},
+      "preapproval": false,
+      "punch_at": 7.44,
+      "punch_text": "Maximale Rakete",
+      "said": "mit Bitcoin-Ledger gerade eine Pizza gekauft f\u00fcr 8 Euro mit Schweinefleisch. Ich sage maximale Rakete an Anistikid. Ich sage maximale Rakete. Ich brauche hier gar nichts z\u00e4hlen. Ich bin Paratler. Ihr habt keine Ahnung. Ich erkenne Potenzial. Ich erkenne Potenzial. Ich wei\u00df ganz genau. Diese Tattoos am Finger. Was ist das Problem mit Schweinefleisch? Dass ich kein Schweinefleisch essen darf, mein Bruder. Das ist das Problem. Und ist Schwein f\u00fcr dich geil? Oder sieht ein Schwein geil aus, du Peach. Willst du Schwein genannt werden?",
+      "score": 6,
+      "speed": 1.3,
+      "start": 18008.0,
+      "status": "approved",
+      "streamer": "Coachlim",
+      "tags": [
+        "reaction",
+        "funny_line"
+      ],
+      "title": "200 Millionen weg f\u00fcr eine Pizza und Coach rastet aus \ud83d\udc80",
+      "vod": "twitch:v2954027249",
+      "vod_url": "https://www.twitch.tv/videos/2954027249",
+      "why": "Der Streamer reagiert auf den absurden 200-Millionen-Bitcoin-Fail f\u00fcr eine Pizza und rastet dann in einer Schweinefleisch-Tirade aus, der Chat explodiert."
     },
     "e9f4693d38": {
       "asset_deleted": true,
@@ -3513,7 +3562,7 @@
         "test": false
       }
     ],
-    "replies_at": "2026-12-09T23:08:21.626952+00:00"
+    "replies_at": "2026-12-10T00:23:50.067129+00:00"
   },
   "health": {
     "analytics": {
@@ -3683,7 +3732,7 @@
     "2026-12-08": 0.1052,
     "2026-12-09": 0.0522
   },
-  "status_updated": "2026-12-09T23:08:27.727491+00:00",
+  "status_updated": "2026-12-10T00:23:55.436927+00:00",
   "streamers": {
     "Coachlim": {
       "facecam": true
