@@ -107,6 +107,53 @@
       "vod_url": "https://www.twitch.tv/videos/2950155284",
       "why": "Der Streamer macht sich \u00fcber einen Mitspieler lustig, der im Among Us st\u00e4ndig 'blond' schreit, als w\u00e4re es eine Beleidigung; der Chat lacht und Zuschauer haben es geclippt."
     },
+    "6ef3f47b3a": {
+      "asset_id": 862027954,
+      "caption": "bro was geht in dieser S-Bahn ab \ud83d\ude2d\ud83d\udc80",
+      "context": "",
+      "created": "2026-12-10T19:44:57.970436+00:00",
+      "duration": 24.6,
+      "end": 2059.0,
+      "facecam": true,
+      "file": "6ef3f47b3a.mp4",
+      "framing": "The streamer is watching a vertical video in the center of the screen, which fits in a narrow slice, and the facecam is at the top right.",
+      "handle": null,
+      "hook": "Der beste D\u00f6ner Deutschlands wird in der S-Bahn getestet \ud83d\udc80",
+      "hook_options": [
+        "Digga, die essen D\u00f6ner in der S-Bahn mit Tisch \ud83d\ude2d",
+        "Wer macht bitte so ein D\u00f6ner-Video in der Bahn \ud83d\udc80",
+        "POV: Du checkst den besten D\u00f6ner und siehst DAS \ud83d\ude2d",
+        "Bro sieht den Fu\u00df auf dem Tisch und dreht durch \ud83d\udc80",
+        "Chat, was zur H\u00f6lle ist in dieser S-Bahn los \ud83d\ude2d",
+        "Digga, die essen D\u00f6ner in der S-Bahn mit Tisch \ud83d\ude2d"
+      ],
+      "hook_score": 8,
+      "id": "6ef3f47b3a",
+      "issue": 21,
+      "layout": "cam+fill",
+      "live": true,
+      "live_signal": "chat exploded live (3.1x normal)",
+      "local_file": "/home/runner/work/coachlim-clipper/coachlim-clipper/work/live_v2954933769_1988/6ef3f47b3a.mp4",
+      "media_url": "https://github.com/erayclipp/coachlim-clipper/releases/download/queue/6ef3f47b3a.mp4",
+      "posts": {},
+      "preapproval": false,
+      "punch_at": 28.14,
+      "punch_text": "Das sieht aus wie eine Python",
+      "said": "schon krass. Wie so ein Milchbr\u00f6tchen. Bruder, was passiert hier? Warum sitzen die in einer S-Bahn mit einem Tisch? Hier liegt ein totes Pferd. Keine Ahnung, was das ist. Zehn D\u00f6ner und F\u00fc\u00dfe auf Tisch, Bruder. Warum haben die ein Tisch aufgebaut? Essen da drin und machen F\u00fc\u00dfe auf Tisch, Bruder. Was ist das f\u00fcr eine Idee, Olle? Bruder, was ist das f\u00fcr eine Schemmedee? Was hat der f\u00fcr einen Fu\u00df? Das sieht aus wie eine Python. Der sieht aus wie eine Python-Modellkarte.",
+      "score": 6,
+      "speed": 1.3,
+      "start": 2027.0,
+      "status": "approved",
+      "streamer": "Coachlim",
+      "tags": [
+        "reaction",
+        "funny_line"
+      ],
+      "title": "D\u00f6ner-Test in der S-Bahn und dann dieser Fu\u00df \ud83d\udc80",
+      "vod": "twitch:v2954933769",
+      "vod_url": "https://www.twitch.tv/videos/2954933769",
+      "why": "Coachlim reagiert auf ein TikTok mit einem absurden D\u00f6ner-Test an einem Tisch in der S-Bahn, wird immer fassungsloser und endet bei dem Fu\u00df auf dem Tisch; Chat feiert es."
+    },
     "722fb9475a": {
       "asset_deleted": true,
       "asset_id": 837860773,
@@ -161,6 +208,7 @@
       "why": "Ein vorgelesener Witz \u00fcber eine Augenspende baut sich auf, Coach fragt entsetzt 'was hast du getan' und die Pointe 'Zyklop geworden, Bruder' l\u00e4sst den Chat explodieren."
     },
     "970a6adfeb": {
+      "asset_deleted": true,
       "asset_id": 847915025,
       "caption": "digga die Punkterechnung ist komplett kaputt \ud83d\ude2d\ud83d\udc80",
       "context": "",
@@ -185,6 +233,7 @@
       "hook_score": 8,
       "id": "970a6adfeb",
       "issue": 12,
+      "issue_closed": true,
       "layout": "cam+wide",
       "live": true,
       "live_signal": "chat exploded live (4.0x normal)",
@@ -200,7 +249,7 @@
       "sent_title": "Gaming Olympiade: Streit um Punkte eskaliert komplett \ud83d\udc80 #shorts",
       "speed": 1.3,
       "start": 15221.0,
-      "status": "approved",
+      "status": "expired",
       "streamer": "Coachlim",
       "tags": [
         "chaos",
@@ -217,6 +266,8 @@
       "context": "",
       "created": "2026-12-10T00:16:58.273247+00:00",
       "duration": 24.6,
+      "email_message_id": "<179691537584.2460.13862689691248741088@gmail.com>",
+      "emailed_at": "2026-12-10T15:09:42.668387+00:00",
       "end": 18040.0,
       "facecam": true,
       "file": "caa602f49b.mp4",
@@ -245,6 +296,8 @@
       "punch_text": "Maximale Rakete",
       "said": "mit Bitcoin-Ledger gerade eine Pizza gekauft f\u00fcr 8 Euro mit Schweinefleisch. Ich sage maximale Rakete an Anistikid. Ich sage maximale Rakete. Ich brauche hier gar nichts z\u00e4hlen. Ich bin Paratler. Ihr habt keine Ahnung. Ich erkenne Potenzial. Ich erkenne Potenzial. Ich wei\u00df ganz genau. Diese Tattoos am Finger. Was ist das Problem mit Schweinefleisch? Dass ich kein Schweinefleisch essen darf, mein Bruder. Das ist das Problem. Und ist Schwein f\u00fcr dich geil? Oder sieht ein Schwein geil aus, du Peach. Willst du Schwein genannt werden?",
       "score": 6,
+      "sent_caption": "digga von 200 Mio. auf Pizza f\u00fcr 8 Euro \ud83d\ude2d\ud83d\udc80\n\nStreamer: Coachlim\n#twitch #deutsch #funny #fyp #viral #coachlim",
+      "sent_title": "200 Millionen weg f\u00fcr eine Pizza und Coach rastet aus \ud83d\udc80 #shorts",
       "speed": 1.3,
       "start": 18008.0,
       "status": "approved",
@@ -421,6 +474,6 @@
     "2026-12-05": 0.1813,
     "2026-12-07": 0.0963,
     "2026-12-08": 0.0767,
-    "2026-12-10": 0.0904
+    "2026-12-10": 0.1261
   }
 }
