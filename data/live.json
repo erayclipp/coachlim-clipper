@@ -260,6 +260,53 @@
       "vod_url": "https://www.twitch.tv/videos/2952222036",
       "why": "Die Streamer schreien sich gegenseitig an und rechnen wild Punkte aus, der Chat flippt dabei aus. Das chaotische Durcheinander endet in einer trockenen Frage."
     },
+    "bd7f28102a": {
+      "asset_id": 862068730,
+      "caption": "bro die Blume stirbt einfach \ud83d\ude2d\ud83d\udc80",
+      "context": "",
+      "created": "2026-12-10T19:54:59.839329+00:00",
+      "duration": 24.6,
+      "end": 2643.0,
+      "facecam": true,
+      "file": "bd7f28102a.mp4",
+      "framing": "A vertical clip plays in the center, which fits a narrow crop, and the webcam sits in the top-right corner.",
+      "handle": null,
+      "hook": "Wenn du in Deutschland einmal falsch abbiegst \ud83d\udc80",
+      "hook_options": [
+        "Digga, in Deutschland w\u00e4re das Auto direkt explodiert \ud83d\udc80",
+        "Bro erkl\u00e4rt, was bei uns in Deutschland passiert w\u00e4re \ud83d\ude2d",
+        "Wenn du Blumen gie\u00dft und nichts kommt \ud83d\udc80",
+        "Er checkt nicht, wie ehrenlos Deutschland dagegen ist \ud83d\ude02",
+        "POV: Du reagierst auf TikToks und rastest komplett aus \ud83e\udd23",
+        "Digga, in Deutschland w\u00e4re das Auto direkt explodiert \ud83d\udc80"
+      ],
+      "hook_score": 8,
+      "id": "bd7f28102a",
+      "issue": 22,
+      "layout": "cam+fill",
+      "live": true,
+      "live_signal": "chat exploded live (3.4x normal)",
+      "local_file": "/home/runner/work/coachlim-clipper/coachlim-clipper/work/live_v2954933769_2594/bd7f28102a.mp4",
+      "media_url": "https://github.com/erayclipp/coachlim-clipper/releases/download/queue/bd7f28102a.mp4",
+      "posts": {},
+      "preapproval": false,
+      "punch_at": 21.76,
+      "punch_text": "Hier hat sogar Erde Stress",
+      "said": "In Deutschland, die h\u00e4tten so ein Auge gemacht in Deutschland. Im gleichen Moment, du w\u00e4rst irgendwo links reingefahren, Bruder, aus Versehen. Felge w\u00e4r rausgesprungen, Land. Felge w\u00e4r rausgesprungen. Im gleichen Moment, du w\u00e4rst brandgegangen. Auto w\u00e4r explodiert. Auto w\u00e4r auf Beifahrersitz gekommen. Hier, Bruder, sogar Erde hat Stress, Land. Hier hat sogar Erde Stress. Ich schw\u00f6re auf alles. Hier hat sogar Erde Stress, Bruder. Du gie\u00dft Blume, Blume. Kommt nicht, Land. Du gie\u00dft Blume, Blume, kommt nicht, Bruder. Die will nicht kommen, die stirbt, die stirbt.",
+      "score": 6,
+      "speed": 1.3,
+      "start": 2611.0,
+      "status": "approved",
+      "streamer": "Coachlim",
+      "tags": [
+        "reaction",
+        "funny_line"
+      ],
+      "title": "Digga, in Deutschland w\u00e4re das Auto explodiert \ud83d\udc80",
+      "vod": "twitch:v2954933769",
+      "vod_url": "https://www.twitch.tv/videos/2954933769",
+      "why": "Coachlim rants \u00fcber \u00fcbertriebene Folgen in Deutschland (Felge raus, Auto explodiert) und 'sogar Erde hat Stress'; der Chat feiert es."
+    },
     "caa602f49b": {
       "asset_id": 857892101,
       "caption": "digga von 200 Mio. auf Pizza f\u00fcr 8 Euro \ud83d\ude2d\ud83d\udc80",
@@ -474,6 +521,6 @@
     "2026-12-05": 0.1813,
     "2026-12-07": 0.0963,
     "2026-12-08": 0.0767,
-    "2026-12-10": 0.1261
+    "2026-12-10": 0.1614
   }
 }
