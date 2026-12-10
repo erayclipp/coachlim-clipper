@@ -2638,6 +2638,8 @@
       "context": "",
       "created": "2026-12-09T23:30:06.746376+00:00",
       "duration": 21.5,
+      "email_message_id": "<179692707658.2204.15802095799638625510@gmail.com>",
+      "emailed_at": "2026-12-10T18:24:40.599132+00:00",
       "end": 2025.0,
       "facecam": true,
       "file": "020af2fecb.mp4",
@@ -2664,6 +2666,8 @@
       "punch_text": "",
       "said": "mit wasser mache ich das jetzt auch ja ja ja ja pack kann sein immer wenn der bisschen zur seite geht der nimmt ein bisschen von biefe land der nimmt ein bisschen biefe der schwanz deswegen denkt auch so oft an phoebe bb deswegen denkt er jeden stream an die bruder der geht immer zur seite nimmt ein bis bruder kommt zur\u00fcck und redet \u00fcber wieder schwanz per namen an was ist ein d\u00e4mon",
       "score": 6,
+      "sent_caption": "bro hat die Bifi-Theorie ausgepackt und der Chat is komplett durchgedreht \ud83d\ude2d\ud83d\udc80\n\nStreamer: Coachlim\n#twitch #deutsch #funny #fyp #viral #coachlim",
+      "sent_title": "Er hat die Bifi-Pausen durchschaut \ud83d\udc80 #shorts",
       "speed": 1.3,
       "start": 1997.0,
       "status": "approved",
@@ -3720,9 +3724,16 @@
         "date": "2026-12-10",
         "subject": "Post now: Bro hat 200 Millionen f\u00fcr 'ne 8\u20ac Pizza weggeworfen \ud83d\ude2d (6/10)",
         "test": false
+      },
+      {
+        "at": "2026-12-10T18:24:40.599132+00:00",
+        "clip": "020af2fecb",
+        "date": "2026-12-10",
+        "subject": "Post now: Er hat rausgefunden, warum der immer kurz weggeht \ud83d\udc80 (6/10)",
+        "test": false
       }
     ],
-    "replies_at": "2026-12-10T16:52:21.037679+00:00"
+    "replies_at": "2026-12-10T18:24:33.691980+00:00"
   },
   "health": {
     "analytics": {
@@ -3893,7 +3904,7 @@
     "2026-12-09": 0.0522,
     "2026-12-10": 0.0523
   },
-  "status_updated": "2026-12-10T16:52:33.728413+00:00",
+  "status_updated": "2026-12-10T18:24:41.627162+00:00",
   "streamers": {
     "Coachlim": {
       "facecam": true
