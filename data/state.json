@@ -3698,6 +3698,7 @@
       "why": "Der Streamer redet sich in eine Rant \u00fcber Zeit, Geld und Rente und endet bei Gehstock und H\u00e4morrhoiden; trocken und \u00fcbertrieben, 4 Viewer haben es geclippt."
     },
     "fc933113aa": {
+      "asset_deleted": true,
       "asset_id": 852583902,
       "caption": "der Bart hat uns komplett zerst\u00f6rt \ud83d\ude2d\ud83d\udc80",
       "context": "",
@@ -3722,6 +3723,7 @@
       "hook_score": 7,
       "id": "fc933113aa",
       "issue": 16,
+      "issue_closed": true,
       "layout": "cam+wide",
       "live": true,
       "live_signal": "chat exploded live (3.4x normal)",
@@ -3737,7 +3739,7 @@
       "sent_title": "Digga, dieser Bart geht bis zum Bauch \ud83d\udc80 #shorts",
       "speed": 1.3,
       "start": 14209.0,
-      "status": "approved",
+      "status": "expired",
       "streamer": "Coachlim",
       "tags": [
         "reaction",
@@ -3885,7 +3887,7 @@
         "test": false
       }
     ],
-    "replies_at": "2026-12-10T21:10:40.124355+00:00"
+    "replies_at": "2026-12-10T22:30:52.313074+00:00"
   },
   "health": {
     "analytics": {
@@ -4056,7 +4058,7 @@
     "2026-12-09": 0.0522,
     "2026-12-10": 0.0523
   },
-  "status_updated": "2026-12-10T21:10:48.684808+00:00",
+  "status_updated": "2026-12-10T22:31:07.123926+00:00",
   "streamers": {
     "Coachlim": {
       "facecam": true
