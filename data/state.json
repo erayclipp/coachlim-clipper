@@ -3153,6 +3153,8 @@
       "context": "",
       "created": "2026-12-10T06:04:35.480156+00:00",
       "duration": 24.6,
+      "email_message_id": "<179690288480.2220.14245474749052948891@gmail.com>",
+      "emailed_at": "2026-12-10T11:41:28.393787+00:00",
       "end": 7362.0,
       "facecam": false,
       "file": "ba1c45c928.mp4",
@@ -3179,6 +3181,8 @@
       "punch_text": "Was war dieses letzte Gut?",
       "said": "Okay Olne, erstmal, wie geht's dir? Wie war dein Tag so? Gut, danke dir, gut Deiner? Auch gut so Warte, hast du nicht gesagt, gut, danke dir, gut? Hast du f\u00fcr ihn geantwortet, dass es ihm gut geht, oder was? Nein, er hat gefragt, wie geht's dir? Und wie war dein Tag? Ich hab gesagt, gut, danke dir, gut Also gut war mein Tag, bist du dumm? Aber warum gut, danke dir, gut? Was war dieses letzte gut? Gut war mein Tag, h\u00f6r doch mal zu Ach, du hast zwei Fragen mit einer",
       "score": 7,
+      "sent_caption": "gut, danke dir, gut \ud83d\ude2d\ud83d\udc80\n\nStreamer: Coachlim\n#twitch #deutsch #funny #fyp #viral #coachlim",
+      "sent_title": "Ganz normale Frage, ganz normale Antwort \ud83d\udc80 #shorts",
       "speed": 1.3,
       "start": 7330.0,
       "status": "approved",
@@ -3655,6 +3659,13 @@
         "clip": "e9f4693d38",
         "date": "2026-12-09",
         "subject": "Post now: Chat fragt mich ernsthaft, warum ich mich blitzen lasse \ud83d\udc80 (6/10)",
+        "test": false
+      },
+      {
+        "at": "2026-12-10T11:41:28.393787+00:00",
+        "clip": "ba1c45c928",
+        "date": "2026-12-10",
+        "subject": "Post now: Wenn du zwei Fragen mit einem \u201egut\u201c beantwortest \ud83d\ude2d (7/10)",
         "test": false
       }
     ],
