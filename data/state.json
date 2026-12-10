@@ -3291,8 +3291,8 @@
       "context": "",
       "created": "2026-12-10T00:16:58.273247+00:00",
       "duration": 24.6,
-      "email_message_id": "<179691533308.3240.5193813021987127559@gmail.com>",
-      "emailed_at": "2026-12-10T15:08:57.219518+00:00",
+      "email_message_id": "<179691537584.2460.13862689691248741088@gmail.com>",
+      "emailed_at": "2026-12-10T15:09:42.668387+00:00",
       "end": 18040.0,
       "facecam": true,
       "file": "caa602f49b.mp4",
@@ -3711,14 +3711,14 @@
         "test": false
       },
       {
-        "at": "2026-12-10T15:08:57.219518+00:00",
+        "at": "2026-12-10T15:09:42.668387+00:00",
         "clip": "caa602f49b",
         "date": "2026-12-10",
         "subject": "Post now: Bro hat 200 Millionen f\u00fcr 'ne 8\u20ac Pizza weggeworfen \ud83d\ude2d (6/10)",
         "test": false
       }
     ],
-    "replies_at": "2026-12-10T15:08:50.895614+00:00"
+    "replies_at": "2026-12-10T15:09:26.528793+00:00"
   },
   "health": {
     "analytics": {
@@ -3889,7 +3889,7 @@
     "2026-12-09": 0.0522,
     "2026-12-10": 0.0523
   },
-  "status_updated": "2026-12-10T15:08:58.534070+00:00",
+  "status_updated": "2026-12-10T15:09:43.975067+00:00",
   "streamers": {
     "Coachlim": {
       "facecam": true
