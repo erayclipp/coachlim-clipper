@@ -3097,6 +3097,8 @@
       "context": "",
       "created": "2026-12-10T19:44:57.970436+00:00",
       "duration": 24.6,
+      "email_message_id": "<179700037381.2194.6980363032825516155@gmail.com>",
+      "emailed_at": "2026-12-11T14:46:32.025831+00:00",
       "end": 2059.0,
       "facecam": true,
       "file": "6ef3f47b3a.mp4",
@@ -3125,6 +3127,8 @@
       "punch_text": "Das sieht aus wie eine Python",
       "said": "schon krass. Wie so ein Milchbr\u00f6tchen. Bruder, was passiert hier? Warum sitzen die in einer S-Bahn mit einem Tisch? Hier liegt ein totes Pferd. Keine Ahnung, was das ist. Zehn D\u00f6ner und F\u00fc\u00dfe auf Tisch, Bruder. Warum haben die ein Tisch aufgebaut? Essen da drin und machen F\u00fc\u00dfe auf Tisch, Bruder. Was ist das f\u00fcr eine Idee, Olle? Bruder, was ist das f\u00fcr eine Schemmedee? Was hat der f\u00fcr einen Fu\u00df? Das sieht aus wie eine Python. Der sieht aus wie eine Python-Modellkarte.",
       "score": 6,
+      "sent_caption": "bro was geht in dieser S-Bahn ab \ud83d\ude2d\ud83d\udc80\n\nStreamer: Coachlim\n#twitch #deutsch #funny #fyp #viral #coachlim",
+      "sent_title": "D\u00f6ner-Test in der S-Bahn und dann dieser Fu\u00df \ud83d\udc80 #shorts",
       "speed": 1.3,
       "start": 2027.0,
       "status": "approved",
@@ -4047,9 +4051,16 @@
         "date": "2026-12-11",
         "subject": "Post now: Er macht nur Spa\u00df, aber alle bekommen echt Angst \ud83d\udc80 (6/10)",
         "test": false
+      },
+      {
+        "at": "2026-12-11T14:46:32.025831+00:00",
+        "clip": "6ef3f47b3a",
+        "date": "2026-12-11",
+        "subject": "Post now: Der beste D\u00f6ner Deutschlands wird in der S-Bahn getestet \ud83d\udc80 (6/10)",
+        "test": false
       }
     ],
-    "replies_at": "2026-12-11T12:44:50.538808+00:00"
+    "replies_at": "2026-12-11T14:46:10.772442+00:00"
   },
   "health": {
     "analytics": {
@@ -4222,7 +4233,7 @@
     "2026-12-09": 0.0522,
     "2026-12-10": 0.0683
   },
-  "status_updated": "2026-12-11T12:45:05.794234+00:00",
+  "status_updated": "2026-12-11T14:46:33.419104+00:00",
   "streamers": {
     "Coachlim": {
       "facecam": true
