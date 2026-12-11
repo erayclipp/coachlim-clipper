@@ -2972,6 +2972,8 @@
       "context": "",
       "created": "2026-12-10T20:40:34.492472+00:00",
       "duration": 26.9,
+      "email_message_id": "<179700573882.2206.1268306237571557640@gmail.com>",
+      "emailed_at": "2026-12-11T16:15:47.061991+00:00",
       "end": 5410.0,
       "facecam": false,
       "file": "46275d1339.mp4",
@@ -3000,6 +3002,8 @@
       "punch_text": "Das ist ein normales Glas!",
       "said": "mir gerade ein Aspirin-Komplex geholt, weil ich hab bisschen Kopfschmerzen. Ich hatte heute den ganzen Tag, ging's mir nicht so gut. Pah! Pah! Bruder, wie das nach Schwanz schmeckt, ist voll geisteskrank, hey. Wallach, ich wei\u00df nicht warum, alle sind krank geworden, ha. Alle sind krank geworden, das Aspirin, Bruder, das schmeckt echt nach Schwanz, Bruder. Einer sagt, schuf diese reiche Glasbruder, das ist ein normales Glasbruder. Ein normales Glasbruder, was es daran reicht,",
       "score": 6,
+      "sent_caption": "bro wollte nur Kopfschmerzen loswerden und dann das \ud83d\ude2d\ud83d\udc80\n\nStreamer: Coachlim\n#twitch #deutsch #funny #fyp #viral #coachlim",
+      "sent_title": "Digga probiert Aspirin und rastet komplett aus \ud83d\ude2d #shorts",
       "speed": 1.3,
       "start": 5375.0,
       "status": "approved",
@@ -4084,9 +4088,16 @@
         "date": "2026-12-11",
         "subject": "Post now: Der beste D\u00f6ner Deutschlands wird in der S-Bahn getestet \ud83d\udc80 (6/10)",
         "test": false
+      },
+      {
+        "at": "2026-12-11T16:15:47.061991+00:00",
+        "clip": "46275d1339",
+        "date": "2026-12-11",
+        "subject": "Post now: Digga nimmt ne Aspirin und muss danach sein Glas verteidigen \ud83d\udc80 (6/10)",
+        "test": false
       }
     ],
-    "replies_at": "2026-12-11T14:46:10.772442+00:00"
+    "replies_at": "2026-12-11T16:15:25.924336+00:00"
   },
   "health": {
     "analytics": {
@@ -4259,7 +4270,7 @@
     "2026-12-09": 0.0522,
     "2026-12-10": 0.0683
   },
-  "status_updated": "2026-12-11T14:46:33.419104+00:00",
+  "status_updated": "2026-12-11T16:15:48.122513+00:00",
   "streamers": {
     "Coachlim": {
       "facecam": true
