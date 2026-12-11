@@ -3386,6 +3386,8 @@
       "context": "",
       "created": "2026-12-10T06:05:54.836582+00:00",
       "duration": 26.2,
+      "email_message_id": "<179701640797.2210.13261219853152118552@gmail.com>",
+      "emailed_at": "2026-12-11T19:13:34.276781+00:00",
       "end": 9084.0,
       "facecam": false,
       "file": "9d8b8a2a99.mp4",
@@ -3412,6 +3414,8 @@
       "punch_text": "Aus \u00d6sterreich. Raus.",
       "said": "bruder das 1 2 1 ok auf jeden fall hallo ich bin marco ich komme aus tirol und ja aus tirol ja aus \u00f6sterreich was los war aber schon vorbereitet f\u00fcr die hallo ich habe f\u00fcr dich extra mona lisa gezeichnet du bist so sch\u00f6n ohne spa\u00df Aber was das aus \u00d6sterreich kommt? Mona Lisa. Warum willst du den direkt aus \u00d6sterreich kommen? Was kann ich daf\u00fcr? H\u00e4lt sie aus?",
       "score": 6,
+      "sent_caption": "er hatte null Chance nach \u00d6sterreich \ud83d\ude2d\ud83d\udc80\n\nStreamer: Coachlim\n#twitch #deutsch #funny #fyp #viral #coachlim",
+      "sent_title": "Aus \u00d6sterreich? Raus. \ud83d\udc80 #shorts",
       "speed": 1.3,
       "start": 9050.0,
       "status": "approved",
@@ -4095,9 +4099,16 @@
         "date": "2026-12-11",
         "subject": "Post now: Digga nimmt ne Aspirin und muss danach sein Glas verteidigen \ud83d\udc80 (6/10)",
         "test": false
+      },
+      {
+        "at": "2026-12-11T19:13:34.276781+00:00",
+        "clip": "9d8b8a2a99",
+        "date": "2026-12-11",
+        "subject": "Post now: Wenn dein Heimatort reicht, um sofort rauszufliegen \ud83d\ude2d (6/10)",
+        "test": false
       }
     ],
-    "replies_at": "2026-12-11T17:49:40.625160+00:00"
+    "replies_at": "2026-12-11T19:13:25.915330+00:00"
   },
   "health": {
     "analytics": {
@@ -4270,7 +4281,7 @@
     "2026-12-09": 0.0522,
     "2026-12-10": 0.0683
   },
-  "status_updated": "2026-12-11T17:50:09.256287+00:00",
+  "status_updated": "2026-12-11T19:13:35.358649+00:00",
   "streamers": {
     "Coachlim": {
       "facecam": true
