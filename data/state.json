@@ -3894,6 +3894,51 @@
       "vod_url": "https://www.twitch.tv/videos/2950155284",
       "why": "Der Streamer redet sich in eine Rant \u00fcber Zeit, Geld und Rente und endet bei Gehstock und H\u00e4morrhoiden; trocken und \u00fcbertrieben, 4 Viewer haben es geclippt."
     },
+    "f9b2feaa0f": {
+      "asset_id": 868337833,
+      "caption": "sein Blick als es um die Rechnung ging \ud83d\ude2d\ud83d\udc80",
+      "context": "",
+      "created": "2026-12-12T03:00:26.025251+00:00",
+      "duration": 28.5,
+      "end": 4617.0,
+      "facecam": false,
+      "file": "f9b2feaa0f.mp4",
+      "framing": "The frame is a three-person video call grid with people spread across the top and bottom, so a narrow crop would cut people out; there is no separate facecam overlay.",
+      "handle": null,
+      "hook": "Ich hol nen Kumpel in den Call und er will Honorar \ud83d\ude2d",
+      "hook_options": [
+        "Wenn dein Kumpel im Call pl\u00f6tzlich Geld will \ud83d\udc80",
+        "POV: du holst nen Freund in den Call und er will bezahlt werden",
+        "Bro ruft ihn an und es wird richtig unangenehm \ud83d\ude2d",
+        "Ich hab ihn nur kurz in den Call geholt \ud83d\udc80",
+        "Chat feiert wie er pl\u00f6tzlich schaut \ud83d\ude02",
+        "Wenn dein Kumpel im Call pl\u00f6tzlich Geld will \ud83d\udc80"
+      ],
+      "hook_score": 8,
+      "id": "f9b2feaa0f",
+      "issue": 25,
+      "layout": "wide",
+      "local_file": "/home/runner/work/coachlim-clipper/coachlim-clipper/work/f37df9fbbb/f9b2feaa0f.mp4",
+      "media_url": "https://github.com/erayclipp/coachlim-clipper/releases/download/queue/f9b2feaa0f.mp4",
+      "posts": {},
+      "preapproval": false,
+      "punch_at": 0,
+      "punch_text": "",
+      "said": "Mir ist das ein bisschen unangenehm zu fragen, aber wie sieht das aus mit der \u00dcberweisung, wo ich bei dir im Laden essen war? \u00dcberweisung? Ja, du hast gesagt... Ach so, ja, na klar. Wo du so unzufrieden warst. Nee, du hast gesagt, ich soll eine Rechnung schreiben. Was soll das, eine Rechnung schreiben? Ich habe keinen Stream in deinem Laden gemacht. Ja. Und ich bin ja, also verstehe mich nicht falsch, ich habe ja auch eine gewisse Reichweite und du hast ja ein bisschen Geld mit mir. Willi, Willi,",
+      "score": 7,
+      "speed": 1.3,
+      "start": 4580.0,
+      "status": "approved",
+      "streamer": "Coachlim",
+      "tags": [
+        "reaction",
+        "funny_line"
+      ],
+      "title": "Kumpel im Call will pl\u00f6tzlich Kohle \ud83d\udc80",
+      "vod": "twitch:v2954933769",
+      "vod_url": "https://www.twitch.tv/videos/2954933769",
+      "why": "Coach holt einen Kumpel in den Call, der unangenehm nach \u00dcberweisung/Honorar fragt; Coachs \u00fcberrumpelte Reaktion lie\u00df den Chat ausrasten."
+    },
     "fc933113aa": {
       "asset_deleted": true,
       "asset_id": 852583902,
@@ -4286,7 +4331,7 @@
     "2026-12-08": 0.1052,
     "2026-12-09": 0.0522,
     "2026-12-10": 0.0683,
-    "2026-12-12": 0.0155
+    "2026-12-12": 0.0537
   },
   "status_updated": "2026-12-12T02:39:26.647824+00:00",
   "streamers": {
