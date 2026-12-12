@@ -3904,6 +3904,8 @@
       "context": "",
       "created": "2026-12-12T03:00:26.025251+00:00",
       "duration": 28.5,
+      "email_message_id": "<179707500862.2315.10372819113792189929@gmail.com>",
+      "emailed_at": "2026-12-12T11:30:15.439448+00:00",
       "end": 4617.0,
       "facecam": false,
       "file": "f9b2feaa0f.mp4",
@@ -3930,6 +3932,8 @@
       "punch_text": "",
       "said": "Mir ist das ein bisschen unangenehm zu fragen, aber wie sieht das aus mit der \u00dcberweisung, wo ich bei dir im Laden essen war? \u00dcberweisung? Ja, du hast gesagt... Ach so, ja, na klar. Wo du so unzufrieden warst. Nee, du hast gesagt, ich soll eine Rechnung schreiben. Was soll das, eine Rechnung schreiben? Ich habe keinen Stream in deinem Laden gemacht. Ja. Und ich bin ja, also verstehe mich nicht falsch, ich habe ja auch eine gewisse Reichweite und du hast ja ein bisschen Geld mit mir. Willi, Willi,",
       "score": 7,
+      "sent_caption": "sein Blick als es um die Rechnung ging \ud83d\ude2d\ud83d\udc80\n\nStreamer: Coachlim\n#twitch #deutsch #funny #fyp #viral #coachlim",
+      "sent_title": "Kumpel im Call will pl\u00f6tzlich Kohle \ud83d\udc80 #shorts",
       "speed": 1.3,
       "start": 4580.0,
       "status": "approved",
@@ -4159,9 +4163,16 @@
         "date": "2026-12-11",
         "subject": "Post now: Wenn dein Heimatort reicht, um sofort rauszufliegen \ud83d\ude2d (6/10)",
         "test": false
+      },
+      {
+        "at": "2026-12-12T11:30:15.439448+00:00",
+        "clip": "f9b2feaa0f",
+        "date": "2026-12-12",
+        "subject": "Post now: Ich hol nen Kumpel in den Call und er will Honorar \ud83d\ude2d (7/10)",
+        "test": false
       }
     ],
-    "replies_at": "2026-12-12T10:20:16.075964+00:00"
+    "replies_at": "2026-12-12T11:30:06.628121+00:00"
   },
   "health": {
     "analytics": {
@@ -4337,7 +4348,7 @@
     "2026-12-10": 0.0683,
     "2026-12-12": 0.0537
   },
-  "status_updated": "2026-12-12T10:20:18.935624+00:00",
+  "status_updated": "2026-12-12T11:30:16.528881+00:00",
   "streamers": {
     "Coachlim": {
       "facecam": true
