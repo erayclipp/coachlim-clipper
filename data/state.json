@@ -3156,6 +3156,7 @@
       "why": "Ein Mitspieler muss pl\u00f6tzlich dringend aufs Klo und ger\u00e4t in Panik, der Chat und Coach brechen weg."
     },
     "6ef3f47b3a": {
+      "asset_deleted": true,
       "asset_id": 862027954,
       "caption": "bro was geht in dieser S-Bahn ab \ud83d\ude2d\ud83d\udc80",
       "context": "",
@@ -3180,6 +3181,7 @@
       "hook_score": 8,
       "id": "6ef3f47b3a",
       "issue": 21,
+      "issue_closed": true,
       "layout": "cam+fill",
       "live": true,
       "live_signal": "chat exploded live (3.1x normal)",
@@ -3195,7 +3197,7 @@
       "sent_title": "D\u00f6ner-Test in der S-Bahn und dann dieser Fu\u00df \ud83d\udc80 #shorts",
       "speed": 1.3,
       "start": 2027.0,
-      "status": "approved",
+      "status": "expired",
       "streamer": "Coachlim",
       "tags": [
         "reaction",
@@ -3568,6 +3570,7 @@
       "why": "Der Kandidat beantwortet zwei Fragen mit einem 'gut, danke dir, gut', Coach rastet \u00fcber die Logik aus und der Chat lacht."
     },
     "bd7f28102a": {
+      "asset_deleted": true,
       "asset_id": 862068730,
       "caption": "bro die Blume stirbt einfach \ud83d\ude2d\ud83d\udc80",
       "context": "",
@@ -3592,6 +3595,7 @@
       "hook_score": 8,
       "id": "bd7f28102a",
       "issue": 22,
+      "issue_closed": true,
       "layout": "cam+fill",
       "live": true,
       "live_signal": "chat exploded live (3.4x normal)",
@@ -3607,7 +3611,7 @@
       "sent_title": "Digga, in Deutschland w\u00e4re das Auto explodiert \ud83d\udc80 #shorts",
       "speed": 1.3,
       "start": 2611.0,
-      "status": "approved",
+      "status": "expired",
       "streamer": "Coachlim",
       "tags": [
         "reaction",
@@ -4204,7 +4208,7 @@
         "test": false
       }
     ],
-    "replies_at": "2026-12-12T19:11:07.064405+00:00"
+    "replies_at": "2026-12-12T20:35:21.244511+00:00"
   },
   "health": {
     "analytics": {
@@ -4380,7 +4384,7 @@
     "2026-12-10": 0.0683,
     "2026-12-12": 0.0537
   },
-  "status_updated": "2026-12-12T19:11:10.182381+00:00",
+  "status_updated": "2026-12-12T20:35:27.193676+00:00",
   "streamers": {
     "Coachlim": {
       "facecam": true
