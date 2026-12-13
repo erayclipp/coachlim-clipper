@@ -888,6 +888,7 @@
       "brief": "House LA by Motion Clipping, up to $2.00 per 1K | ClippingAlpha Skip to content Clipping 604 UGC 150 Logo 43 Music 181 Clip with AI Updated Updated 24 Nov 10:54 UTC For brands News Clipping platforms Clip with AI AlphaClub Data Join AlphaClub Sign in Sign up Sign in Platform: Content Rewards Promo art SOLID 76 Motion Clipping House LA campaign Post on TikTok, Instagram, YouTube US +2 Views count from US, UK and Canada CPM $2.00 $2.00 per 1K views AFTER 10% FEE $1.80 $1.80 per 1K views after the 10% platform fee LASTS About 6 d $1,847 of $4,000 left Join on Content Rewards Join Clip with AI Share Alert me 76 Motion Clipping Join on Content Rewards About Stream House LA, a stream show with cast members like Michaela, Chica Dove, Vegas Kai, CJ Killer, K Shiday, DJ Sky High Baby, Lyric and JoJ",
       "budget": "4K",
       "email_message_id": "<179551881725.2192.12246391899200945391@gmail.com>",
+      "ended": "2026-12-13T15:29:50.321344+00:00",
       "found": "2026-11-24T11:12:15.319128+00:00",
       "gta6": false,
       "id": "motion-clipping__house-la",
@@ -897,7 +898,7 @@
       "name": "Stream House LA Clipping Post on TikTok, Instagram, YouTube US +2 Views count from US, UK and Canada CLIPPING CPM $2.00 ",
       "platforms": "",
       "rate": 2.0,
-      "status": "notified",
+      "status": "ended",
       "twitch_login": "house",
       "url": "https://clippingalpha.com/campaigns/motion-clipping/house-la",
       "why": "GTA in 10 of their last 10 streams"
@@ -2614,6 +2615,7 @@
     "topps__clipping": "2026-11-25",
     "topps__hero-music": "2026-12-01",
     "torch__clipping": "2026-11-25",
+    "toto-finance__clipping": "2026-12-13",
     "toto-finance__monty-wyoming-tech-conference": "2026-11-25",
     "toxic__ugc": "2026-11-24",
     "toxin__bbbogdan-2": "2026-11-24",
@@ -2640,6 +2642,7 @@
     "truffle-ai-computer__clipping": "2026-12-01",
     "tsu-nami-perfume__music": "2026-11-24",
     "tungle__launch": "2026-11-28",
+    "turok__originals": "2026-12-13",
     "turok__origins": "2026-12-11",
     "tv-commercial__clipping": "2026-12-04",
     "tv-commerical__clipping": "2026-12-04",
@@ -4235,7 +4238,7 @@
     }
   },
   "last_run": {
-    "analytics": "2026-12-13T12:26:43.995279+00:00",
+    "analytics": "2026-12-13T15:29:33.936879+00:00",
     "learn": "2026-12-07T16:40:10.096254+00:00"
   },
   "posts": [],
