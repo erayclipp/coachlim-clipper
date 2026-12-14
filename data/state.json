@@ -3954,6 +3954,7 @@
       "why": "Der Streamer redet sich in eine Rant \u00fcber Zeit, Geld und Rente und endet bei Gehstock und H\u00e4morrhoiden; trocken und \u00fcbertrieben, 4 Viewer haben es geclippt."
     },
     "f9b2feaa0f": {
+      "asset_deleted": true,
       "asset_id": 868337833,
       "caption": "sein Blick als es um die Rechnung ging \ud83d\ude2d\ud83d\udc80",
       "context": "",
@@ -3978,6 +3979,7 @@
       "hook_score": 8,
       "id": "f9b2feaa0f",
       "issue": 25,
+      "issue_closed": true,
       "layout": "wide",
       "local_file": "/home/runner/work/coachlim-clipper/coachlim-clipper/work/f37df9fbbb/f9b2feaa0f.mp4",
       "media_url": "https://github.com/erayclipp/coachlim-clipper/releases/download/queue/f9b2feaa0f.mp4",
@@ -3991,7 +3993,7 @@
       "sent_title": "Kumpel im Call will pl\u00f6tzlich Kohle \ud83d\udc80 #shorts",
       "speed": 1.3,
       "start": 4580.0,
-      "status": "approved",
+      "status": "expired",
       "streamer": "Coachlim",
       "tags": [
         "reaction",
@@ -4227,7 +4229,7 @@
         "test": false
       }
     ],
-    "replies_at": "2026-12-14T01:27:10.016648+00:00"
+    "replies_at": "2026-12-14T03:13:58.085929+00:00"
   },
   "health": {
     "analytics": {
@@ -4407,7 +4409,7 @@
     "2026-12-10": 0.0683,
     "2026-12-12": 0.0537
   },
-  "status_updated": "2026-12-14T01:27:12.971379+00:00",
+  "status_updated": "2026-12-14T03:14:03.859888+00:00",
   "streamers": {
     "Coachlim": {
       "facecam": true
