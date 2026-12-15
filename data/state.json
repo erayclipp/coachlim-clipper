@@ -4228,6 +4228,53 @@
       "vod_url": "https://www.twitch.tv/videos/2950155284",
       "why": "Coach setzt sich zu \u00e4lteren Damen, Omi liefert eine trockene Antwort, dazu die Schwein/Albaner-Nummer; Chat lachte 43x \u00fcber Normal."
     },
+    "edc80ead4a": {
+      "asset_id": 887313315,
+      "caption": "der war schon auf WhatsApp bevor er fertig geredet hat \ud83d\ude2d",
+      "context": "",
+      "created": "2026-12-15T21:51:22.081431+00:00",
+      "duration": 28.1,
+      "end": 9258.5,
+      "facecam": true,
+      "file": "edc80ead4a.mp4",
+      "framing": "A video-call grid of three people spread across the frame, with the streamer's facecam in the bottom-right corner, so a wide view is needed.",
+      "handle": null,
+      "hook": "Er droht mit \u201edann komm ich nicht\u201c und zieht sofort den K\u00fcrzeren \ud83d\udc80",
+      "hook_options": [
+        "Bro droht mit Date-Absage und wird sofort ausgekontert \ud83d\udc80",
+        "Er will nicht kommen und pl\u00f6tzlich ist alles chaos \ud83d\ude2d",
+        "POV: dein Date hat die Nummer vom Veranstalter \ud83d\udc80",
+        "Digga hat schon direkt auf WhatsApp geschrieben \ud83d\ude2d",
+        "Wenn du jemanden ausstechen willst und er hat die Nummer \ud83e\udd23",
+        "Bro droht mit Date-Absage und wird sofort ausgekontert \ud83d\udc80"
+      ],
+      "hook_score": 8,
+      "id": "edc80ead4a",
+      "issue": 32,
+      "layout": "cam+wide",
+      "live": true,
+      "live_signal": "chat exploded live (4.4x normal)",
+      "local_file": "/home/runner/work/coachlim-clipper/coachlim-clipper/work/live_v2959674040_9164/edc80ead4a.mp4",
+      "media_url": "https://github.com/erayclipp/coachlim-clipper/releases/download/queue/edc80ead4a.mp4",
+      "posts": {},
+      "preapproval": false,
+      "punch_at": 30.22,
+      "punch_text": "Ich war schon auf WhatsApp",
+      "said": "gegeben, bis heute, die posten noch diesen Clip, so sehr sind die auf mein Ding, Bruder. Oh mein Gott, Mann, du bist so fucking cool, Mann. Wenn ich jetzt sage, ich komme, wenn Six and the Five nicht kommt, guck mal, wie du da nicht hinkommst. Was? Was? Okay, okay, okay. Mach ihn so. Wollen wir wetten? Ja. Ui! Ja, ich bin, ich war schon auf WhatsApp direkt, ich bin parat, high life. Dicker, was, du hast die Nummer von, wie hei\u00dft der, Floppy, LM,",
+      "score": 6,
+      "speed": 1.3,
+      "start": 9222.0,
+      "status": "approved",
+      "streamer": "Coachlim",
+      "tags": [
+        "funny_line",
+        "reaction"
+      ],
+      "title": "Er hat die Nummer schon, digga \ud83d\udc80",
+      "vod": "twitch:v2959674040",
+      "vod_url": "https://www.twitch.tv/videos/2959674040",
+      "why": "Eine Drohung 'dann komm ich nicht' wird sofort gekontert, weil der andere schon auf WhatsApp mit dem Veranstalter schreibt; Chat lacht laut, Streamer ger\u00e4t ins hektische 'Warte warte'."
+    },
     "edf6d65c60": {
       "asset_id": 887027507,
       "caption": "digga der Chat war sofort komplett weg \ud83d\ude2d\ud83d\udc80",
@@ -4632,7 +4679,7 @@
         "test": false
       }
     ],
-    "replies_at": "2026-12-15T20:54:56.960119+00:00"
+    "replies_at": "2026-12-15T22:08:41.863571+00:00"
   },
   "health": {
     "analytics": {
@@ -4814,7 +4861,7 @@
     "2026-12-14": 0.0157,
     "2026-12-15": 0.1017
   },
-  "status_updated": "2026-12-15T20:55:01.207632+00:00",
+  "status_updated": "2026-12-15T22:08:48.126545+00:00",
   "streamers": {
     "Coachlim": {
       "facecam": true
