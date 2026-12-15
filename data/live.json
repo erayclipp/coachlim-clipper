@@ -7,6 +7,8 @@
       "context": "",
       "created": "2026-12-15T21:01:48.530004+00:00",
       "duration": 27.7,
+      "email_message_id": "<179737028022.3007.9486432867368718881@gmail.com>",
+      "emailed_at": "2026-12-15T21:31:25.824759+00:00",
       "end": 6277.0,
       "facecam": true,
       "file": "27dc89755e.mp4",
@@ -35,6 +37,8 @@
       "punch_text": "",
       "said": "auch Kalisthenik nat\u00fcrlich und ich singe auch in meiner Freizeit. Und ja, sing mal das. Okay, okay, okay. Soll ich was f\u00fcr dich singen? Ja, bitte. Yeah, I woke up in the middle of the night and I noticed my girl wasn't by my side. Cause when I was with her I was feeling so out of take a little ride. Bad tracking on this feeling. War leider nicht so schlecht, oder? What I do to make it go bad. War leider nicht so schlecht, gut, ja.",
       "score": 6,
+      "sent_caption": "digga er zieht das voll durch beim Date \ud83d\ude2d\ud83d\udc80\n\nStreamer: Coachlim\n#twitch #deutsch #funny #fyp #viral #coachlim",
+      "sent_title": "Bro singt beim E-Date einfach Mr. Lonely \ud83d\udc80 #shorts",
       "speed": 1.3,
       "start": 6241.0,
       "status": "approved",
@@ -625,6 +629,53 @@
       "vod_url": "https://www.twitch.tv/videos/2952222036",
       "why": "Der Streamer reagiert sarkastisch auf die Chat-Fragen zum Blitzer und kontert mit absurden Erkl\u00e4rungen, der Chat feiert es."
     },
+    "edc80ead4a": {
+      "asset_id": 887313315,
+      "caption": "der war schon auf WhatsApp bevor er fertig geredet hat \ud83d\ude2d",
+      "context": "",
+      "created": "2026-12-15T21:51:22.081431+00:00",
+      "duration": 28.1,
+      "end": 9258.5,
+      "facecam": true,
+      "file": "edc80ead4a.mp4",
+      "framing": "A video-call grid of three people spread across the frame, with the streamer's facecam in the bottom-right corner, so a wide view is needed.",
+      "handle": null,
+      "hook": "Er droht mit \u201edann komm ich nicht\u201c und zieht sofort den K\u00fcrzeren \ud83d\udc80",
+      "hook_options": [
+        "Bro droht mit Date-Absage und wird sofort ausgekontert \ud83d\udc80",
+        "Er will nicht kommen und pl\u00f6tzlich ist alles chaos \ud83d\ude2d",
+        "POV: dein Date hat die Nummer vom Veranstalter \ud83d\udc80",
+        "Digga hat schon direkt auf WhatsApp geschrieben \ud83d\ude2d",
+        "Wenn du jemanden ausstechen willst und er hat die Nummer \ud83e\udd23",
+        "Bro droht mit Date-Absage und wird sofort ausgekontert \ud83d\udc80"
+      ],
+      "hook_score": 8,
+      "id": "edc80ead4a",
+      "issue": 32,
+      "layout": "cam+wide",
+      "live": true,
+      "live_signal": "chat exploded live (4.4x normal)",
+      "local_file": "/home/runner/work/coachlim-clipper/coachlim-clipper/work/live_v2959674040_9164/edc80ead4a.mp4",
+      "media_url": "https://github.com/erayclipp/coachlim-clipper/releases/download/queue/edc80ead4a.mp4",
+      "posts": {},
+      "preapproval": false,
+      "punch_at": 30.22,
+      "punch_text": "Ich war schon auf WhatsApp",
+      "said": "gegeben, bis heute, die posten noch diesen Clip, so sehr sind die auf mein Ding, Bruder. Oh mein Gott, Mann, du bist so fucking cool, Mann. Wenn ich jetzt sage, ich komme, wenn Six and the Five nicht kommt, guck mal, wie du da nicht hinkommst. Was? Was? Okay, okay, okay. Mach ihn so. Wollen wir wetten? Ja. Ui! Ja, ich bin, ich war schon auf WhatsApp direkt, ich bin parat, high life. Dicker, was, du hast die Nummer von, wie hei\u00dft der, Floppy, LM,",
+      "score": 6,
+      "speed": 1.3,
+      "start": 9222.0,
+      "status": "approved",
+      "streamer": "Coachlim",
+      "tags": [
+        "funny_line",
+        "reaction"
+      ],
+      "title": "Er hat die Nummer schon, digga \ud83d\udc80",
+      "vod": "twitch:v2959674040",
+      "vod_url": "https://www.twitch.tv/videos/2959674040",
+      "why": "Eine Drohung 'dann komm ich nicht' wird sofort gekontert, weil der andere schon auf WhatsApp mit dem Veranstalter schreibt; Chat lacht laut, Streamer ger\u00e4t ins hektische 'Warte warte'."
+    },
     "edf6d65c60": {
       "asset_id": 887027507,
       "caption": "digga der Chat war sofort komplett weg \ud83d\ude2d\ud83d\udc80",
@@ -785,6 +836,6 @@
     "2026-12-07": 0.0963,
     "2026-12-08": 0.0767,
     "2026-12-10": 0.2654,
-    "2026-12-15": 0.1542
+    "2026-12-15": 0.2335
   }
 }
