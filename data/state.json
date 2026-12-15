@@ -3921,6 +3921,8 @@
       "context": "",
       "created": "2026-12-15T05:01:48.541664+00:00",
       "duration": 22.3,
+      "email_message_id": "<179734693959.2120.18333518265041469998@gmail.com>",
+      "emailed_at": "2026-12-15T15:02:27.691613+00:00",
       "end": 1858.0,
       "facecam": true,
       "file": "d4f27998ad.mp4",
@@ -3947,6 +3949,8 @@
       "punch_text": "Boomerang als Fu\u00df",
       "said": "Bruder, von wo kommt Mertlan? Von wo kommt Mert, Bruder? Er spawnt einfach von... Was ist das f\u00fcr ein Fu\u00df, Hollump? Was ist das f\u00fcr ein Fu\u00df, Anni? Sieht aus wie ein Boomerang, Bruder. Er sagt zu mir, ich habe sch\u00f6ne F\u00fc\u00dfe. Ist das f\u00fcr ein Fu\u00df, Lan? Ist das f\u00fcr mein Schwanz, Bruder? Er hat einfach Boomerang als Fu\u00df, Anni. Wenn er sagt, sch\u00f6ne F\u00fc\u00dfe, er w\u00fcrde mich waschen. Was ist das f\u00fcr ein Fu\u00df, Lan? Ah, sieht der? Er sagt, s\u00fc\u00dfe F\u00fc\u00dfe, Bruder. Sieht aus wie ein... Bruder, sieht aus wie ein Sumoringer-Fu\u00df. Der macht Kurbel an. Hast du gerade deine F\u00fc\u00dfe...",
       "score": 6,
+      "sent_caption": "sieht aus wie ein Sumoringer Fu\u00df \ud83d\ude2d\ud83d\udc80\n\nStreamer: Coachlim\n#twitch #deutsch #funny #fyp #viral #coachlim",
+      "sent_title": "Coach roastet die F\u00fc\u00dfe von einem Zuschauer \ud83d\udc80 #shorts",
       "speed": 1.3,
       "start": 1829.0,
       "status": "approved",
@@ -4449,9 +4453,16 @@
         "date": "2026-12-15",
         "subject": "Post now: Wer hat ihm das Buchstabieren beigebracht \ud83d\ude2d\ud83d\udc80 (7/10)",
         "test": false
+      },
+      {
+        "at": "2026-12-15T15:02:27.691613+00:00",
+        "clip": "d4f27998ad",
+        "date": "2026-12-15",
+        "subject": "Post now: Er hat einfach Boomerang als Fu\u00df \ud83d\udc80 (6/10)",
+        "test": false
       }
     ],
-    "replies_at": "2026-12-15T14:03:05.831822+00:00"
+    "replies_at": "2026-12-15T15:02:09.282929+00:00"
   },
   "health": {
     "analytics": {
@@ -4633,7 +4644,7 @@
     "2026-12-14": 0.0157,
     "2026-12-15": 0.0867
   },
-  "status_updated": "2026-12-15T14:03:08.235879+00:00",
+  "status_updated": "2026-12-15T15:02:28.875436+00:00",
   "streamers": {
     "Coachlim": {
       "facecam": true
