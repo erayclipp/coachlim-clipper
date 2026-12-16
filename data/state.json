@@ -4099,6 +4099,8 @@
       "context": "",
       "created": "2026-12-15T19:55:23.955881+00:00",
       "duration": 22.3,
+      "email_message_id": "<179742713091.2950.10396679128094393544@gmail.com>",
+      "emailed_at": "2026-12-16T13:18:57.863742+00:00",
       "end": 2270.0,
       "facecam": true,
       "file": "de022163cd.mp4",
@@ -4127,6 +4129,8 @@
       "punch_text": "",
       "said": "das an, wo zu dir passt. Und schei\u00dfe nicht... Das ist dein Sitznachbar in Berufsschule. Das ist dein Sitznachbar in Berufsschule, Amonekim. Der sollte dir helfen in BTM, Bruder. Der sollte dir helfen in Mathe 2. Den fragst du nach Hausaufgaben, der sagt, komm n\u00e4chstes Mal selber in Schule. Ich hab nicht. Ich hab ein Schuh ganz drau\u00dfen. Das ist dein Sitznachbar. Mit dem musst du drei Ausbildungsjahre zusammen sitzen. \u00dcber andere Kluge rum. Schei\u00dfe nicht \u00fcber andere Kluge rum! Du Kluge!",
       "score": 6,
+      "sent_caption": "Digga, der Berufsschul-Roast war ehrenlos \ud83d\ude2d\ud83d\udc80\n\nStreamer: Coachlim\n#twitch #deutsch #funny #fyp #viral #coachlim",
+      "sent_title": "Coach roastet Christian wie seinen Berufsschul-Sitznachbarn \ud83d\udc80 #shorts",
       "speed": 1.3,
       "start": 2241.0,
       "status": "approved",
@@ -4755,9 +4759,16 @@
         "date": "2026-12-16",
         "subject": "Post now: Er droht mit \u201edann komm ich nicht\u201c und zieht sofort den K\u00fcrzeren \ud83d\udc80 (6/10)",
         "test": false
+      },
+      {
+        "at": "2026-12-16T13:18:57.863742+00:00",
+        "clip": "de022163cd",
+        "date": "2026-12-16",
+        "subject": "Post now: Bro roastet ihn mit seinem Sitznachbarn aus der Berufsschule \ud83d\udc80 (6/10)",
+        "test": false
       }
     ],
-    "replies_at": "2026-12-16T11:41:21.858488+00:00"
+    "replies_at": "2026-12-16T13:18:48.558449+00:00"
   },
   "health": {
     "analytics": {
@@ -4941,7 +4952,7 @@
     "2026-12-15": 0.1017,
     "2026-12-16": 0.0275
   },
-  "status_updated": "2026-12-16T11:41:50.139788+00:00",
+  "status_updated": "2026-12-16T13:18:59.099681+00:00",
   "streamers": {
     "Coachlim": {
       "facecam": true
