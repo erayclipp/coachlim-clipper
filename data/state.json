@@ -4364,6 +4364,8 @@
       "context": "",
       "created": "2026-12-15T20:34:11.294523+00:00",
       "duration": 28.5,
+      "email_message_id": "<179743349470.2956.13236307631482015290@gmail.com>",
+      "emailed_at": "2026-12-16T15:05:10.037466+00:00",
       "end": 4617.0,
       "facecam": false,
       "file": "edf6d65c60.mp4",
@@ -4392,6 +4394,8 @@
       "punch_text": "",
       "said": "Hallo? Meine G\u00fcte, das war wirklich ein langes Gespr\u00e4ch hier gerade. Ich bin echt eifig geworden. Ey, \u00e4hm... Oh mein Gott. Ey, man, Gina. Ey. When are we going back to Oktoberfeld? Haha. Man, we had the best time. We had the best time in Oktoberfeld. Haha. Du wei\u00dft, ey, du erinnerst dich an die Tage, als ich und Kai mit dir streamten? Man, das waren die Tage, Mann. Ich kann",
       "score": 6,
+      "sent_caption": "digga der Chat war sofort komplett weg \ud83d\ude2d\ud83d\udc80\n\nStreamer: Coachlim\n#twitch #deutsch #funny #fyp #viral #coachlim",
+      "sent_title": "Der Chat zerlegt sich, sobald er den Gast reinholt \ud83d\udc80 #shorts",
       "speed": 1.3,
       "start": 4580.0,
       "status": "approved",
@@ -4773,6 +4777,13 @@
         "clip": "de022163cd",
         "date": "2026-12-16",
         "subject": "Post now: Bro roastet ihn mit seinem Sitznachbarn aus der Berufsschule \ud83d\udc80 (6/10)",
+        "test": false
+      },
+      {
+        "at": "2026-12-16T15:05:10.037466+00:00",
+        "clip": "edf6d65c60",
+        "date": "2026-12-16",
+        "subject": "Post now: Bro holt den Gast rein und der f\u00e4ngt sofort mit Oktoberfest an \ud83d\udc80 (6/10)",
         "test": false
       }
     ],
