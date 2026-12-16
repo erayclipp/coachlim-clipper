@@ -4234,6 +4234,8 @@
       "context": "",
       "created": "2026-12-15T21:51:22.081431+00:00",
       "duration": 28.1,
+      "email_message_id": "<179741907581.2955.12803561560027137602@gmail.com>",
+      "emailed_at": "2026-12-16T11:04:46.047923+00:00",
       "end": 9258.5,
       "facecam": true,
       "file": "edc80ead4a.mp4",
@@ -4262,6 +4264,8 @@
       "punch_text": "Ich war schon auf WhatsApp",
       "said": "gegeben, bis heute, die posten noch diesen Clip, so sehr sind die auf mein Ding, Bruder. Oh mein Gott, Mann, du bist so fucking cool, Mann. Wenn ich jetzt sage, ich komme, wenn Six and the Five nicht kommt, guck mal, wie du da nicht hinkommst. Was? Was? Okay, okay, okay. Mach ihn so. Wollen wir wetten? Ja. Ui! Ja, ich bin, ich war schon auf WhatsApp direkt, ich bin parat, high life. Dicker, was, du hast die Nummer von, wie hei\u00dft der, Floppy, LM,",
       "score": 6,
+      "sent_caption": "der war schon auf WhatsApp bevor er fertig geredet hat \ud83d\ude2d\n\nStreamer: Coachlim\n#twitch #deutsch #funny #fyp #viral #coachlim",
+      "sent_title": "Er hat die Nummer schon, digga \ud83d\udc80 #shorts",
       "speed": 1.3,
       "start": 9222.0,
       "status": "approved",
@@ -4676,6 +4680,13 @@
         "clip": "27dc89755e",
         "date": "2026-12-15",
         "subject": "Post now: POV: sie fragt beim Date, ob du singen kannst \ud83d\udc80 (6/10)",
+        "test": false
+      },
+      {
+        "at": "2026-12-16T11:04:46.047923+00:00",
+        "clip": "edc80ead4a",
+        "date": "2026-12-16",
+        "subject": "Post now: Er droht mit \u201edann komm ich nicht\u201c und zieht sofort den K\u00fcrzeren \ud83d\udc80 (6/10)",
         "test": false
       }
     ],
