@@ -3121,6 +3121,57 @@
       "vod_url": "https://www.twitch.tv/videos/2950155284",
       "why": "Coach erz\u00e4hlt emp\u00f6rt, wie ein Verk\u00e4ufer wegen einer harmlosen Frage ausgerastet ist; viel geclippt."
     },
+    "0e9b4abdac": {
+      "asset_id": 897498596,
+      "caption": "der Chat hat komplett abgerissen \ud83d\ude2d\ud83d\udc80",
+      "context": "",
+      "created": "2026-12-17T19:40:38.192098+00:00",
+      "duration": 28.5,
+      "email_message_id": "<179753702846.2332.10833297654493491560@gmail.com>",
+      "emailed_at": "2026-12-17T19:50:34.461544+00:00",
+      "end": 5299.0,
+      "facecam": true,
+      "file": "0e9b4abdac.mp4",
+      "framing": "Four people are spread across the whole frame, from the man on the left to the man on the right, so a narrow slice would lose people in the conversation.",
+      "handle": null,
+      "hook": "Bro erkl\u00e4rt todernst, wie er seine Schwester vor Leggings besch\u00fctzt \ud83d\ude2d",
+      "hook_options": [
+        "Bruder verbietet seiner gro\u00dfen Schwester Leggings \ud83d\udc80",
+        "Wenn dein kleiner Bruder dich besch\u00fctzen will \ud83d\ude2d",
+        "Er hat seiner Schwester die Leggings verboten \ud83d\udc80",
+        "POV: dein Bruder macht auf Besch\u00fctzer \ud83d\ude2d",
+        "Chat, wie kann man so ernst bleiben \ud83e\udd23",
+        "Bruder verbietet seiner gro\u00dfen Schwester Leggings \ud83d\udc80"
+      ],
+      "hook_score": 8,
+      "id": "0e9b4abdac",
+      "issue": 33,
+      "layout": "cam+wide",
+      "live": true,
+      "live_signal": "chat exploded live (3.6x normal)",
+      "local_file": "/home/runner/work/coachlim-clipper/coachlim-clipper/work/live_v2961399341_5201/0e9b4abdac.mp4",
+      "media_url": "https://github.com/erayclipp/coachlim-clipper/releases/download/queue/0e9b4abdac.mp4",
+      "posts": {},
+      "preapproval": false,
+      "punch_at": 31.1,
+      "punch_text": "Ich bin tot",
+      "said": "Meine Schwester ist 5 Jahre \u00e4lter als ich und sie nennt mich manchmal Abi. Weil sie ist die \u00c4lteste, verstehst du was ich meine? Und dann sch\u00fctze ich meine Schwester bei manchen Stellen. Zum Beispiel, sie zieht L\u00e4ger an, ich packe an ihren Armen und sage, du gehst nicht so raus. Sie hat das am Anfang nicht verstanden. Aber sie hat danach gesehen, dass ich sie nur besch\u00fctzen will. Und dann hat sie gesagt, ey, ich geh in den Arm. Ich bin tot, ey. Allah, ich bin tot. Er hat das Leben ins Kanker gemacht, Alter.",
+      "score": 6,
+      "sent_caption": "der Chat hat komplett abgerissen \ud83d\ude2d\ud83d\udc80\n\nStreamer: Coachlim\n#twitch #deutsch #funny #fyp #viral #coachlim",
+      "sent_title": "Er besch\u00fctzt seine Schwester und sie sagt das \ud83d\udc80 #shorts",
+      "speed": 1.3,
+      "start": 5262.0,
+      "status": "approved",
+      "streamer": "Coachlim",
+      "tags": [
+        "reaction",
+        "funny_line"
+      ],
+      "title": "Er besch\u00fctzt seine Schwester und sie sagt das \ud83d\udc80",
+      "vod": "twitch:v2961399341",
+      "vod_url": "https://www.twitch.tv/videos/2961399341",
+      "why": "Ali erz\u00e4hlt todernst, wie er seine \u00e4ltere Schwester wegen Leggings besch\u00fctzt, die Pointe killt alle, der Chat explodiert und die Runde stirbt vor Lachen."
+    },
     "27dc89755e": {
       "asset_id": 887130228,
       "caption": "digga er zieht das voll durch beim Date \ud83d\ude2d\ud83d\udc80",
@@ -4843,9 +4894,16 @@
         "date": "2026-12-16",
         "subject": "Post now: Bro holt den Gast rein und der f\u00e4ngt sofort mit Oktoberfest an \ud83d\udc80 (6/10)",
         "test": false
+      },
+      {
+        "at": "2026-12-17T19:50:34.461544+00:00",
+        "clip": "0e9b4abdac",
+        "date": "2026-12-17",
+        "subject": "Post now: Bro erkl\u00e4rt todernst, wie er seine Schwester vor Leggings besch\u00fctzt \ud83d\ude2d (6/10)",
+        "test": false
       }
     ],
-    "replies_at": "2026-12-17T18:19:22.575815+00:00"
+    "replies_at": "2026-12-17T19:50:26.470289+00:00"
   },
   "health": {
     "analytics": {
@@ -5030,7 +5088,7 @@
     "2026-12-16": 0.0275,
     "2026-12-17": 0.0149
   },
-  "status_updated": "2026-12-17T18:19:25.156302+00:00",
+  "status_updated": "2026-12-17T19:50:35.663849+00:00",
   "streamers": {
     "Coachlim": {
       "facecam": true
