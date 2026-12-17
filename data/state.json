@@ -3798,6 +3798,7 @@
       "why": "Ein Zuschauer buchstabiert mit absurden W\u00f6rtern pro Buchstabe, Coach verliert komplett den \u00dcberblick und der Chat lacht."
     },
     "b36a4749c0": {
+      "asset_deleted": true,
       "asset_id": 883377609,
       "caption": "die reden so aneinander vorbei, ich sterbe \ud83d\udc80\ud83d\ude2d",
       "context": "",
@@ -3822,6 +3823,7 @@
       "hook_score": 8,
       "id": "b36a4749c0",
       "issue": 27,
+      "issue_closed": true,
       "layout": "cam+wide",
       "local_file": "/home/runner/work/coachlim-clipper/coachlim-clipper/work/bb725080af/b36a4749c0.mp4",
       "media_url": "https://github.com/erayclipp/coachlim-clipper/releases/download/queue/b36a4749c0.mp4",
@@ -3835,7 +3837,7 @@
       "sent_title": "Wenn ihr komplett aneinander vorbei redet \ud83d\ude2d #shorts",
       "speed": 1.3,
       "start": 5472.0,
-      "status": "approved",
+      "status": "expired",
       "streamer": "Coachlim",
       "tags": [
         "funny_line",
@@ -4055,6 +4057,7 @@
       "why": "Der Streamer reagiert auf den absurden 200-Millionen-Bitcoin-Fail f\u00fcr eine Pizza und rastet dann in einer Schweinefleisch-Tirade aus, der Chat explodiert."
     },
     "d4f27998ad": {
+      "asset_deleted": true,
       "asset_id": 883379918,
       "caption": "sieht aus wie ein Sumoringer Fu\u00df \ud83d\ude2d\ud83d\udc80",
       "context": "",
@@ -4079,6 +4082,7 @@
       "hook_score": 8,
       "id": "d4f27998ad",
       "issue": 28,
+      "issue_closed": true,
       "layout": "cam+fill",
       "local_file": "/home/runner/work/coachlim-clipper/coachlim-clipper/work/bb725080af/d4f27998ad.mp4",
       "media_url": "https://github.com/erayclipp/coachlim-clipper/releases/download/queue/d4f27998ad.mp4",
@@ -4092,7 +4096,7 @@
       "sent_title": "Coach roastet die F\u00fc\u00dfe von einem Zuschauer \ud83d\udc80 #shorts",
       "speed": 1.3,
       "start": 1829.0,
-      "status": "approved",
+      "status": "expired",
       "streamer": "Coachlim",
       "tags": [
         "funny_line",
