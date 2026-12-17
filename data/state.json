@@ -3592,6 +3592,57 @@
       "vod_url": "https://www.twitch.tv/videos/2950155284",
       "why": "Ein vorgelesener Witz \u00fcber eine Augenspende baut sich auf, Coach fragt entsetzt 'was hast du getan' und die Pointe 'Zyklop geworden, Bruder' l\u00e4sst den Chat explodieren."
     },
+    "78c0e619e6": {
+      "asset_id": 897618189,
+      "caption": "als er endlich gecheckt hat, was gemeint war \ud83d\ude2d\ud83d\udc80",
+      "context": "",
+      "created": "2026-12-17T20:09:28.658934+00:00",
+      "duration": 24.6,
+      "email_message_id": "<179753957690.2149.2659098066092146360@gmail.com>",
+      "emailed_at": "2026-12-17T20:33:00.450374+00:00",
+      "end": 6988.5,
+      "facecam": true,
+      "file": "78c0e619e6.mp4",
+      "framing": "The streamer is reacting to a video of four people spread across the frame (left man, two women in the middle, right man), so a narrow crop would cut people out.",
+      "handle": null,
+      "hook": "Bro \u00fcbersetzt live und macht alles nur schlimmer \ud83d\udc80",
+      "hook_options": [
+        "Digga, wir \u00fcbersetzen live und keiner checkt es \ud83d\udc80",
+        "Bro fragt 3 Mal \"und jetzt?\" und wird nie schlauer \ud83d\ude2d",
+        "Als der \u00dcbersetzer das Wort erkl\u00e4rt \ud83d\udc80",
+        "Chat, was hei\u00dft \"B\u00e4rs\"? \ud83d\ude2d",
+        "Ich check null, was er von dem Typen will \ud83d\ude02",
+        "Bro fragt 3 Mal \"und jetzt?\" und wird nie schlauer \ud83d\ude2d"
+      ],
+      "hook_score": 7,
+      "id": "78c0e619e6",
+      "issue": 34,
+      "layout": "cam+wide",
+      "live": true,
+      "live_signal": "chat exploded live (3.4x normal)",
+      "local_file": "/home/runner/work/coachlim-clipper/coachlim-clipper/work/live_v2961399341_6931/78c0e619e6.mp4",
+      "media_url": "https://github.com/erayclipp/coachlim-clipper/releases/download/queue/78c0e619e6.mp4",
+      "posts": {},
+      "preapproval": false,
+      "punch_at": 0,
+      "punch_text": "",
+      "said": "Jetzt ist die Frage. Was denn? Die Videos, die du damals gedreht hast. Partyvideos und jetzt? Nein. Was? Was? Mali, \u00fcbersetzen. Was? Was? Was denn? Die Videos, die du damals gedreht hast. Partyvideos und jetzt? Nein. Was? Bejas Ternas. Bejas hei\u00dft wei\u00df. Ah, wei\u00dfe Fu\u00dfn\u00e4gel wahrscheinlich. Irgendwie sowas. Oh, Bertha.",
+      "score": 6,
+      "sent_caption": "als er endlich gecheckt hat, was gemeint war \ud83d\ude2d\ud83d\udc80\n\nStreamer: Coachlim\n#twitch #deutsch #funny #fyp #viral #coachlim",
+      "sent_title": "Digga, keiner checkt das Wort bis zum Schluss \ud83d\udc80 #shorts",
+      "speed": 1.3,
+      "start": 6956.5,
+      "status": "approved",
+      "streamer": "Coachlim",
+      "tags": [
+        "reaction",
+        "funny_line"
+      ],
+      "title": "Digga, keiner checkt das Wort bis zum Schluss \ud83d\udc80",
+      "vod": "twitch:v2961399341",
+      "vod_url": "https://www.twitch.tv/videos/2961399341",
+      "why": "Das \u00dcbersetzen eskaliert zum Missverst\u00e4ndnis (\"B\u00e4rs hei\u00dft wei\u00df\"), die Reaktion kommt beim Aha-Moment und der Chat lacht laut."
+    },
     "79c02b9ed8": {
       "asset_deleted": true,
       "asset_id": 847421916,
@@ -4211,6 +4262,7 @@
       "why": "Coach zerlegt den Fu\u00df eines Zuschauers mit absurden Vergleichen (Boomerang, Sumoringer), Chat lacht."
     },
     "de022163cd": {
+      "asset_deleted": true,
       "asset_id": 886870978,
       "caption": "Digga, der Berufsschul-Roast war ehrenlos \ud83d\ude2d\ud83d\udc80",
       "context": "",
@@ -4235,6 +4287,7 @@
       "hook_score": 8,
       "id": "de022163cd",
       "issue": 29,
+      "issue_closed": true,
       "layout": "cam+fill",
       "live": true,
       "live_signal": "chat exploded live (3.3x normal)",
@@ -4250,7 +4303,7 @@
       "sent_title": "Coach roastet Christian wie seinen Berufsschul-Sitznachbarn \ud83d\udc80 #shorts",
       "speed": 1.3,
       "start": 2241.0,
-      "status": "approved",
+      "status": "expired",
       "streamer": "Coachlim",
       "tags": [
         "funny_line",
@@ -4900,6 +4953,13 @@
         "clip": "0e9b4abdac",
         "date": "2026-12-17",
         "subject": "Post now: Bro erkl\u00e4rt todernst, wie er seine Schwester vor Leggings besch\u00fctzt \ud83d\ude2d (6/10)",
+        "test": false
+      },
+      {
+        "at": "2026-12-17T20:33:00.450374+00:00",
+        "clip": "78c0e619e6",
+        "date": "2026-12-17",
+        "subject": "Post now: Bro \u00fcbersetzt live und macht alles nur schlimmer \ud83d\udc80 (6/10)",
         "test": false
       }
     ],
