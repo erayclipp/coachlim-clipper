@@ -3747,6 +3747,7 @@
       "why": "Streamer flext seinen Game Sense, w\u00fcrfelt dann null und rastet aus; der Flex geht sofort nach hinten los."
     },
     "ad5cc71218": {
+      "asset_deleted": true,
       "asset_id": 883373929,
       "caption": "uhu kleber f\u00fcr ein U, digga ich kann nicht mehr \ud83d\ude2d\ud83d\udc80",
       "context": "",
@@ -3771,6 +3772,7 @@
       "hook_score": 8,
       "id": "ad5cc71218",
       "issue": 26,
+      "issue_closed": true,
       "layout": "cam+fill",
       "local_file": "/home/runner/work/coachlim-clipper/coachlim-clipper/work/bb725080af/ad5cc71218.mp4",
       "media_url": "https://github.com/erayclipp/coachlim-clipper/releases/download/queue/ad5cc71218.mp4",
@@ -3784,7 +3786,7 @@
       "sent_title": "Wenn du nur einen Buchstaben brauchst und alles eskaliert \ud83d\ude2d #shorts",
       "speed": 1.3,
       "start": 3892.0,
-      "status": "approved",
+      "status": "expired",
       "streamer": "Coachlim",
       "tags": [
         "funny_line",
@@ -4787,7 +4789,7 @@
         "test": false
       }
     ],
-    "replies_at": "2026-12-17T03:58:24.496363+00:00"
+    "replies_at": "2026-12-17T05:01:01.741161+00:00"
   },
   "health": {
     "analytics": {
@@ -4972,7 +4974,7 @@
     "2026-12-15": 0.1017,
     "2026-12-16": 0.0275
   },
-  "status_updated": "2026-12-17T03:58:27.370041+00:00",
+  "status_updated": "2026-12-17T05:01:05.857126+00:00",
   "streamers": {
     "Coachlim": {
       "facecam": true
