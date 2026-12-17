@@ -7,6 +7,8 @@
       "context": "",
       "created": "2026-12-17T19:40:38.192098+00:00",
       "duration": 28.5,
+      "email_message_id": "<179753702846.2332.10833297654493491560@gmail.com>",
+      "emailed_at": "2026-12-17T19:50:34.461544+00:00",
       "end": 5299.0,
       "facecam": true,
       "file": "0e9b4abdac.mp4",
@@ -35,6 +37,8 @@
       "punch_text": "Ich bin tot",
       "said": "Meine Schwester ist 5 Jahre \u00e4lter als ich und sie nennt mich manchmal Abi. Weil sie ist die \u00c4lteste, verstehst du was ich meine? Und dann sch\u00fctze ich meine Schwester bei manchen Stellen. Zum Beispiel, sie zieht L\u00e4ger an, ich packe an ihren Armen und sage, du gehst nicht so raus. Sie hat das am Anfang nicht verstanden. Aber sie hat danach gesehen, dass ich sie nur besch\u00fctzen will. Und dann hat sie gesagt, ey, ich geh in den Arm. Ich bin tot, ey. Allah, ich bin tot. Er hat das Leben ins Kanker gemacht, Alter.",
       "score": 6,
+      "sent_caption": "der Chat hat komplett abgerissen \ud83d\ude2d\ud83d\udc80\n\nStreamer: Coachlim\n#twitch #deutsch #funny #fyp #viral #coachlim",
+      "sent_title": "Er besch\u00fctzt seine Schwester und sie sagt das \ud83d\udc80 #shorts",
       "speed": 1.3,
       "start": 5262.0,
       "status": "approved",
@@ -416,6 +420,53 @@
       "vod": "twitch:v2950155284",
       "vod_url": "https://www.twitch.tv/videos/2950155284",
       "why": "Ein vorgelesener Witz \u00fcber eine Augenspende baut sich auf, Coach fragt entsetzt 'was hast du getan' und die Pointe 'Zyklop geworden, Bruder' l\u00e4sst den Chat explodieren."
+    },
+    "78c0e619e6": {
+      "asset_id": 897618189,
+      "caption": "als er endlich gecheckt hat, was gemeint war \ud83d\ude2d\ud83d\udc80",
+      "context": "",
+      "created": "2026-12-17T20:09:28.658934+00:00",
+      "duration": 24.6,
+      "end": 6988.5,
+      "facecam": true,
+      "file": "78c0e619e6.mp4",
+      "framing": "The streamer is reacting to a video of four people spread across the frame (left man, two women in the middle, right man), so a narrow crop would cut people out.",
+      "handle": null,
+      "hook": "Bro \u00fcbersetzt live und macht alles nur schlimmer \ud83d\udc80",
+      "hook_options": [
+        "Digga, wir \u00fcbersetzen live und keiner checkt es \ud83d\udc80",
+        "Bro fragt 3 Mal \"und jetzt?\" und wird nie schlauer \ud83d\ude2d",
+        "Als der \u00dcbersetzer das Wort erkl\u00e4rt \ud83d\udc80",
+        "Chat, was hei\u00dft \"B\u00e4rs\"? \ud83d\ude2d",
+        "Ich check null, was er von dem Typen will \ud83d\ude02",
+        "Bro fragt 3 Mal \"und jetzt?\" und wird nie schlauer \ud83d\ude2d"
+      ],
+      "hook_score": 7,
+      "id": "78c0e619e6",
+      "issue": 34,
+      "layout": "cam+wide",
+      "live": true,
+      "live_signal": "chat exploded live (3.4x normal)",
+      "local_file": "/home/runner/work/coachlim-clipper/coachlim-clipper/work/live_v2961399341_6931/78c0e619e6.mp4",
+      "media_url": "https://github.com/erayclipp/coachlim-clipper/releases/download/queue/78c0e619e6.mp4",
+      "posts": {},
+      "preapproval": false,
+      "punch_at": 0,
+      "punch_text": "",
+      "said": "Jetzt ist die Frage. Was denn? Die Videos, die du damals gedreht hast. Partyvideos und jetzt? Nein. Was? Was? Mali, \u00fcbersetzen. Was? Was? Was denn? Die Videos, die du damals gedreht hast. Partyvideos und jetzt? Nein. Was? Bejas Ternas. Bejas hei\u00dft wei\u00df. Ah, wei\u00dfe Fu\u00dfn\u00e4gel wahrscheinlich. Irgendwie sowas. Oh, Bertha.",
+      "score": 6,
+      "speed": 1.3,
+      "start": 6956.5,
+      "status": "approved",
+      "streamer": "Coachlim",
+      "tags": [
+        "reaction",
+        "funny_line"
+      ],
+      "title": "Digga, keiner checkt das Wort bis zum Schluss \ud83d\udc80",
+      "vod": "twitch:v2961399341",
+      "vod_url": "https://www.twitch.tv/videos/2961399341",
+      "why": "Das \u00dcbersetzen eskaliert zum Missverst\u00e4ndnis (\"B\u00e4rs hei\u00dft wei\u00df\"), die Reaktion kommt beim Aha-Moment und der Chat lacht laut."
     },
     "970a6adfeb": {
       "asset_deleted": true,
@@ -896,6 +947,6 @@
     "2026-12-08": 0.0767,
     "2026-12-10": 0.2654,
     "2026-12-15": 0.2335,
-    "2026-12-17": 0.076
+    "2026-12-17": 0.13
   }
 }
