@@ -3287,6 +3287,8 @@
       "context": "",
       "created": "2026-12-18T04:06:06.573354+00:00",
       "duration": 26.2,
+      "email_message_id": "<179761691373.2339.10704368567326886612@gmail.com>",
+      "emailed_at": "2026-12-18T18:01:58.714609+00:00",
       "end": 2328.0,
       "facecam": true,
       "file": "278193db50.mp4",
@@ -3313,6 +3315,8 @@
       "punch_text": "",
       "said": "Wie Mali einmal gesagt hat, love a little more, hate a little less. Wie Mali einmal gesagt hat, komm mal runter, bevor ich dir einen runterhole. Wie Ali einmal gesagt hat, ich werde auf deinen Kopf treten. Was? Und deine Leiche war? Eins, zwei, vier, zwei. Keine regular stuff. Was los, Bami? Gib mir ein Gesamt. Ich habe vergessen, dir noch zu schreiben, vor, ich war nicht am Handy. Ah! Sorry, sorry, Schild!",
       "score": 6,
+      "sent_caption": "der kam so fl\u00fcssig, Chat ist komplett gestorben \ud83d\ude2d\ud83d\udc80\n\nStreamer: Coachlim\n#twitch #deutsch #funny #fyp #viral #coachlim",
+      "sent_title": "Er macht Zitate nach und sagt direkt sorry \ud83d\ude2d #shorts",
       "speed": 1.3,
       "start": 2294.0,
       "status": "approved",
@@ -5230,6 +5234,13 @@
         "clip": "323b46abf2",
         "date": "2026-12-18",
         "subject": "Post now: Wie kommt man von Schule zu Flugzeugabsturz \ud83d\ude2d (6/10)",
+        "test": false
+      },
+      {
+        "at": "2026-12-18T18:01:58.714609+00:00",
+        "clip": "278193db50",
+        "date": "2026-12-18",
+        "subject": "Post now: Bro erfindet Fake-Zitate und kriegt sofort Panik \ud83d\ude2d (6/10)",
         "test": false
       }
     ],
