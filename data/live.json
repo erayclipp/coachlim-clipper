@@ -53,6 +53,7 @@
       "why": "Ali erz\u00e4hlt todernst, wie er seine \u00e4ltere Schwester wegen Leggings besch\u00fctzt, die Pointe killt alle, der Chat explodiert und die Runde stirbt vor Lachen."
     },
     "27dc89755e": {
+      "asset_deleted": true,
       "asset_id": 887130228,
       "caption": "digga er zieht das voll durch beim Date \ud83d\ude2d\ud83d\udc80",
       "context": "",
@@ -77,6 +78,7 @@
       "hook_score": 7,
       "id": "27dc89755e",
       "issue": 31,
+      "issue_closed": true,
       "layout": "cam+wide",
       "live": true,
       "live_signal": "chat exploded live (5.0x normal)",
@@ -92,7 +94,7 @@
       "sent_title": "Bro singt beim E-Date einfach Mr. Lonely \ud83d\udc80 #shorts",
       "speed": 1.3,
       "start": 6241.0,
-      "status": "approved",
+      "status": "expired",
       "streamer": "Coachlim",
       "tags": [
         "funny_line",
@@ -427,6 +429,8 @@
       "context": "",
       "created": "2026-12-17T20:09:28.658934+00:00",
       "duration": 24.6,
+      "email_message_id": "<179753957690.2149.2659098066092146360@gmail.com>",
+      "emailed_at": "2026-12-17T20:33:00.450374+00:00",
       "end": 6988.5,
       "facecam": true,
       "file": "78c0e619e6.mp4",
@@ -455,6 +459,8 @@
       "punch_text": "",
       "said": "Jetzt ist die Frage. Was denn? Die Videos, die du damals gedreht hast. Partyvideos und jetzt? Nein. Was? Was? Mali, \u00fcbersetzen. Was? Was? Was denn? Die Videos, die du damals gedreht hast. Partyvideos und jetzt? Nein. Was? Bejas Ternas. Bejas hei\u00dft wei\u00df. Ah, wei\u00dfe Fu\u00dfn\u00e4gel wahrscheinlich. Irgendwie sowas. Oh, Bertha.",
       "score": 6,
+      "sent_caption": "als er endlich gecheckt hat, was gemeint war \ud83d\ude2d\ud83d\udc80\n\nStreamer: Coachlim\n#twitch #deutsch #funny #fyp #viral #coachlim",
+      "sent_title": "Digga, keiner checkt das Wort bis zum Schluss \ud83d\udc80 #shorts",
       "speed": 1.3,
       "start": 6956.5,
       "status": "approved",
@@ -520,6 +526,53 @@
       "vod": "twitch:v2952222036",
       "vod_url": "https://www.twitch.tv/videos/2952222036",
       "why": "Die Streamer schreien sich gegenseitig an und rechnen wild Punkte aus, der Chat flippt dabei aus. Das chaotische Durcheinander endet in einer trockenen Frage."
+    },
+    "acfd8c4aaa": {
+      "asset_id": 898748025,
+      "caption": "bruder checkt gar nicht, warum der Name da steht \ud83d\ude2d\ud83d\udc80",
+      "context": "",
+      "created": "2026-12-18T01:24:01.497697+00:00",
+      "duration": 24.6,
+      "end": 25882.0,
+      "facecam": true,
+      "file": "acfd8c4aaa.mp4",
+      "framing": "A wide mod-menu popup with chat text dominates the center, and the TikTok video sits below it, so a wider view is needed.",
+      "handle": null,
+      "hook": "Bro liest eine ernste Message und rastet wegen einem Namen aus \ud83d\udc80",
+      "hook_options": [
+        "Bro rastet wegen einem random Kommentar komplett aus \ud83d\ude2d",
+        "Wenn im TikTok-Kommentar pl\u00f6tzlich dein Kumpel auftaucht \ud83d\udc80",
+        "Was hat der jetzt bitte damit zu tun \ud83d\ude2d",
+        "POV: Du reagierst auf TikTok-Kommentare und es eskaliert \ud83d\udc80",
+        "Chat, er checkt einfach nicht, warum der Name da steht \ud83e\udd23",
+        "Was hat der jetzt bitte damit zu tun \ud83d\ude2d"
+      ],
+      "hook_score": 8,
+      "id": "acfd8c4aaa",
+      "issue": 35,
+      "layout": "cam+wide",
+      "live": true,
+      "live_signal": "chat exploded live (3.2x normal)",
+      "local_file": "/home/runner/work/coachlim-clipper/coachlim-clipper/work/live_v2961399341_25816/acfd8c4aaa.mp4",
+      "media_url": "https://github.com/erayclipp/coachlim-clipper/releases/download/queue/acfd8c4aaa.mp4",
+      "posts": {},
+      "preapproval": false,
+      "punch_at": 8.52,
+      "punch_text": "Was hat Omid damit zu tun?",
+      "said": "Was hat das jetzt damit zu tun, Bruder? Von wo holst du diesen Namen jetzt raus, Bruder? Was hat Omid damit zu tun, Amore? Warum schreibst du Weibschirr Omid? Was hat Omid jetzt damit zu tun? Was hat Omid jetzt damit zu tun, Bruder? Der kriegt gerade Schluck auf in seinem Schlaf. Er stirbt in seinem Schlaf. Warum wird jetzt hier \u00fcber den geredet? Er hat Schluck auf gerade. Er kann nicht mehr. Er kriegt keine Luft mehr. Er r\u00fclpst. Er r\u00fclpst in den Schlaf. Ja, das ist Tim Geo. er hat seinen Finger im Po also pass mal auf",
+      "score": 6,
+      "speed": 1.3,
+      "start": 25850.0,
+      "status": "approved",
+      "streamer": "Coachlim",
+      "tags": [
+        "reaction",
+        "funny_line"
+      ],
+      "title": "Digga, was hat der Typ jetzt damit zu tun \ud83d\ude2d",
+      "vod": "twitch:v2961399341",
+      "vod_url": "https://www.twitch.tv/videos/2961399341",
+      "why": "Nach einer ernsten Message rastet der Streamer \u00fcber einen random Kommentar aus und steigert sich in eine absurde Rant, der Chat explodiert vor Lachen."
     },
     "bd7f28102a": {
       "asset_deleted": true,
@@ -628,6 +681,7 @@
       "why": "Der Streamer reagiert auf den absurden 200-Millionen-Bitcoin-Fail f\u00fcr eine Pizza und rastet dann in einer Schweinefleisch-Tirade aus, der Chat explodiert."
     },
     "de022163cd": {
+      "asset_deleted": true,
       "asset_id": 886870978,
       "caption": "Digga, der Berufsschul-Roast war ehrenlos \ud83d\ude2d\ud83d\udc80",
       "context": "",
@@ -652,6 +706,7 @@
       "hook_score": 8,
       "id": "de022163cd",
       "issue": 29,
+      "issue_closed": true,
       "layout": "cam+fill",
       "live": true,
       "live_signal": "chat exploded live (3.3x normal)",
@@ -667,7 +722,7 @@
       "sent_title": "Coach roastet Christian wie seinen Berufsschul-Sitznachbarn \ud83d\udc80 #shorts",
       "speed": 1.3,
       "start": 2241.0,
-      "status": "approved",
+      "status": "expired",
       "streamer": "Coachlim",
       "tags": [
         "funny_line",
@@ -732,6 +787,7 @@
       "why": "Der Streamer reagiert sarkastisch auf die Chat-Fragen zum Blitzer und kontert mit absurden Erkl\u00e4rungen, der Chat feiert es."
     },
     "edc80ead4a": {
+      "asset_deleted": true,
       "asset_id": 887313315,
       "caption": "der war schon auf WhatsApp bevor er fertig geredet hat \ud83d\ude2d",
       "context": "",
@@ -756,6 +812,7 @@
       "hook_score": 8,
       "id": "edc80ead4a",
       "issue": 32,
+      "issue_closed": true,
       "layout": "cam+wide",
       "live": true,
       "live_signal": "chat exploded live (4.4x normal)",
@@ -771,7 +828,7 @@
       "sent_title": "Er hat die Nummer schon, digga \ud83d\udc80 #shorts",
       "speed": 1.3,
       "start": 9222.0,
-      "status": "approved",
+      "status": "expired",
       "streamer": "Coachlim",
       "tags": [
         "funny_line",
@@ -783,6 +840,7 @@
       "why": "Eine Drohung 'dann komm ich nicht' wird sofort gekontert, weil der andere schon auf WhatsApp mit dem Veranstalter schreibt; Chat lacht laut, Streamer ger\u00e4t ins hektische 'Warte warte'."
     },
     "edf6d65c60": {
+      "asset_deleted": true,
       "asset_id": 887027507,
       "caption": "digga der Chat war sofort komplett weg \ud83d\ude2d\ud83d\udc80",
       "context": "",
@@ -807,6 +865,7 @@
       "hook_score": 8,
       "id": "edf6d65c60",
       "issue": 30,
+      "issue_closed": true,
       "layout": "wide",
       "live": true,
       "live_signal": "chat exploded live (12.0x normal)",
@@ -822,7 +881,7 @@
       "sent_title": "Der Chat zerlegt sich, sobald er den Gast reinholt \ud83d\udc80 #shorts",
       "speed": 1.3,
       "start": 4580.0,
-      "status": "approved",
+      "status": "expired",
       "streamer": "Coachlim",
       "tags": [
         "reaction",
@@ -947,6 +1006,7 @@
     "2026-12-08": 0.0767,
     "2026-12-10": 0.2654,
     "2026-12-15": 0.2335,
-    "2026-12-17": 0.13
+    "2026-12-17": 0.13,
+    "2026-12-18": 0.0542
   }
 }
