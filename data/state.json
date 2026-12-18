@@ -4115,6 +4115,8 @@
       "context": "",
       "created": "2026-12-18T01:24:01.497697+00:00",
       "duration": 24.6,
+      "email_message_id": "<179762940871.2330.18082619815449332864@gmail.com>",
+      "emailed_at": "2026-12-18T21:30:13.905421+00:00",
       "end": 25882.0,
       "facecam": true,
       "file": "acfd8c4aaa.mp4",
@@ -4143,6 +4145,8 @@
       "punch_text": "Was hat Omid damit zu tun?",
       "said": "Was hat das jetzt damit zu tun, Bruder? Von wo holst du diesen Namen jetzt raus, Bruder? Was hat Omid damit zu tun, Amore? Warum schreibst du Weibschirr Omid? Was hat Omid jetzt damit zu tun? Was hat Omid jetzt damit zu tun, Bruder? Der kriegt gerade Schluck auf in seinem Schlaf. Er stirbt in seinem Schlaf. Warum wird jetzt hier \u00fcber den geredet? Er hat Schluck auf gerade. Er kann nicht mehr. Er kriegt keine Luft mehr. Er r\u00fclpst. Er r\u00fclpst in den Schlaf. Ja, das ist Tim Geo. er hat seinen Finger im Po also pass mal auf",
       "score": 6,
+      "sent_caption": "bruder checkt gar nicht, warum der Name da steht \ud83d\ude2d\ud83d\udc80\n\nStreamer: Coachlim\n#twitch #deutsch #funny #fyp #viral #coachlim",
+      "sent_title": "Digga, was hat der Typ jetzt damit zu tun \ud83d\ude2d #shorts",
       "speed": 1.3,
       "start": 25850.0,
       "status": "approved",
@@ -5241,6 +5245,13 @@
         "clip": "278193db50",
         "date": "2026-12-18",
         "subject": "Post now: Bro erfindet Fake-Zitate und kriegt sofort Panik \ud83d\ude2d (6/10)",
+        "test": false
+      },
+      {
+        "at": "2026-12-18T21:30:13.905421+00:00",
+        "clip": "acfd8c4aaa",
+        "date": "2026-12-18",
+        "subject": "Post now: Bro liest eine ernste Message und rastet wegen einem Namen aus \ud83d\udc80 (6/10)",
         "test": false
       }
     ],
