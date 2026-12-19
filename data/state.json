@@ -3909,6 +3909,8 @@
       "context": "",
       "created": "2026-12-19T04:00:30.339106+00:00",
       "duration": 29.2,
+      "email_message_id": "<179767966145.2143.11532321850434201683@gmail.com>",
+      "emailed_at": "2026-12-19T11:27:50.926961+00:00",
       "end": 12878.0,
       "facecam": false,
       "file": "81c2c0c61d.mp4",
@@ -3934,6 +3936,8 @@
       "punch_text": "750 Euro, ihr Penner",
       "said": "Das ist das Problem. Warte mal, ich dachte, ich spiele um 20.000 Euro, ihr Penner. Warte mal, ihr Penner. Warte mal. Wenn ich so wie du 300k im Monat machen will, dann w\u00fcrde mich auch nicht interessieren. Bruder, ich spiele mit Motivation f\u00fcr 20.000 Euro. Ich sag dir ehrlich, Geld hat dich ver\u00e4ndert, Coach. Warte mal. 6.000 durch 4. Coach, du spielst so ein W\u00e4ldchen verpr\u00fcft. Das bist nicht du, Bruder. Das bist nicht du. 6.000 geteilt durch 4. 1.500, H\u00e4lfte Finanzamt, 750 Euro. Ihr Penner w\u00e4re ich Baustelle gegangen, Armanaki, um Schwarzfliesen legen w\u00e4re besser gewesen, ihr Basta.",
       "score": 7,
+      "sent_caption": "750 Euro nach Finanzamt, da h\u00e4tte er lieber Fliesen gelegt \ud83d\ude2d\ud83d\udc80\n\nStreamer: Coachlim\n#twitch #deutsch #funny #fyp #viral #coachlim",
+      "sent_title": "Er rechnet sein Preisgeld nach Steuern aus \ud83d\udc80 #shorts",
       "speed": 1.3,
       "start": 12840.0,
       "status": "approved",
@@ -5341,6 +5345,13 @@
         "clip": "acfd8c4aaa",
         "date": "2026-12-18",
         "subject": "Post now: Bro liest eine ernste Message und rastet wegen einem Namen aus \ud83d\udc80 (6/10)",
+        "test": false
+      },
+      {
+        "at": "2026-12-19T11:27:50.926961+00:00",
+        "clip": "81c2c0c61d",
+        "date": "2026-12-19",
+        "subject": "Post now: Er dachte, es gibt 20.000 und dann kam der Taschenrechner \ud83d\ude2d (7/10)",
         "test": false
       }
     ],
