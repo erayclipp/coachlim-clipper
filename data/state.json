@@ -3853,6 +3853,7 @@
       "why": "Ein vorgelesener Witz \u00fcber eine Augenspende baut sich auf, Coach fragt entsetzt 'was hast du getan' und die Pointe 'Zyklop geworden, Bruder' l\u00e4sst den Chat explodieren."
     },
     "78c0e619e6": {
+      "asset_deleted": true,
       "asset_id": 897618189,
       "caption": "als er endlich gecheckt hat, was gemeint war \ud83d\ude2d\ud83d\udc80",
       "context": "",
@@ -3877,6 +3878,7 @@
       "hook_score": 7,
       "id": "78c0e619e6",
       "issue": 34,
+      "issue_closed": true,
       "layout": "cam+wide",
       "live": true,
       "live_signal": "chat exploded live (3.4x normal)",
@@ -3892,7 +3894,7 @@
       "sent_title": "Digga, keiner checkt das Wort bis zum Schluss \ud83d\udc80 #shorts",
       "speed": 1.3,
       "start": 6956.5,
-      "status": "approved",
+      "status": "expired",
       "streamer": "Coachlim",
       "tags": [
         "reaction",
