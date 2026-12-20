@@ -3284,6 +3284,7 @@
       "why": "Ali erz\u00e4hlt todernst, wie er seine \u00e4ltere Schwester wegen Leggings besch\u00fctzt, die Pointe killt alle, der Chat explodiert und die Runde stirbt vor Lachen."
     },
     "1bc07cb411": {
+      "asset_deleted": true,
       "asset_id": 899258646,
       "caption": "Goethe h\u00e4tte das niemals so gesagt digga \ud83d\ude2d",
       "context": "",
@@ -3308,6 +3309,7 @@
       "hook_score": 8,
       "id": "1bc07cb411",
       "issue": 36,
+      "issue_closed": true,
       "layout": "cam+wide",
       "local_file": "/home/runner/work/coachlim-clipper/coachlim-clipper/work/6547a3e6bb/1bc07cb411.mp4",
       "media_url": "https://github.com/erayclipp/coachlim-clipper/releases/download/queue/1bc07cb411.mp4",
@@ -3321,7 +3323,7 @@
       "sent_title": "Shirin David wird zu Goethe bef\u00f6rdert \ud83d\udc80 #shorts",
       "speed": 1.3,
       "start": 2229.0,
-      "status": "approved",
+      "status": "expired",
       "streamer": "Coachlim",
       "tags": [
         "funny_line",
@@ -3333,6 +3335,7 @@
       "why": "Streamer feiert ein hochtrabendes Zitat sarkastisch ab, Chat lacht 10x so viel wie normal und die Pointe sitzt beim vorgelesenen Zitat."
     },
     "278193db50": {
+      "asset_deleted": true,
       "asset_id": 899262275,
       "caption": "der kam so fl\u00fcssig, Chat ist komplett gestorben \ud83d\ude2d\ud83d\udc80",
       "context": "",
@@ -3357,6 +3360,7 @@
       "hook_score": 7,
       "id": "278193db50",
       "issue": 37,
+      "issue_closed": true,
       "layout": "cam+wide",
       "local_file": "/home/runner/work/coachlim-clipper/coachlim-clipper/work/6547a3e6bb/278193db50.mp4",
       "media_url": "https://github.com/erayclipp/coachlim-clipper/releases/download/queue/278193db50.mp4",
@@ -3370,7 +3374,7 @@
       "sent_title": "Er macht Zitate nach und sagt direkt sorry \ud83d\ude2d #shorts",
       "speed": 1.3,
       "start": 2294.0,
-      "status": "approved",
+      "status": "expired",
       "streamer": "Coachlim",
       "tags": [
         "funny_line",
@@ -3488,6 +3492,7 @@
       "why": "Der Streamer steigert sich in einen \u00fcbertriebenen Rant \u00fcber Berliner/Krapfen/Kreppel, w\u00e4hrend Chat explodiert; endet mit dem klaren Schlusssatz."
     },
     "323b46abf2": {
+      "asset_deleted": true,
       "asset_id": 899264828,
       "caption": "jedes Mal kommt eine neue Fantasie-Story digga \ud83d\udc80",
       "context": "",
@@ -3512,6 +3517,7 @@
       "hook_score": 7,
       "id": "323b46abf2",
       "issue": 38,
+      "issue_closed": true,
       "layout": "cam+wide",
       "local_file": "/home/runner/work/coachlim-clipper/coachlim-clipper/work/6547a3e6bb/323b46abf2.mp4",
       "media_url": "https://github.com/erayclipp/coachlim-clipper/releases/download/queue/323b46abf2.mp4",
@@ -3525,7 +3531,7 @@
       "sent_title": "Die Diskussion wird immer absurder \ud83d\ude2d #shorts",
       "speed": 1.3,
       "start": 5836.0,
-      "status": "approved",
+      "status": "expired",
       "streamer": "Coachlim",
       "tags": [
         "funny_line",
