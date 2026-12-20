@@ -4211,6 +4211,7 @@
       "why": "Streamer flext seinen Game Sense, w\u00fcrfelt dann null und rastet aus; der Flex geht sofort nach hinten los."
     },
     "acfd8c4aaa": {
+      "asset_deleted": true,
       "asset_id": 898748025,
       "caption": "bruder checkt gar nicht, warum der Name da steht \ud83d\ude2d\ud83d\udc80",
       "context": "",
@@ -4235,6 +4236,7 @@
       "hook_score": 8,
       "id": "acfd8c4aaa",
       "issue": 35,
+      "issue_closed": true,
       "layout": "cam+wide",
       "live": true,
       "live_signal": "chat exploded live (3.2x normal)",
@@ -4250,7 +4252,7 @@
       "sent_title": "Digga, was hat der Typ jetzt damit zu tun \ud83d\ude2d #shorts",
       "speed": 1.3,
       "start": 25850.0,
-      "status": "approved",
+      "status": "expired",
       "streamer": "Coachlim",
       "tags": [
         "reaction",
