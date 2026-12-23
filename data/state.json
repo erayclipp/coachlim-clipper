@@ -4450,6 +4450,8 @@
       "context": "",
       "created": "2026-12-23T05:10:59.482177+00:00",
       "duration": 20.0,
+      "email_message_id": "<179802366485.3655.2453252314755849008@gmail.com>",
+      "emailed_at": "2026-12-23T11:01:10.211030+00:00",
       "end": 35664.0,
       "facecam": true,
       "file": "99c68d3f3c.mp4",
@@ -4476,6 +4478,8 @@
       "punch_text": "",
       "said": "ich habe die schule coach einer muss kommen verbrennen weil sonst verlieren wir immer die ziele die wir gesagt ja ich komme ich habe mir den hose in katar",
       "score": 7,
+      "sent_caption": "der Jumpscare hat ihn komplett zerlegt \ud83d\ude2d\ud83d\udc80\n\nStreamer: Coachlim\n#twitch #deutsch #funny #fyp #viral #coachlim",
+      "sent_title": "Jumpscare im Horror-Game, Coach schreit \ud83d\udc80 #shorts",
       "speed": 1.3,
       "start": 35638.0,
       "status": "approved",
@@ -5860,9 +5864,16 @@
         "date": "2026-12-22",
         "subject": "Post now: Bro will extra abgeschoben werden, um Steuern zu sparen \ud83d\udc80 (6/10)",
         "test": false
+      },
+      {
+        "at": "2026-12-23T11:01:10.211030+00:00",
+        "clip": "99c68d3f3c",
+        "date": "2026-12-23",
+        "subject": "Post now: Bro hat sich bei dem Jumpscare in die Hose gekackt \ud83d\ude2d (7/10)",
+        "test": false
       }
     ],
-    "replies_at": "2026-12-23T10:05:41.769532+00:00"
+    "replies_at": "2026-12-23T11:01:01.942155+00:00"
   },
   "health": {
     "analytics": {
@@ -6054,7 +6065,7 @@
     "2026-12-22": 0.0149,
     "2026-12-23": 0.1188
   },
-  "status_updated": "2026-12-23T10:05:45.410990+00:00",
+  "status_updated": "2026-12-23T11:01:11.543390+00:00",
   "streamers": {
     "Coachlim": {
       "facecam": true
