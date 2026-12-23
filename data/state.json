@@ -3435,6 +3435,51 @@
       "vod_url": "https://www.twitch.tv/videos/2961399341",
       "why": "Streamer feiert ein hochtrabendes Zitat sarkastisch ab, Chat lacht 10x so viel wie normal und die Pointe sitzt beim vorgelesenen Zitat."
     },
+    "1d46f08673": {
+      "asset_id": 925937058,
+      "caption": "die Diskussion im Team ist komplett eskaliert \ud83d\udc80",
+      "context": "",
+      "created": "2026-12-23T05:14:52.662394+00:00",
+      "duration": 23.1,
+      "end": 6771.0,
+      "facecam": true,
+      "file": "1d46f08673.mp4",
+      "framing": "Webcam sits in the top-left corner. The Valorant gameplay and crosshair are centered, so a narrow center crop keeps the action.",
+      "handle": null,
+      "hook": "Meinst du mich mit Cheese?! \ud83d\udc80",
+      "hook_options": [
+        "Er streitet sich mit Mert wer schuld ist \ud83d\ude2d",
+        "Meinst du mich mit Cheese?! \ud83d\udc80",
+        "Wenn dein Teammate dich im Spiel verpetzt \ud83e\udd23",
+        "Bro wird im Game komplett beleidigt \ud83d\ude2d",
+        "Wegen mir bist du gestorben digga \ud83d\udc80",
+        "Wenn dein Teammate dich im Spiel verpetzt \ud83e\udd23"
+      ],
+      "hook_score": 7,
+      "id": "1d46f08673",
+      "issue": 47,
+      "layout": "cam+fill",
+      "local_file": "/home/runner/work/coachlim-clipper/coachlim-clipper/work/40136b24f2/1d46f08673.mp4",
+      "media_url": "https://github.com/erayclipp/coachlim-clipper/releases/download/queue/1d46f08673.mp4",
+      "posts": {},
+      "preapproval": false,
+      "punch_at": 14.64,
+      "punch_text": "Meinst du mich mit Cheese?",
+      "said": "bei uns ist der post ab bei mich mit schie\u00dft meinst du mich mit hallo meine war meine wahl anlass nach 1 0",
+      "score": 6,
+      "speed": 1.3,
+      "start": 6741.0,
+      "status": "approved",
+      "streamer": "Coachlim",
+      "tags": [
+        "chaos",
+        "reaction"
+      ],
+      "title": "Streit im Team eskaliert komplett \ud83d\ude2d",
+      "vod": "twitch:v2965896326",
+      "vod_url": "https://www.twitch.tv/videos/2965896326",
+      "why": "Teaminterner Streit, wer schuld am Tod ist, eskaliert, Chat lacht."
+    },
     "278193db50": {
       "asset_deleted": true,
       "asset_id": 899262275,
@@ -3696,6 +3741,51 @@
       "vod_url": "https://www.twitch.tv/videos/2954933769",
       "why": "Coach imitiert eine Stimme so \u00fcberzeugend, dass die anderen es ernst nehmen und Angst bekommen; der Chat explodiert vor Lachen."
     },
+    "357944c20d": {
+      "asset_id": 925931429,
+      "caption": "die Antwort kam trocken \ud83d\ude2d\ud83d\udc80",
+      "context": "",
+      "created": "2026-12-23T05:13:23.637315+00:00",
+      "duration": 20.0,
+      "end": 3962.0,
+      "facecam": true,
+      "file": "357944c20d.mp4",
+      "framing": "The facecam sits in the top-left corner. The action (the ability flash, the corridor and the enemy) is near the center of the frame, so a narrow center crop works.",
+      "handle": null,
+      "hook": "Mods, seht ihr was der Chat da schreibt \ud83d\ude2d\ud83d\udc80",
+      "hook_options": [
+        "Chat beleidigt M\u00fctter und Coach bleibt eiskalt \ud83d\udc80",
+        "Mods? Seht ihr was da im Chat los ist? \ud83d\ude2d",
+        "Wenn dein Teammate nur Stress macht \ud83e\udd23",
+        "Er sagt ihm einfach die Wahrheit ins Gesicht \ud83d\udc80",
+        "POV: der Chat dreht komplett durch \ud83d\ude2d",
+        "Mods? Seht ihr was da im Chat los ist? \ud83d\ude2d"
+      ],
+      "hook_score": 7,
+      "id": "357944c20d",
+      "issue": 46,
+      "layout": "cam+fill",
+      "local_file": "/home/runner/work/coachlim-clipper/coachlim-clipper/work/40136b24f2/357944c20d.mp4",
+      "media_url": "https://github.com/erayclipp/coachlim-clipper/releases/download/queue/357944c20d.mp4",
+      "posts": {},
+      "preapproval": false,
+      "punch_at": 15.48,
+      "punch_text": "Deine Stimme ist unertr\u00e4glich",
+      "said": "Was da gerade reingeschrieben wird? Mir ist sehr kalt gerade, Mons. Mir ist sehr, sehr kalt gerade, Mons. Da werden M\u00fctter beleidigt. Cool. H\u00e4tte eine geile Challenge werden k\u00f6nnen, w\u00e4rst du nicht dabei. Deine Stimme ist unertr\u00e4glich. Marc, ich ficke deine Mutter. Hast du Bescheid, wei\u00df mein Bester. Nur so mal by the way erw\u00e4hnt. So im Vorbeigehen mal einfach mal erw\u00e4hnt.",
+      "score": 6,
+      "speed": 1.3,
+      "start": 3936.0,
+      "status": "approved",
+      "streamer": "Coachlim",
+      "tags": [
+        "funny_line",
+        "reaction"
+      ],
+      "title": "Coach schie\u00dft gegen Marc zur\u00fcck \ud83d\udc80",
+      "vod": "twitch:v2965896326",
+      "vod_url": "https://www.twitch.tv/videos/2965896326",
+      "why": "Chat eskaliert, Coach kontert trocken und schie\u00dft zur\u00fcck, der Chat feiert es."
+    },
     "46275d1339": {
       "asset_deleted": true,
       "asset_id": 862239549,
@@ -3899,6 +3989,51 @@
       "vod": "twitch:v2952222036",
       "vod_url": "https://www.twitch.tv/videos/2952222036",
       "why": "Ein Mitspieler muss pl\u00f6tzlich dringend aufs Klo und ger\u00e4t in Panik, der Chat und Coach brechen weg."
+    },
+    "624bef44ec": {
+      "asset_id": 925917951,
+      "caption": "der Ausraster wegen der Bombe ist ehrenlos \ud83d\ude2d\ud83d\udc80",
+      "context": "",
+      "created": "2026-12-23T05:09:57.749098+00:00",
+      "duration": 27.7,
+      "end": 6132.0,
+      "facecam": true,
+      "file": "624bef44ec.mp4",
+      "framing": "Webcam is in the top-left corner; the gameplay (crosshair, weapon and center scene) sits in the middle of the frame, so a narrow center crop works.",
+      "handle": null,
+      "hook": "POV: du legst die Bombe falsch und das Team rastet aus \ud83d\udc80",
+      "hook_options": [
+        "Mert dreht komplett durch wegen einer Bombe \ud83d\ude2d",
+        "Wenn dein Teammate die Bombe an die falsche Stelle legt \ud83d\udc80",
+        "Bro dreht im Valorant komplett am Rad \ud83d\ude2d",
+        "Wer hat die Bombe da hingelegt digga \ud83d\udc80",
+        "POV: du hast mehr Kills als das ganze Team und kriegst trotzdem die Schuld \ud83e\udd23",
+        "Wenn dein Teammate die Bombe an die falsche Stelle legt \ud83d\udc80"
+      ],
+      "hook_score": 8,
+      "id": "624bef44ec",
+      "issue": 43,
+      "layout": "cam+fill",
+      "local_file": "/home/runner/work/coachlim-clipper/coachlim-clipper/work/40136b24f2/624bef44ec.mp4",
+      "media_url": "https://github.com/erayclipp/coachlim-clipper/releases/download/queue/624bef44ec.mp4",
+      "posts": {},
+      "preapproval": false,
+      "punch_at": 0,
+      "punch_text": "",
+      "said": "aber warum hat was das ist das spiel da die bombe gelegt er hat gelegt was f\u00fcr du dann legt man doch nicht die bombe die bombe ist ein schritt drau\u00dfen vorne deshalb ich habe mehr geht's als mein ganzes team zusammen du verfickte l\u00f6schen hast du deine",
+      "score": 7,
+      "speed": 1.3,
+      "start": 6096.0,
+      "status": "approved",
+      "streamer": "Coachlim",
+      "tags": [
+        "reaction",
+        "chaos"
+      ],
+      "title": "Valorant-Ausraster wegen der Bombe \ud83d\udc80",
+      "vod": "twitch:v2965896326",
+      "vod_url": "https://www.twitch.tv/videos/2965896326",
+      "why": "Das ganze Team schreit sich nach einem Bomben-Fail an und Coach rastet komplett aus, der Chat lacht."
     },
     "6ef3f47b3a": {
       "asset_deleted": true,
@@ -4110,6 +4245,51 @@
       "vod_url": "https://www.twitch.tv/videos/2952192497",
       "why": "Streamer erz\u00e4hlt selbstironisch, wie er das Halbfinale kommentiert hat und was der Chat dazu schrieb; Chat lacht 15x \u00fcber Normal."
     },
+    "7cf5163eca": {
+      "asset_id": 925926667,
+      "caption": "\"ich war halt wei\u00df bruder\" \ud83d\ude2d\ud83d\udc80",
+      "context": "",
+      "created": "2026-12-23T05:12:07.903379+00:00",
+      "duration": 23.8,
+      "end": 7716.0,
+      "facecam": false,
+      "file": "7cf5163eca.mp4",
+      "framing": "This is a full-frame real-camera view of the streamer, not a game and not a facecam overlay. He sits around x=0.43, so a narrow vertical slice around him works.",
+      "handle": null,
+      "hook": "Wieso Selbstbr\u00e4uner? Bruder ich war halt wei\u00df \ud83d\ude2d",
+      "hook_options": [
+        "Er rechtfertigt sich f\u00fcr den Selbstbr\u00e4uner \ud83d\ude2d",
+        "Bro wurde wegen seiner Hautfarbe ausgelacht und eskaliert \ud83d\udc80",
+        "Wieso Selbstbr\u00e4uner? Bruder ich war halt wei\u00df \ud83d\ude2d",
+        "Wenn der Chat dich wegen Selbstbr\u00e4uner roastet \ud83e\udd23",
+        "Er verteidigt sich gegen seinen eigenen Chat \ud83d\udc80",
+        "Wenn der Chat dich wegen Selbstbr\u00e4uner roastet \ud83e\udd23"
+      ],
+      "hook_score": 8,
+      "id": "7cf5163eca",
+      "issue": 45,
+      "layout": "fill",
+      "local_file": "/home/runner/work/coachlim-clipper/coachlim-clipper/work/40136b24f2/7cf5163eca.mp4",
+      "media_url": "https://github.com/erayclipp/coachlim-clipper/releases/download/queue/7cf5163eca.mp4",
+      "posts": {},
+      "preapproval": false,
+      "punch_at": 7.92,
+      "punch_text": "Ich war halt wei\u00df, Bruder",
+      "said": "Na besser, Kind, Kind, Kindland. Aber wieso Selbstbr\u00e4uner, wof\u00fcr? Bruder, ich war halt wei\u00df, Bruder, ich war wei\u00df. Ich war full wei\u00df. Wei\u00df am Anker im Land, einer geht mit Selbstbr\u00e4uner. Wie ne Chaya einfach. Kurzbruder habe eine Willkr\u00e4lerin, aber waren Kameraden. Und das soll ich machen, hilf mir Daddy. Und wann wieder K\u00e4se. Kinder zu tun, Land. Einer kriegt K\u00e4se in den Land. Danke sch\u00f6n f\u00fcr drei Euro. und penne und ehe. K\u00e4se sagt er, wann?",
+      "score": 6,
+      "speed": 1.3,
+      "start": 7685.0,
+      "status": "approved",
+      "streamer": "Coachlim",
+      "tags": [
+        "funny_line",
+        "reaction"
+      ],
+      "title": "Selbstbr\u00e4uner-Rechtfertigung geht nach hinten los \ud83d\ude2d",
+      "vod": "twitch:v2965896326",
+      "vod_url": "https://www.twitch.tv/videos/2965896326",
+      "why": "Coach verteidigt sich hektisch f\u00fcr den Selbstbr\u00e4uner, der Chat liegt flach."
+    },
     "81c2c0c61d": {
       "asset_deleted": true,
       "asset_id": 904316160,
@@ -4263,6 +4443,51 @@
       "vod": "twitch:v2952222036",
       "vod_url": "https://www.twitch.tv/videos/2952222036",
       "why": "Die Streamer schreien sich gegenseitig an und rechnen wild Punkte aus, der Chat flippt dabei aus. Das chaotische Durcheinander endet in einer trockenen Frage."
+    },
+    "99c68d3f3c": {
+      "asset_id": 925922353,
+      "caption": "der Jumpscare hat ihn komplett zerlegt \ud83d\ude2d\ud83d\udc80",
+      "context": "",
+      "created": "2026-12-23T05:10:59.482177+00:00",
+      "duration": 20.0,
+      "end": 35664.0,
+      "facecam": true,
+      "file": "99c68d3f3c.mp4",
+      "framing": "The webcam is in the top-left corner. The game view is a centered, vignetted area, so a narrow slice around the center of the frame covers the action.",
+      "handle": null,
+      "hook": "Bro hat sich bei dem Jumpscare in die Hose gekackt \ud83d\ude2d",
+      "hook_options": [
+        "Bro hat sich bei dem Jumpscare fast eingepisst \ud83d\ude2d",
+        "Die Ziege ist weg und dann kommt der Schock \ud83d\udc80",
+        "POV: du suchst die Ziege und dann das \ud83d\ude2d",
+        "Digga, der Jumpscare hat gesessen \ud83d\udc80",
+        "Wir verlieren die Ziege und dann passiert das \ud83e\udd23",
+        "Digga, der Jumpscare hat gesessen \ud83d\udc80"
+      ],
+      "hook_score": 7,
+      "id": "99c68d3f3c",
+      "issue": 44,
+      "layout": "cam+fill",
+      "local_file": "/home/runner/work/coachlim-clipper/coachlim-clipper/work/40136b24f2/99c68d3f3c.mp4",
+      "media_url": "https://github.com/erayclipp/coachlim-clipper/releases/download/queue/99c68d3f3c.mp4",
+      "posts": {},
+      "preapproval": false,
+      "punch_at": 0,
+      "punch_text": "",
+      "said": "ich habe die schule coach einer muss kommen verbrennen weil sonst verlieren wir immer die ziele die wir gesagt ja ich komme ich habe mir den hose in katar",
+      "score": 7,
+      "speed": 1.3,
+      "start": 35638.0,
+      "status": "approved",
+      "streamer": "Coachlim",
+      "tags": [
+        "reaction",
+        "funny_line"
+      ],
+      "title": "Jumpscare im Horror-Game, Coach schreit \ud83d\udc80",
+      "vod": "twitch:v2965896326",
+      "vod_url": "https://www.twitch.tv/videos/2965896326",
+      "why": "Die Gruppe sucht panisch die Ziege, dann der Jumpscare und Coach gibt die ehrliche Reaktion."
     },
     "9d8b8a2a99": {
       "asset_deleted": true,
@@ -5637,7 +5862,7 @@
         "test": false
       }
     ],
-    "replies_at": "2026-12-23T04:16:53.145067+00:00"
+    "replies_at": "2026-12-23T05:14:53.204214+00:00"
   },
   "health": {
     "analytics": {
@@ -5827,9 +6052,9 @@
     "2026-12-18": 0.1008,
     "2026-12-19": 0.0493,
     "2026-12-22": 0.0149,
-    "2026-12-23": 0.015
+    "2026-12-23": 0.1188
   },
-  "status_updated": "2026-12-23T04:16:55.778953+00:00",
+  "status_updated": "2026-12-23T05:14:55.649966+00:00",
   "streamers": {
     "Coachlim": {
       "facecam": true
