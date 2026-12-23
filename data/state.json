@@ -4093,6 +4093,8 @@
       "context": "",
       "created": "2026-12-23T05:09:57.749098+00:00",
       "duration": 27.7,
+      "email_message_id": "<179805145956.2110.10272961034677327342@gmail.com>",
+      "emailed_at": "2026-12-23T18:44:40.839208+00:00",
       "end": 6132.0,
       "facecam": true,
       "file": "624bef44ec.mp4",
@@ -4119,6 +4121,8 @@
       "punch_text": "",
       "said": "aber warum hat was das ist das spiel da die bombe gelegt er hat gelegt was f\u00fcr du dann legt man doch nicht die bombe die bombe ist ein schritt drau\u00dfen vorne deshalb ich habe mehr geht's als mein ganzes team zusammen du verfickte l\u00f6schen hast du deine",
       "score": 7,
+      "sent_caption": "der Ausraster wegen der Bombe ist ehrenlos \ud83d\ude2d\ud83d\udc80\n\nStreamer: Coachlim\n#twitch #deutsch #funny #fyp #viral #coachlim",
+      "sent_title": "Valorant-Ausraster wegen der Bombe \ud83d\udc80 #shorts",
       "speed": 1.3,
       "start": 6096.0,
       "status": "approved",
@@ -5975,9 +5979,16 @@
         "date": "2026-12-23",
         "subject": "Post now: Drei gegen einen und er spielt trotzdem nur mit uns \ud83d\udc80 (6/10)",
         "test": false
+      },
+      {
+        "at": "2026-12-23T18:44:40.839208+00:00",
+        "clip": "624bef44ec",
+        "date": "2026-12-23",
+        "subject": "Post now: POV: du legst die Bombe falsch und das Team rastet aus \ud83d\udc80 (7/10)",
+        "test": false
       }
     ],
-    "replies_at": "2026-12-23T17:05:16.651968+00:00"
+    "replies_at": "2026-12-23T18:44:15.456602+00:00"
   },
   "health": {
     "analytics": {
@@ -6169,7 +6180,7 @@
     "2026-12-22": 0.0149,
     "2026-12-23": 0.1188
   },
-  "status_updated": "2026-12-23T17:05:20.014697+00:00",
+  "status_updated": "2026-12-23T18:44:41.933777+00:00",
   "streamers": {
     "Coachlim": {
       "facecam": true
