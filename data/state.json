@@ -4400,6 +4400,8 @@
       "context": "",
       "created": "2026-12-23T05:12:07.903379+00:00",
       "duration": 23.8,
+      "email_message_id": "<179813445268.2324.636834375564889890@gmail.com>",
+      "emailed_at": "2026-12-24T17:47:41.602672+00:00",
       "end": 7716.0,
       "facecam": false,
       "file": "7cf5163eca.mp4",
@@ -4426,6 +4428,8 @@
       "punch_text": "Ich war halt wei\u00df, Bruder",
       "said": "Na besser, Kind, Kind, Kindland. Aber wieso Selbstbr\u00e4uner, wof\u00fcr? Bruder, ich war halt wei\u00df, Bruder, ich war wei\u00df. Ich war full wei\u00df. Wei\u00df am Anker im Land, einer geht mit Selbstbr\u00e4uner. Wie ne Chaya einfach. Kurzbruder habe eine Willkr\u00e4lerin, aber waren Kameraden. Und das soll ich machen, hilf mir Daddy. Und wann wieder K\u00e4se. Kinder zu tun, Land. Einer kriegt K\u00e4se in den Land. Danke sch\u00f6n f\u00fcr drei Euro. und penne und ehe. K\u00e4se sagt er, wann?",
       "score": 6,
+      "sent_caption": "\"ich war halt wei\u00df bruder\" \ud83d\ude2d\ud83d\udc80\n\nStreamer: Coachlim\n#twitch #deutsch #funny #fyp #viral #coachlim",
+      "sent_title": "Selbstbr\u00e4uner-Rechtfertigung geht nach hinten los \ud83d\ude2d #shorts",
       "speed": 1.3,
       "start": 7685.0,
       "status": "approved",
@@ -6055,9 +6059,16 @@
         "date": "2026-12-24",
         "subject": "Post now: Chat sagt hol den Schwanz und er checkt es zu sp\u00e4t \ud83d\ude2d (6/10)",
         "test": false
+      },
+      {
+        "at": "2026-12-24T17:47:41.602672+00:00",
+        "clip": "7cf5163eca",
+        "date": "2026-12-24",
+        "subject": "Post now: Wieso Selbstbr\u00e4uner? Bruder ich war halt wei\u00df \ud83d\ude2d (6/10)",
+        "test": false
       }
     ],
-    "replies_at": "2026-12-24T16:36:34.815637+00:00"
+    "replies_at": "2026-12-24T17:46:54.524367+00:00"
   },
   "health": {
     "analytics": {
@@ -6249,7 +6260,7 @@
     "2026-12-22": 0.0149,
     "2026-12-23": 0.1188
   },
-  "status_updated": "2026-12-24T16:37:16.917584+00:00",
+  "status_updated": "2026-12-24T17:47:42.805029+00:00",
   "streamers": {
     "Coachlim": {
       "facecam": true
