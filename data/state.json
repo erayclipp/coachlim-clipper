@@ -3986,6 +3986,8 @@
       "context": "",
       "created": "2026-12-23T02:55:40.310046+00:00",
       "duration": 24.6,
+      "email_message_id": "<179813022887.2947.10838744070028616045@gmail.com>",
+      "emailed_at": "2026-12-24T16:37:15.924032+00:00",
       "end": 40048.0,
       "facecam": true,
       "file": "49d3fb6a69.mp4",
@@ -4014,6 +4016,8 @@
       "punch_text": "Hol den Schwanz, Digga",
       "said": "Ist sein Gegner dumm? Geh mal runter von da. Rutsch bitte. Versteck dich. Die wissen nicht, wo du bist. Geh da hin. Bleib da. Versteck dich. Jungs, was sagt ihr ihm? Er muss den Schwanz holen. Du hast den Schwanz. Ich sag's doch. Hol den Schwanz. Du musst den Schwanz holen. Du Bastard. Dann l\u00e4uft er ohne Schwanz rum. Ja. Hol den Schwanz.",
       "score": 6,
+      "sent_caption": "digga der Chat dreht komplett durch \ud83d\ude2d\ud83d\udc80\n\nStreamer: Coachlim\n#twitch #deutsch #funny #fyp #viral #coachlim",
+      "sent_title": "Alle schreien ihn an und er checkt gar nix \ud83d\udc80 #shorts",
       "speed": 1.3,
       "start": 40016.0,
       "status": "approved",
@@ -6044,9 +6048,16 @@
         "date": "2026-12-24",
         "subject": "Post now: Mods, seht ihr was der Chat da schreibt \ud83d\ude2d\ud83d\udc80 (6/10)",
         "test": false
+      },
+      {
+        "at": "2026-12-24T16:37:15.924032+00:00",
+        "clip": "49d3fb6a69",
+        "date": "2026-12-24",
+        "subject": "Post now: Chat sagt hol den Schwanz und er checkt es zu sp\u00e4t \ud83d\ude2d (6/10)",
+        "test": false
       }
     ],
-    "replies_at": "2026-12-24T10:18:11.877081+00:00"
+    "replies_at": "2026-12-24T16:36:34.815637+00:00"
   },
   "health": {
     "analytics": {
@@ -6238,7 +6249,7 @@
     "2026-12-22": 0.0149,
     "2026-12-23": 0.1188
   },
-  "status_updated": "2026-12-24T10:18:14.861816+00:00",
+  "status_updated": "2026-12-24T16:37:16.917584+00:00",
   "streamers": {
     "Coachlim": {
       "facecam": true
