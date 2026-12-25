@@ -6078,6 +6078,11 @@
       "last_error": "HTTPError: 410 Client Error: Gone for url: https://api.github.com/repos/erayclipp/coachlim-clipper/issues",
       "last_fail": "2026-12-02T16:33:29.125222+00:00",
       "last_ok": "2026-12-03T13:06:13.221000+00:00"
+    },
+    "process": {
+      "fails": 1,
+      "last_error": "PreflightFailed: Claude (clip picks): AuthenticationError: 401 invalid x-api-key (request_id: req_011CiMfkXJPZ1x6fBSjRtXNx, path: /v1/messages, type: authentication_error); Claude (weekly learn): AuthenticationError: 401 invalid x-api-key (request_id: req_011CiMfkXw5MrJqi5BdCvq96, path: /v1/messages",
+      "last_fail": "2026-12-25T02:39:03.994758+00:00"
     }
   },
   "last_run": {
