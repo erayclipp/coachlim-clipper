@@ -3496,6 +3496,7 @@
       "why": "Ali erz\u00e4hlt todernst, wie er seine \u00e4ltere Schwester wegen Leggings besch\u00fctzt, die Pointe killt alle, der Chat explodiert und die Runde stirbt vor Lachen."
     },
     "120ebef026": {
+      "asset_deleted": true,
       "asset_id": 928652766,
       "caption": "chat hat komplett gelegen als er das Knie getroffen hat \ud83d\ude2d\ud83d\udc80",
       "context": "",
@@ -3520,6 +3521,7 @@
       "hook_score": 8,
       "id": "120ebef026",
       "issue": 48,
+      "issue_closed": true,
       "layout": "cam+fill",
       "live": true,
       "live_signal": "chat exploded live (9.0x normal)",
@@ -3535,7 +3537,7 @@
       "sent_title": "Der letzte Gegner spielt einfach mit uns \ud83d\udc80 #shorts",
       "speed": 1.3,
       "start": 4073.0,
-      "status": "approved",
+      "status": "expired",
       "streamer": "Coachlim",
       "tags": [
         "reaction",
@@ -6111,7 +6113,7 @@
         "test": false
       }
     ],
-    "replies_at": "2026-12-25T10:44:56.018773+00:00"
+    "replies_at": "2026-12-25T16:48:50.234367+00:00"
   },
   "health": {
     "analytics": {
@@ -6308,7 +6310,7 @@
     "2026-12-22": 0.0149,
     "2026-12-23": 0.1188
   },
-  "status_updated": "2026-12-25T10:44:59.027596+00:00",
+  "status_updated": "2026-12-25T16:48:55.657449+00:00",
   "streamers": {
     "Coachlim": {
       "facecam": true
