@@ -3569,6 +3569,7 @@
       "why": "Streamer feiert ein hochtrabendes Zitat sarkastisch ab, Chat lacht 10x so viel wie normal und die Pointe sitzt beim vorgelesenen Zitat."
     },
     "1d46f08673": {
+      "asset_deleted": true,
       "asset_id": 925937058,
       "caption": "die Diskussion im Team ist komplett eskaliert \ud83d\udc80",
       "context": "",
@@ -3593,6 +3594,7 @@
       "hook_score": 7,
       "id": "1d46f08673",
       "issue": 47,
+      "issue_closed": true,
       "layout": "cam+fill",
       "local_file": "/home/runner/work/coachlim-clipper/coachlim-clipper/work/40136b24f2/1d46f08673.mp4",
       "media_url": "https://github.com/erayclipp/coachlim-clipper/releases/download/queue/1d46f08673.mp4",
@@ -3606,7 +3608,7 @@
       "sent_title": "Streit im Team eskaliert komplett \ud83d\ude2d #shorts",
       "speed": 1.3,
       "start": 6741.0,
-      "status": "approved",
+      "status": "expired",
       "streamer": "Coachlim",
       "tags": [
         "chaos",
@@ -3879,6 +3881,7 @@
       "why": "Coach imitiert eine Stimme so \u00fcberzeugend, dass die anderen es ernst nehmen und Angst bekommen; der Chat explodiert vor Lachen."
     },
     "357944c20d": {
+      "asset_deleted": true,
       "asset_id": 925931429,
       "caption": "die Antwort kam trocken \ud83d\ude2d\ud83d\udc80",
       "context": "",
@@ -3903,6 +3906,7 @@
       "hook_score": 7,
       "id": "357944c20d",
       "issue": 46,
+      "issue_closed": true,
       "layout": "cam+fill",
       "local_file": "/home/runner/work/coachlim-clipper/coachlim-clipper/work/40136b24f2/357944c20d.mp4",
       "media_url": "https://github.com/erayclipp/coachlim-clipper/releases/download/queue/357944c20d.mp4",
@@ -3916,7 +3920,7 @@
       "sent_title": "Coach schie\u00dft gegen Marc zur\u00fcck \ud83d\udc80 #shorts",
       "speed": 1.3,
       "start": 3936.0,
-      "status": "approved",
+      "status": "expired",
       "streamer": "Coachlim",
       "tags": [
         "funny_line",
@@ -3981,6 +3985,7 @@
       "why": "Streamer nimmt eine Aspirin, ist angewidert vom Geschmack, rastet aus und verteidigt dann giftig sein 'normales Glas' gegen Chat; Chat lacht."
     },
     "49d3fb6a69": {
+      "asset_deleted": true,
       "asset_id": 925379420,
       "caption": "digga der Chat dreht komplett durch \ud83d\ude2d\ud83d\udc80",
       "context": "",
@@ -4005,6 +4010,7 @@
       "hook_score": 8,
       "id": "49d3fb6a69",
       "issue": 42,
+      "issue_closed": true,
       "layout": "cam+fill",
       "live": true,
       "live_signal": "chat exploded live (3.8x normal)",
@@ -4020,7 +4026,7 @@
       "sent_title": "Alle schreien ihn an und er checkt gar nix \ud83d\udc80 #shorts",
       "speed": 1.3,
       "start": 40016.0,
-      "status": "approved",
+      "status": "expired",
       "streamer": "Coachlim",
       "tags": [
         "reaction",
@@ -4136,6 +4142,7 @@
       "why": "Ein Mitspieler muss pl\u00f6tzlich dringend aufs Klo und ger\u00e4t in Panik, der Chat und Coach brechen weg."
     },
     "624bef44ec": {
+      "asset_deleted": true,
       "asset_id": 925917951,
       "caption": "der Ausraster wegen der Bombe ist ehrenlos \ud83d\ude2d\ud83d\udc80",
       "context": "",
@@ -4160,6 +4167,7 @@
       "hook_score": 8,
       "id": "624bef44ec",
       "issue": 43,
+      "issue_closed": true,
       "layout": "cam+fill",
       "local_file": "/home/runner/work/coachlim-clipper/coachlim-clipper/work/40136b24f2/624bef44ec.mp4",
       "media_url": "https://github.com/erayclipp/coachlim-clipper/releases/download/queue/624bef44ec.mp4",
@@ -4173,7 +4181,7 @@
       "sent_title": "Valorant-Ausraster wegen der Bombe \ud83d\udc80 #shorts",
       "speed": 1.3,
       "start": 6096.0,
-      "status": "approved",
+      "status": "expired",
       "streamer": "Coachlim",
       "tags": [
         "reaction",
@@ -4395,6 +4403,7 @@
       "why": "Streamer erz\u00e4hlt selbstironisch, wie er das Halbfinale kommentiert hat und was der Chat dazu schrieb; Chat lacht 15x \u00fcber Normal."
     },
     "7cf5163eca": {
+      "asset_deleted": true,
       "asset_id": 925926667,
       "caption": "\"ich war halt wei\u00df bruder\" \ud83d\ude2d\ud83d\udc80",
       "context": "",
@@ -4419,6 +4428,7 @@
       "hook_score": 8,
       "id": "7cf5163eca",
       "issue": 45,
+      "issue_closed": true,
       "layout": "fill",
       "local_file": "/home/runner/work/coachlim-clipper/coachlim-clipper/work/40136b24f2/7cf5163eca.mp4",
       "media_url": "https://github.com/erayclipp/coachlim-clipper/releases/download/queue/7cf5163eca.mp4",
@@ -4432,7 +4442,7 @@
       "sent_title": "Selbstbr\u00e4uner-Rechtfertigung geht nach hinten los \ud83d\ude2d #shorts",
       "speed": 1.3,
       "start": 7685.0,
-      "status": "approved",
+      "status": "expired",
       "streamer": "Coachlim",
       "tags": [
         "funny_line",
@@ -4598,6 +4608,7 @@
       "why": "Die Streamer schreien sich gegenseitig an und rechnen wild Punkte aus, der Chat flippt dabei aus. Das chaotische Durcheinander endet in einer trockenen Frage."
     },
     "99c68d3f3c": {
+      "asset_deleted": true,
       "asset_id": 925922353,
       "caption": "der Jumpscare hat ihn komplett zerlegt \ud83d\ude2d\ud83d\udc80",
       "context": "",
@@ -4622,6 +4633,7 @@
       "hook_score": 7,
       "id": "99c68d3f3c",
       "issue": 44,
+      "issue_closed": true,
       "layout": "cam+fill",
       "local_file": "/home/runner/work/coachlim-clipper/coachlim-clipper/work/40136b24f2/99c68d3f3c.mp4",
       "media_url": "https://github.com/erayclipp/coachlim-clipper/releases/download/queue/99c68d3f3c.mp4",
@@ -4635,7 +4647,7 @@
       "sent_title": "Jumpscare im Horror-Game, Coach schreit \ud83d\udc80 #shorts",
       "speed": 1.3,
       "start": 35638.0,
-      "status": "approved",
+      "status": "expired",
       "streamer": "Coachlim",
       "tags": [
         "reaction",
@@ -6070,7 +6082,7 @@
         "test": false
       }
     ],
-    "replies_at": "2026-12-25T02:36:55.276038+00:00"
+    "replies_at": "2026-12-25T09:32:53.870732+00:00"
   },
   "health": {
     "analytics": {
@@ -6267,7 +6279,7 @@
     "2026-12-22": 0.0149,
     "2026-12-23": 0.1188
   },
-  "status_updated": "2026-12-25T02:37:00.616585+00:00",
+  "status_updated": "2026-12-25T09:33:07.816947+00:00",
   "streamers": {
     "Coachlim": {
       "facecam": true
