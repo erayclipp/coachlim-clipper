@@ -4698,6 +4698,7 @@
       "why": "Kandidat aus Tirol wird sofort mit 'Raus' abgeschossen, Chat explodiert, Coach und die Kandidatin kommentieren trocken."
     },
     "a0c74a3aba": {
+      "asset_deleted": true,
       "asset_id": 924326617,
       "caption": "der Plan ist so dumm dass er fast schon aufgeht \ud83d\ude2d\ud83d\udc80",
       "context": "",
@@ -4722,6 +4723,7 @@
       "hook_score": 8,
       "id": "a0c74a3aba",
       "issue": 41,
+      "issue_closed": true,
       "layout": "fill",
       "live": true,
       "live_signal": "chat exploded live (3.0x normal)",
@@ -4737,7 +4739,7 @@
       "sent_title": "Bro will abgeschoben werden, um Steuern zu sparen \ud83d\udc80 #shorts",
       "speed": 1.3,
       "start": 24579.0,
-      "status": "approved",
+      "status": "expired",
       "streamer": "Coachlim",
       "tags": [
         "funny_line",
@@ -6068,7 +6070,7 @@
         "test": false
       }
     ],
-    "replies_at": "2026-12-24T22:02:04.110461+00:00"
+    "replies_at": "2026-12-25T02:36:55.276038+00:00"
   },
   "health": {
     "analytics": {
@@ -6158,12 +6160,6 @@
   ],
   "pruned": [],
   "slot_plan": {
-    "2026-12-11": [
-      "12:00",
-      "14:00",
-      "17:00",
-      "20:00"
-    ],
     "2026-12-12": [
       "12:00",
       "16:00",
@@ -6241,6 +6237,12 @@
       "14:00",
       "16:00",
       "20:00"
+    ],
+    "2026-12-25": [
+      "12:00",
+      "16:00",
+      "19:00",
+      "22:00"
     ]
   },
   "slot_plan_mode": {},
@@ -6260,7 +6262,7 @@
     "2026-12-22": 0.0149,
     "2026-12-23": 0.1188
   },
-  "status_updated": "2026-12-24T22:02:34.140695+00:00",
+  "status_updated": "2026-12-25T02:37:00.616585+00:00",
   "streamers": {
     "Coachlim": {
       "facecam": true
