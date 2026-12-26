@@ -6129,7 +6129,7 @@
         "test": false
       }
     ],
-    "replies_at": "2026-12-26T19:07:38.226730+00:00"
+    "replies_at": "2026-12-26T20:57:20.644399+00:00"
   },
   "health": {
     "analytics": {
@@ -6139,9 +6139,9 @@
       "last_ok": "2026-12-03T13:06:13.221000+00:00"
     },
     "process": {
-      "fails": 7,
-      "last_error": "PreflightFailed: Claude (clip picks): AuthenticationError: 401 invalid x-api-key (request_id: req_011CiQeuFZEbtKznowbdRdnq, path: /v1/messages, type: authentication_error); Claude (weekly learn): AuthenticationError: 401 invalid x-api-key (request_id: req_011CiQeuG21ejSAuCNdTWDuX, path: /v1/messages",
-      "last_fail": "2026-12-26T16:29:40.886157+00:00"
+      "fails": 8,
+      "last_error": "PreflightFailed: Claude (clip picks): AuthenticationError: 401 invalid x-api-key (request_id: req_011CiR1LG3Hkpwkq8TLQ24Cx, path: /v1/messages, type: authentication_error); Claude (weekly learn): AuthenticationError: 401 invalid x-api-key (request_id: req_011CiR1LGVKvYuBgNeFe24Cb, path: /v1/messages",
+      "last_fail": "2026-12-26T20:57:35.503558+00:00"
     }
   },
   "last_run": {
@@ -6326,7 +6326,7 @@
     "2026-12-22": 0.0149,
     "2026-12-23": 0.1188
   },
-  "status_updated": "2026-12-26T19:07:41.435565+00:00",
+  "status_updated": "2026-12-26T20:57:23.428257+00:00",
   "streamers": {
     "Coachlim": {
       "facecam": true
