@@ -6156,9 +6156,9 @@
       "last_ok": "2026-12-03T13:06:13.221000+00:00"
     },
     "process": {
-      "fails": 11,
-      "last_error": "PreflightFailed: Claude (clip picks): AuthenticationError: 401 invalid x-api-key (request_id: req_011CiSTpwH1fGM3UvDh9kNKb, path: /v1/messages, type: authentication_error); Claude (weekly learn): AuthenticationError: 401 invalid x-api-key (request_id: req_011CiSTpweLKW1f8V4c2FcbB, path: /v1/messages",
-      "last_fail": "2026-12-27T15:25:37.652368+00:00"
+      "fails": 12,
+      "last_error": "PreflightFailed: Claude (clip picks): AuthenticationError: 401 invalid x-api-key (request_id: req_011CiStAXtw7jfuCXJqCZ64k, path: /v1/messages, type: authentication_error); Claude (weekly learn): AuthenticationError: 401 invalid x-api-key (request_id: req_011CiStAYFXLzXsxDM4PbDKC, path: /v1/messages",
+      "last_fail": "2026-12-27T20:44:48.576559+00:00"
     }
   },
   "last_run": {
