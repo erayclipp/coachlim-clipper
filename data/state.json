@@ -1,7 +1,7 @@
 {
   "alerts": {
     "fail:analytics": "2026-12-02",
-    "fail:process": "2026-12-28"
+    "fail:process": "2026-12-29"
   },
   "campaigns": {
     "500-gta-6__logo": {
@@ -6165,7 +6165,7 @@
         "test": false
       }
     ],
-    "replies_at": "2026-12-29T00:07:42.901855+00:00"
+    "replies_at": "2026-12-29T03:45:09.518762+00:00"
   },
   "health": {
     "analytics": {
@@ -6175,9 +6175,9 @@
       "last_ok": "2026-12-03T13:06:13.221000+00:00"
     },
     "process": {
-      "fails": 15,
-      "last_error": "PreflightFailed: Claude (clip picks): AuthenticationError: 401 invalid x-api-key (request_id: req_011CiUna6Xw6Q4De5Y9YRGjX, path: /v1/messages, type: authentication_error); Claude (weekly learn): AuthenticationError: 401 invalid x-api-key (request_id: req_011CiUna6pYDJsVVmntarVzq, path: /v1/messages",
-      "last_fail": "2026-12-28T20:52:36.339044+00:00"
+      "fails": 16,
+      "last_error": "PreflightFailed: Claude (clip picks): AuthenticationError: 401 invalid x-api-key (request_id: req_011CiVL3nkyh4QGhe8k7cL4L, path: /v1/messages, type: authentication_error); Claude (weekly learn): AuthenticationError: 401 invalid x-api-key (request_id: req_011CiVL3o7pQSBAjLvg8e6PK, path: /v1/messages",
+      "last_fail": "2026-12-29T03:45:24.561031+00:00"
     }
   },
   "last_run": {
@@ -6362,7 +6362,7 @@
     "2026-12-22": 0.0149,
     "2026-12-23": 0.1188
   },
-  "status_updated": "2026-12-29T00:07:46.234251+00:00",
+  "status_updated": "2026-12-29T03:45:12.316606+00:00",
   "streamers": {
     "Coachlim": {
       "facecam": true
